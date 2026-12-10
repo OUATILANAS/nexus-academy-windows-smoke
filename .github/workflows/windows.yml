@@ -1,0 +1,37 @@
+name: Verify public NEXUS student download on Windows
+on:
+  workflow_dispatch:
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.32.8'
+          channel: stable
+          cache: true
+      - name: Download and hash-check public teaching artifacts
+        shell: python
+        run: |
+          import urllib.request,json,hashlib,pathlib
+          base='https://nexus-build-academy.vercel.app/'
+          course=json.load(urllib.request.urlopen(base+'course.json'))
+          for key,folder in [('starter','apps/academy/dist/downloads'),('source','output/pdf')]:
+              item=course[key]
+              data=urllib.request.urlopen(base+item['url']).read()
+              assert hashlib.sha256(data).hexdigest()==item['sha256']
+              p=pathlib.Path(folder)/pathlib.Path(item['url']).name
+              p.parent.mkdir(parents=True,exist_ok=True)
+              p.write_bytes(data)
+          print('Published starter and original source hashes match.')
+      - name: Launcher regressions
+        run: python apps/academy/tests/test_student_starter.py
+      - name: Actual Windows batch startup and database saving
+        run: python apps/academy/tests/smoke_student_windows.py
