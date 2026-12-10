@@ -16,7 +16,7 @@ jobs:
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          $releases = Invoke-RestMethod 'https://storage.googleapis.com/flutter_infra_release/flutter/releases/releases_windows.json'
+          $releases = Invoke-RestMethod 'https://storage.googleapis.com/flutter_infra_release/releases/releases_windows.json'
           $release = $releases.releases | Where-Object { $_.version -eq '3.32.8' -and $_.channel -eq 'stable' } | Select-Object -First 1
           if (-not $release) { throw 'Flutter release not found' }
           $zip = Join-Path $env:RUNNER_TEMP 'flutter.zip'
