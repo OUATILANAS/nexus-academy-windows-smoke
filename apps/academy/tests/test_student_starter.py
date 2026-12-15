@@ -15,6 +15,33 @@ spec.loader.exec_module(launcher)
 
 
 class StudentStarterTests(unittest.TestCase):
+    def test_windows_batch_uses_cmd_and_quotes_sdk_path(self):
+        command = launcher.platform_command([r'C:\School & Work\flutter\bin\flutter.bat', '--version', '--machine'], windows=True)
+        self.assertIn('/d /s /c ""C:\\School & Work\\flutter\\bin\\flutter.bat" --version --machine"', command)
+
+    def test_windows_native_executable_is_not_wrapped(self):
+        command = [r'C:\NEXUS\.venv\Scripts\python.exe', '-m', 'pip', 'install', 'fastapi']
+        self.assertEqual(launcher.platform_command(command, windows=True), command)
+
+    def test_mac_flutter_script_runs_directly(self):
+        command = ['/Users/student/flutter/bin/flutter', 'build', 'web']
+        self.assertEqual(launcher.platform_command(command, windows=False), command)
+
+    @unittest.skipUnless(launcher.os.name == 'nt', 'Real Windows batch execution')
+    def test_windows_batch_runs_from_path_with_spaces_and_ampersand(self):
+        with tempfile.TemporaryDirectory(prefix='NEXUS & student ') as temp:
+            batch = Path(temp) / 'flutter.cmd'
+            batch.write_text('@echo off\necho %1\n', encoding='utf-8')
+            result = launcher.subprocess.run(launcher.platform_command([str(batch), 'batch-ok']), capture_output=True, text=True, check=True)
+            self.assertEqual(result.stdout.strip(), 'batch-ok')
+
+    @unittest.skipUnless(launcher.os.name == 'nt', 'Windows SDK selection')
+    def test_windows_selects_batch_not_unix_flutter_script(self):
+        from types import SimpleNamespace
+        with patch.object(launcher.shutil, 'which', return_value=r'C:\src\flutter\bin\flutter.bat') as which, patch.object(launcher.Path, 'is_file', return_value=True), patch.object(launcher.subprocess, 'run', return_value=SimpleNamespace(returncode=0, stdout='{"frameworkVersion":"3.32.8"}')):
+            self.assertTrue(launcher.find_flutter().endswith('flutter.bat'))
+            which.assert_called_once_with('flutter.bat')
+
     def test_archive_preserves_every_original_source_byte(self):
         source = ROOT.parents[1] / 'output/pdf/NEXUS_AI_Illustrated_Guide_Source.zip'
         with ZipFile(source) as original, ZipFile(ROOT / 'dist/downloads/NEXUS_Student_Starter.zip') as starter:

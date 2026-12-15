@@ -41,14 +41,32 @@ def check_port(port: int) -> None:
             raise RuntimeError(f'Port {port} is already in use. Close your previous NEXUS terminal and try again. No existing server was stopped.') from error
 
 
+def platform_command(command: list[str], *, windows: bool | None = None) -> list[str] | str:
+    """Windows batch files need cmd.exe; never execute Flutter's Unix script."""
+    if windows is None:
+        windows = os.name == 'nt'
+    if windows and command[0].lower().endswith(('.bat', '.cmd')):
+        interpreter = str(Path(os.environ.get('SystemRoot', r'C:\Windows')) / 'System32' / 'cmd.exe')
+        # cmd /s strips the outer pair, leaving the batch path quoted even
+        # when the SDK folder contains spaces or an ampersand.
+        arguments = subprocess.list2cmdline(command[1:])
+        return f'{subprocess.list2cmdline([interpreter])} /d /s /c ""{command[0]}" {arguments}"'
+    return command
+
+
 def find_flutter() -> str:
-    candidates = [shutil.which('flutter')]
+    candidates = [shutil.which('flutter.bat' if os.name == 'nt' else 'flutter')]
     if os.name != 'nt':
         candidates += [str(Path.home() / 'flutter/bin/flutter')]
     for candidate in candidates:
         if not candidate or not Path(candidate).is_file():
             continue
-        result = subprocess.run([candidate, '--version', '--machine'], capture_output=True, text=True)
+        try:
+            result = subprocess.run(platform_command([candidate, '--version', '--machine']), capture_output=True, text=True)
+        except OSError as error:
+            if getattr(error, 'winerror', None) == 193:
+                raise RuntimeError('Windows could not run this Flutter SDK. Install the Windows Flutter 3.32.8 ZIP from the official archive (not the Mac/Linux SDK), extract it to C:\\src\\flutter, and reopen START_WINDOWS.bat. Keep your project and database.') from error
+            raise
         if result.returncode == 0:
             try:
                 version = json.loads(result.stdout)['frameworkVersion']
@@ -96,7 +114,7 @@ def initialize_config(root: Path) -> None:
 
 
 def run(command: list[str], cwd: Path, env: dict[str, str]) -> None:
-    subprocess.run(command, cwd=cwd, env=env, check=True)
+    subprocess.run(platform_command(command), cwd=cwd, env=env, check=True)
 
 
 def wait_ready(process: subprocess.Popen, url: str) -> None:
