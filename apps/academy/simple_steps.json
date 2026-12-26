@@ -1,0 +1,207 @@
+{
+  "1": [
+    "Download the student starter ZIP. Extract it into a new folder. Do not open files inside the ZIP preview.",
+    "Open the extracted folder in VS Code. You should see START_NEXUS.py and project_reference beside each other. Choose Terminal \u2192 New Terminal.",
+    "Go to lesson 2. Keep this folder open; you will run one command there. The other lessons explain the code after the app works."
+  ],
+  "2": [
+    "Install Python 3.12 and Flutter 3.32.8 using the links below. Close and reopen your terminal after installation.",
+    "Open the folder from lesson 1. Check that START_NEXUS.py is visible. In VS Code, choose Terminal \u2192 New Terminal.",
+    "Choose your computer below. Windows: double-click START_WINDOWS.bat in the extracted folder. Mac: double-click START_MAC.command. You can also run the command shown below. No manual environment activation is needed.",
+    "Wait until the terminal says READY. The first run downloads packages and builds the app, so it can take a few minutes. Keep the terminal open.",
+    "The browser opens http://localhost:15188. Click Explore a demo workspace. No account or paid AI key is needed.",
+    "Create a task, then refresh. Your task should still be there. Complete it and find it under Tasks \u2192 Completed.",
+    "Open AI assistant. Keep Demo - simulated selected, send a message and wait for Response saved.",
+    "To stop, press Ctrl+C in the terminal. Next time, run the same start command. Your saved work stays in the project folder."
+  ],
+  "3": [
+    "Open models.py in the reference files. Find the fields that connect tasks, projects and workspaces.",
+    "Find the version field: it prevents old edits from overwriting new ones. If you change fields, create and review a database migration using the guide commands.",
+    "Test migrations on a fresh database. Check that records can only be loaded from the signed-in user's workspace."
+  ],
+  "4": [
+    "Open security.py. Find how passwords are checked and stored as hashes, rather than readable text.",
+    "Follow login, refresh and logout in the code. Refresh must replace the old secret, and logout must block later requests.",
+    "Check the cookie and session rules in the full guide. Never print passwords or tokens in logs."
+  ],
+  "5": [
+    "Open repository.py. Find the check that the user owns the workspace.",
+    "Follow a task update. Check its project belongs to the same workspace, and an old version returns error 409.",
+    "Complete a task in the app. Show the new status only after the server confirms the save. Compare the before/after images."
+  ],
+  "6": [
+    "Open lib/main.dart. Find ProviderScope, which shares app state with widgets.",
+    "Open core/providers.dart. Follow how the app loads a workspace and saves a change.",
+    "Check that saving refreshes shared data, and leaving a screen does not cause late updates to a closed screen."
+  ],
+  "7": [
+    "Open the theme files and find the shared colors, spacing and font sizes.",
+    "Resize the browser from desktop to phone width. Check the layout adapts.",
+    "Check loading, empty, error and saved states. Errors need Retry, and controls must work with the keyboard."
+  ],
+  "8": [
+    "Open app.dart. Follow how the app restores a login session and selects the first page.",
+    "Type in a draft, change pages and return. Check the draft remains.",
+    "Test Back, direct links and resizing. Hidden pages should not keep animating or take keyboard focus."
+  ],
+  "9": [
+    "Open motion_widgets.dart. Find the shared animation settings and reduced-motion rule.",
+    "Start a save. It should begin immediately and block repeated Save clicks.",
+    "Show Saved only after success. Make a save fail and check that Retry is available."
+  ],
+  "10": [
+    "Open particle_core.dart. Find how dots form a rotating sphere.",
+    "Run the isolated widget using the lesson setup. Try reduced motion and hide the screen; the animation should stop.",
+    "Connect real app states through the core activity controller. Do not show voice or collaboration as working services."
+  ],
+  "11": [
+    "Open project_transition.dart and run it with the Flutter lesson setup.",
+    "Find the matching Hero tags on the project card and its destination.",
+    "Open a project and go Back. Keep list position and keyboard focus. Test reduced motion too."
+  ],
+  "12": [
+    "Open saved_task.dart and run the isolated lesson.",
+    "While saving, leave the task in its old column and block duplicate clicks.",
+    "Move it only after success. On failure, keep the old status and offer Retry."
+  ],
+  "13": [
+    "Open focus_layout.dart and run the isolated lesson.",
+    "Type a draft. Enter and exit focus mode. The same text must remain.",
+    "Test phone width and reduced motion. Keep a visible Exit control and support Escape or Back in the app shell."
+  ],
+  "14": [
+    "Open the chat function in main.py. Find the conversation and model permission checks.",
+    "Follow the incoming text stream to the Flutter client.",
+    "Interrupt a response. Incomplete text must be marked unsaved; only finished responses are saved."
+  ],
+  "15": [
+    "Open providers.py. Compare the shared provider interface with the demo implementation.",
+    "Use the demo provider to test without a paid API key.",
+    "Keep keys on the server. Let users choose local or cloud; never silently switch their data to cloud."
+  ],
+  "16": [
+    "Open budgets.py. Find how the lesson stores costs as whole micro-units.",
+    "Follow a run: reserve its maximum allowed cost, then settle the known final usage once.",
+    "Test duplicate runs and timeouts. Unknown usage needs review, not an automatic assumption that it was free."
+  ],
+  "17": [
+    "Open the memory lesson files. Find consent, expiry, enabled state and version fields.",
+    "Check that disabled, expired or unauthorized memories are excluded before AI context is built.",
+    "Show the user which memories will be used. Deleting a memory must remove it from indexes and future context too."
+  ],
+  "18": [
+    "Open the notes code. Keep the original note text as Markdown.",
+    "Create and edit a note through the existing save and version checks.",
+    "Add stored revisions before offering Restore, and stored links before claiming backlinks work."
+  ],
+  "19": [
+    "Open the graph lesson. Use only authorized records and real stored relationships.",
+    "Try pan, zoom and node selection. Keep graph positions separate from the screen view.",
+    "Offer a readable list and reduced-motion support. Stop movement when the layout settles."
+  ],
+  "20": [
+    "Open the upload and chunking lesson. Check permissions, file size and actual file type before parsing.",
+    "Parse in a restricted worker. Keep page numbers and text positions when splitting text into chunks.",
+    "Show processing and Retry states. Deletion must remove both the original file and its generated data."
+  ],
+  "21": [
+    "Open the retrieval lesson. Use the supplied test embeddings so no paid key is needed.",
+    "Search only documents the user may access. Check each citation points to a retrieved source.",
+    "Test a question the documents cannot answer. A source ID alone does not prove an answer is correct."
+  ],
+  "22": [
+    "Open the productivity lesson. Separate due dates from calendar times and time zones.",
+    "Calculate focus time from saved start, pause and end times, not animation frames.",
+    "Preview important calendar changes before applying them. Run repeating schedules on the backend and prevent duplicates."
+  ],
+  "23": [
+    "Open the tool and approval lesson. Give every tool validated inputs and permission checks.",
+    "For an important change, show exactly what will happen before asking for approval.",
+    "Approve only that exact proposal, use it once, and recheck access, budget and cancellation before running it."
+  ],
+  "24": [
+    "Open the agent lesson. Set allowed tools, data access, maximum steps, time and budget.",
+    "Run only the supplied read-only tools in the tutorial. Save each real run status.",
+    "Test cancellation and limits. Child agents share the parent's budget and cannot delegate forever."
+  ],
+  "25": [
+    "Open the agent editor and monitor lesson. Validate model, permissions and budget fields.",
+    "Save a fixed agent definition before starting a run. Load real saved events for the monitor.",
+    "Show clear statuses. Connect Cancel and Approve to real actions; animate only actual delegation events."
+  ],
+  "26": [
+    "Open the workflow engine lesson. Give nodes stable IDs and typed inputs and outputs.",
+    "Reject missing dependencies, duplicate IDs and cycles. Run a node only after its dependencies finish.",
+    "Save real outputs and statuses. Add approvals, cancellation, retry limits and budgets before production use."
+  ],
+  "27": [
+    "Open the workflow canvas lesson. Keep node positions separate from zoom and pan.",
+    "Drag a node, update its lines and save its position after dropping.",
+    "Validate connections in the workflow service. Add keyboard movement and use only real run events for activity effects."
+  ],
+  "28": [
+    "Open the OAuth lesson. Explain requested permissions before asking the user to connect an account.",
+    "Create and check one-time state and PKCE values on the server before exchanging the returned code.",
+    "Encrypt tokens. Show Connected only after a real API request succeeds, and handle revoked or expired access."
+  ],
+  "29": [
+    "Open the integration lesson. List only capabilities each connector supports.",
+    "Use a maintained MCP library with a reviewed server configuration and normal tool permission rules.",
+    "Treat external replies as untrusted. Show Connected only after a real permitted check succeeds."
+  ],
+  "30": [
+    "Open the voice lesson. Ask for microphone access only after the user presses its control.",
+    "Animate real captured audio levels. Send authorized audio for transcription, then use normal assistant permission checks.",
+    "Offer text controls. Stop recording or playback on interruption or when the platform requires it."
+  ],
+  "31": [
+    "Open the command lesson. Keep searching separate from actions that change data.",
+    "Turn a command into an editable preview, then validate it.",
+    "Ask for approval for important changes. Cancel stale searches and keep keyboard selection working."
+  ],
+  "32": [
+    "Open the analytics lesson. Record real completion, focus and usage events after saves succeed.",
+    "Choose a workspace and date range. Ignore duplicate events and explain what each chart counts.",
+    "Use real results and provide a table. Mark missing or estimated data clearly."
+  ],
+  "33": [
+    "Open the offline lesson. Store pending edits with the server version they started from.",
+    "Send each change with a unique request key. Reject stale edits and reused keys with different content.",
+    "Let users resolve conflicts. Stop sync when access is lost and keep each account's cache separate."
+  ],
+  "34": [
+    "Open the privacy lesson. Export all owned records, excluding secrets.",
+    "Require the specified confirmation and password before deleting an account.",
+    "Delete related records and jobs too. Explain backup retention separately."
+  ],
+  "35": [
+    "Open the code reference below and run the Python lesson test commands.",
+    "Read failures before changing code. Test both expected successes and rejected requests.",
+    "Keep paid network calls mocked. Record actual results; lesson tests are not a complete security audit."
+  ],
+  "36": [
+    "Run the Flutter lesson tests in the reference files.",
+    "Check pending and failed saves do not show success or move tasks early.",
+    "Test draft retention, 320px width, Back navigation, dragging, hidden animations and reduced motion."
+  ],
+  "37": [
+    "Open the Docker and deployment files. Use strong secrets and never put them in frontend code.",
+    "Start the database and run migrations. Redis and MinIO still need application wiring in this baseline.",
+    "Run release checks. Add HTTPS, shared quotas, spending limits, monitoring and tested backups before production use."
+  ],
+  "38": [
+    "Use the screen list to choose one next feature. Reuse existing repositories and feature folders.",
+    "Build working storage and services before adding monitors or charts.",
+    "Keep unfinished screens clearly unavailable. Test loading, empty, error, saved, keyboard and phone layouts."
+  ],
+  "39": [
+    "Find Python lessons in code_examples/python, Flutter lessons in code_examples/flutter, and the runnable app in project_reference.",
+    "Run the included tests. Integrate one small working feature at a time.",
+    "After changing the app, rerun its original tests. Record passed checks, blockers and remaining work in docs/PROGRESS.md."
+  ],
+  "40": [
+    "Use the illustrated ZIP with web/index.html. Follow setup commands for your folder layout.",
+    "Keep API address, browser port and allowed origin consistent. Preserve an existing .env and database.",
+    "Compare your actual test results with the recorded verification. Separate working baseline features from future services."
+  ]
+}

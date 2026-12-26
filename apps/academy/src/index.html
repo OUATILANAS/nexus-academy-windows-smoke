@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Build your own NEXUS AI workspace with the illustrated course, exact source files, local commands and self-check challenges.">
+  <meta name="theme-color" content="#f7f5f0"><title>NEXUS Academy — Build your AI workspace</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menu-button" aria-label="Open curriculum" aria-expanded="false"></button>
+    <a class="brand" href="#/" aria-label="NEXUS Academy home"><span class="brand-symbol" aria-hidden="true">n</span><span class="brand-wordmark">NEXUS Academy</span></a>
+    <div class="top-actions"><div id="header-language"></div><button class="search-trigger" id="search-button" aria-label="Search lessons, files, commands"><span class="search-icon"></span><span>Search lessons, files, commands</span><kbd>⌘ K</kbd></button><a id="header-progress" class="header-progress" href="#/curriculum" aria-label="Course progress"></a><a class="top-files" href="#/files">Files</a><button class="icon-button" id="theme-button" aria-label="Switch to dark theme"></button></div>
+  </header>
+  <div id="storage-warning" class="storage-warning" hidden></div>
+  <button class="drawer-scrim" id="drawer-scrim" aria-label="Close curriculum" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="Course curriculum"><div id="sidebar-content"></div></aside>
+  <main id="main" tabindex="-1"><div class="boot-state"><span class="boot-spinner"></span><p>Opening your build notebook…</p></div></main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="search-dialog" aria-labelledby="search-title"><div class="dialog-header"><h2 id="search-title">Find your next step</h2><button class="icon-button close-dialog" aria-label="Close search"></button></div><label class="sr-only" for="global-search">Search lessons, files, commands</label><input id="global-search" type="search" placeholder="Search lessons, files, commands" autocomplete="off"><div id="search-results"></div><p class="dialog-help">Search all 40 lessons and supplied source files.</p></dialog>
+  <dialog id="file-dialog" aria-labelledby="file-title"><div class="dialog-header"><h2 id="file-title">Source preview</h2><button class="icon-button close-dialog" aria-label="Close file preview"></button></div><div id="file-preview"></div></dialog>
+  <dialog id="image-dialog" aria-labelledby="image-title"><div class="dialog-header"><h2 id="image-title">Expected result</h2><button class="icon-button close-dialog" aria-label="Close image"></button></div><div id="image-preview"></div></dialog>
+  <dialog id="glossary-dialog" aria-labelledby="glossary-title"><div class="dialog-header"><h2 id="glossary-title">New to these words?</h2><button class="icon-button close-dialog" aria-label="Close glossary"></button></div><dl><dt>Terminal</dt><dd>The app where you type commands.</dd><dt>Repository</dt><dd>Your project folder and its source files.</dd><dt>API</dt><dd>The server the app talks to.</dd><dt>Migration</dt><dd>A script that updates database tables.</dd></dl></dialog>
+  <input type="file" id="progress-import" accept="application/json,.json" hidden>
+</body></html>

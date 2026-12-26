@@ -1,0 +1,954 @@
+{
+  "lessons": [
+    [
+      "اختيار بنية المشروع الصحيحة",
+      [
+        "نزّل حزمة بدء الطلاب وفكّ ZIP في مجلد جديد. لا تعمل داخل معاينة الملف المضغوط.",
+        "افتح المجلد المستخرج في VS Code. يجب أن يظهر START_NEXUS.py بجانب project_reference. اختر Terminal ثم New Terminal.",
+        "انتقل إلى الدرس 2 واترك هذا المجلد مفتوحًا. ستنفذ أمرًا واحدًا فيه. تشرح الدروس التالية الشيفرة بعد تشغيل التطبيق."
+      ],
+      "جهّز مجلدًا قابلًا لإعادة البناء بالمصادر الكاملة وحدد جذر التطبيق ومجلد الأمثلة."
+    ],
+    [
+      "بناء تطبيق الويب وتشغيله",
+      [
+        "ثبّت Python 3.12 وFlutter 3.32.8 من الروابط أدناه، ثم أغلق الطرفية وافتحها مجددًا.",
+        "افتح مجلد الدرس 1 وتحقق من ظهور START_NEXUS.py. في VS Code، اختر Terminal ثم New Terminal.",
+        "اختر نظامك أدناه. في Windows افتح START_WINDOWS.bat بالنقر المزدوج، وفي Mac افتح START_MAC.command. يمكنك أيضًا تنفيذ الأمر المعروض. لا تحتاج إلى تفعيل البيئة يدويًا.",
+        "انتظر ظهور READY. يحتاج التشغيل الأول إلى تنزيل الحزم وبناء التطبيق وقد يستغرق دقائق. اترك الطرفية مفتوحة.",
+        "يفتح المتصفح http://localhost:15188. اضغط Explore a demo workspace. لا تحتاج إلى حساب أو مفتاح مدفوع.",
+        "أنشئ مهمة وحدّث الصفحة؛ يجب أن تبقى. أكملها وابحث عنها في Tasks ثم Completed.",
+        "افتح AI assistant واترك Demo - simulated محددًا، وأرسل رسالة وانتظر Response saved.",
+        "للإيقاف اضغط Ctrl+C في الطرفية. في المرة التالية نفّذ الأمر نفسه. تبقى بياناتك في مجلد المشروع."
+      ],
+      "شغّل التطبيق بأمر واحد، ثم تحقق من حفظ مهمة ورد تجريبي."
+    ],
+    [
+      "نماذج البيانات وترحيلات القاعدة",
+      [
+        "افتح models.py وحدد الحقول التي تربط المهام والمشاريع ومساحات العمل.",
+        "ابحث عن حقل version الذي يحمي التعديلات الحديثة. إذا غيّرت بنية البيانات، أنشئ ترحيلًا وراجعه.",
+        "اختبر الترحيلات على قاعدة فارغة. يجب أن يقتصر كل استعلام على مساحة العمل المصرّح بها."
+      ],
+      "افهم علاقات البيانات والإصدارات والترحيلات دون توسيع صلاحيات الوصول."
+    ],
+    [
+      "المصادقة وتجديد الجلسات وإلغاؤها",
+      [
+        "افتح security.py وتحقق من حفظ كلمات المرور كتجزئات، لا كنص مقروء.",
+        "تتبّع تسجيل الدخول والتجديد والخروج. يجب أن يستبدل التجديد السر القديم، وأن يمنع الخروج الطلبات اللاحقة.",
+        "راجع قواعد ملفات الارتباط والجلسات في الدليل. لا تسجّل كلمات المرور أو الرموز السرية في السجلات."
+      ],
+      "تحقق من دورة تسجيل الدخول والتجديد والإلغاء مع حماية الأسرار."
+    ],
+    [
+      "صلاحيات الوصول وإصدارات المهام",
+      [
+        "افتح repository.py وحدد التحقق من ملكية مساحة العمل.",
+        "تتبّع تحديث المهمة. يجب أن ينتمي مشروعها إلى المساحة نفسها، وأن يُرفض الإصدار القديم بالخطأ 409.",
+        "أكمل مهمة في التطبيق. لا تعرض الحالة الجديدة إلا بعد تأكيد الخادم. قارن صورتي قبل الحفظ وبعده."
+      ],
+      "تحقق من ملكية المساحات ورفض التحديثات القديمة قبل تأكيد المهمة."
+    ],
+    [
+      "بدء Flutter وحقن الاعتماديات",
+      [
+        "افتح lib/main.dart. يشارك ProviderScope حالة التطبيق مع عناصر الواجهة.",
+        "في core/providers.dart، تتبّع تحميل مساحة العمل وحفظ التغييرات.",
+        "حدّث البيانات المشتركة بعد الحفظ. لا تحدّث شاشة أُغلقت بعد انتهاء طلب متأخر."
+      ],
+      "تتبّع بدء Flutter وتحديث البيانات المشتركة عبر Riverpod."
+    ],
+    [
+      "السمات والشاشات المتجاوبة وحالات الواجهة",
+      [
+        "حدد الألوان والمسافات وأحجام الخطوط في السمة المشتركة.",
+        "غيّر حجم المتصفح من سطح المكتب إلى الهاتف وتحقق من تكيّف التصميم.",
+        "اختبر التحميل والفراغ والخطأ والنجاح. أضف إعادة المحاولة ودعم لوحة المفاتيح."
+      ],
+      "اختبر السمات وواجهة متجاوبة بحالات واضحة للتحميل والخطأ والنجاح."
+    ],
+    [
+      "التنقل وبدء التشغيل والاحتفاظ بالحالة",
+      [
+        "افتح app.dart وتتبّع استعادة الجلسة واختيار الصفحة الأولى.",
+        "اكتب مسودة، وانتقل إلى صفحة أخرى ثم عُد. يجب أن يبقى النص.",
+        "اختبر الرجوع والروابط المباشرة وتغيير الحجم. يجب ألا تتحرك الشاشات المخفية أو تستقبل التركيز."
+      ],
+      "حافظ على المسودات وسجل التنقل مع استعادة الجلسة دون تعطيل."
+    ],
+    [
+      "سياسة الحركة وتأكيد الإجراءات",
+      [
+        "في motion_widgets.dart، حدد إعدادات الحركة المشتركة وقاعدة تقليلها.",
+        "ابدأ الحفظ فورًا وامنع النقرات المتكررة أثناءه.",
+        "اعرض تأكيد الحفظ بعد النجاح فقط. اختبر فشل الحفظ وإمكانية إعادة المحاولة."
+      ],
+      "اربط الحركة بعمليات حفظ مؤكدة فعلًا واحترم تقليل الحركة."
+    ],
+    [
+      "نواة الذكاء الاصطناعي المتحركة",
+      [
+        "افتح particle_core.dart وحدد كيف تشكل النقاط كرة دوّارة.",
+        "شغّل عنصر الواجهة المعزول. قلّل الحركة وأخفِ الشاشة؛ يجب أن تتوقف الحركة.",
+        "اربط النواة بأحداث التطبيق الفعلية. لا تعرض الصوت أو تعاون الوكلاء كخدمات مكتملة."
+      ],
+      "ادرس كرة مرسومة برمجيًا وحالاتها الفعلية وإيقاف حركتها عند إخفائها."
+    ],
+    [
+      "الانتقال من بطاقة المشروع إلى مساحته",
+      [
+        "افتح project_transition.dart وشغّل مثال Flutter المعزول.",
+        "حدد وسوم Hero المتطابقة على البطاقة وصفحة الوجهة.",
+        "افتح مشروعًا ثم عُد. حافظ على موضع التمرير والتركيز، واختبر تقليل الحركة."
+      ],
+      "اختبر انتقال Hero محليًا إلى مشروع، دون اعتباره خدمة بعيدة مكتملة."
+    ],
+    [
+      "تحريك بطاقة كانبان بعد الحفظ",
+      [
+        "افتح saved_task.dart وشغّل المثال المعزول.",
+        "أبقِ المهمة في عمودها الأصلي أثناء الحفظ وامنع النقرات المكررة.",
+        "حرّكها بعد النجاح فقط. عند الفشل، أبقِ الحالة السابقة وأتح إعادة المحاولة."
+      ],
+      "أبقِ المهمة في حالتها السابقة حتى تأكيد نجاح الحفظ."
+    ],
+    [
+      "وضع التركيز دون فقدان المسودة",
+      [
+        "افتح focus_layout.dart وشغّل المثال.",
+        "اكتب مسودة وفعّل وضع التركيز ثم اخرج منه. يجب أن يبقى النص نفسه.",
+        "اختبر الهاتف وتقليل الحركة. وفّر زر خروج واضحًا ودعم Escape أو الرجوع."
+      ],
+      "فعّل وضع التركيز دون إعادة إنشاء المحرر أو فقدان المسودة."
+    ],
+    [
+      "بث ردود المساعد وإلغاؤها",
+      [
+        "في دالة chat داخل main.py، حدد فحوص صلاحية المحادثة والنموذج.",
+        "تتبّع تدفق النص إلى تطبيق Flutter.",
+        "اقطع الرد قبل اكتماله. يجب تمييزه بأنه غير محفوظ؛ لا يُحفظ إلا الرد المكتمل."
+      ],
+      "افهم بث الردود واحفظ فقط ما تأكد اكتماله."
+    ],
+    [
+      "النماذج ومزوّدو الذكاء الاصطناعي",
+      [
+        "قارن الواجهة المشتركة في providers.py بالمزوّد التجريبي.",
+        "استخدم المزوّد التجريبي للاختبار دون مفتاح مدفوع.",
+        "احتفظ بالمفاتيح على الخادم. دع المستخدم يختار المحلي أو السحابي، دون تحويل خفي للسحابة."
+      ],
+      "قارن المزوّدين خلف واجهة مشتركة دون كشف المفاتيح أو التحويل الخفي للسحابة."
+    ],
+    [
+      "حجز ميزانية التنفيذ بشكل دائم",
+      [
+        "افتح budgets.py وحدد تخزين التكاليف بوحدات صغيرة صحيحة، لا بأعداد عائمة.",
+        "تتبّع التنفيذ: احجز الحد الأقصى المسموح، ثم سوِّ الاستهلاك المعروف مرة واحدة.",
+        "اختبر التكرار وانتهاء المهلة. الاستهلاك المجهول يحتاج إلى مراجعة، ولا يُفترض أنه مجاني."
+      ],
+      "احجز الميزانية قبل التنفيذ وراجع الاستهلاك المجهول دون فوترة مكررة."
+    ],
+    [
+      "الذاكرة والموافقة والإصدارات والتصفية",
+      [
+        "حدد حقول الموافقة والانتهاء والتفعيل والإصدار في مثال الذاكرة.",
+        "استبعد الذكريات المعطلة أو المنتهية أو غير المصرح بها قبل بناء سياق الذكاء الاصطناعي.",
+        "اعرض الذكريات المستخدمة. يجب أن يزيل الحذف الذكرى من الفهارس والسياقات المستقبلية أيضًا."
+      ],
+      "طبّق الموافقة والإصدار والانتهاء قبل تضمين الذاكرة في السياق."
+    ],
+    [
+      "ملاحظات Markdown والمراجعات والروابط",
+      [
+        "افتح شيفرة الملاحظات واحتفظ بالنص الأصلي بصيغة Markdown.",
+        "أنشئ ملاحظة وعدّلها عبر إجراءات الحفظ وفحص الإصدار الحالية.",
+        "خزّن المراجعات قبل تقديم الاستعادة، وخزّن الروابط قبل الإعلان عن عمل الروابط الخلفية."
+      ],
+      "احفظ ملاحظات Markdown وميّز الوظائف الحالية عن المراجعات والروابط التي تحتاج إلى دمج."
+    ],
+    [
+      "رسم المعرفة بعلاقات حقيقية",
+      [
+        "استخدم البيانات المصرّح بها والعلاقات المخزنة فعلًا فقط.",
+        "اختبر التحريك والتكبير والاختيار. افصل إحداثيات الرسم عن إحداثيات الشاشة.",
+        "وفّر قائمة مقروءة ودعم تقليل الحركة. أوقف الحركة عند استقرار التخطيط."
+      ],
+      "اعرض علاقات حقيقية مصرحًا بها مع تنقل وبدائل ميسّرة."
+    ],
+    [
+      "رفع الملفات بأمان وتقسيم النص",
+      [
+        "تحقق من الصلاحيات وحجم الملف ونوعه الفعلي قبل تحليله.",
+        "حلّل الملف في عامل محدود الموارد. احتفظ بأرقام الصفحات ومواضع النص عند تقسيمه.",
+        "اعرض حالة المعالجة وإعادة المحاولة. يجب أن يزيل الحذف الملف الأصلي والبيانات الناتجة عنه."
+      ],
+      "تحقق من الملفات قبل تحليلها واحتفظ بالمصدر عند تقسيم المستندات."
+    ],
+    [
+      "البحث الدلالي والتحقق من المصادر وpgvector",
+      [
+        "استخدم تضمينات الاختبار المرفقة للعمل دون مفتاح مدفوع.",
+        "ابحث في المستندات المصرح بها فقط. تحقق من أن كل استشهاد يشير إلى مصدر مسترجع.",
+        "اختبر سؤالًا لا تجيب عنه المستندات. وجود معرف مصدر وحده لا يثبت صحة الادعاء."
+      ],
+      "استرجع أدلة مصرحًا بها وتحقق من دعم الاستشهادات، بما في ذلك الأسئلة دون إجابة."
+    ],
+    [
+      "الإنتاجية والتركيز وأساسيات التقويم",
+      [
+        "افصل تواريخ استحقاق المهام عن أوقات التقويم ومناطقها الزمنية.",
+        "احسب وقت التركيز من أوقات البدء والتوقف والنهاية المحفوظة، لا من إطارات الحركة.",
+        "اعرض معاينة التغييرات المهمة قبل تنفيذها. شغّل المواعيد المتكررة على الخادم مع منع التكرار."
+      ],
+      "ميّز بين الاستحقاقات والأحداث ومدة التركيز، مع الموافقة على التغييرات المهمة."
+    ],
+    [
+      "أدوات آمنة وموافقات محددة",
+      [
+        "تحقق من مدخلات كل أداة وصلاحيات استخدامها.",
+        "قبل تغيير مهم، اعرض بدقة الإجراء المقترح.",
+        "تخص الموافقة ذلك المقترح فقط ولمرة واحدة. أعد فحص الوصول والميزانية والإلغاء قبل التنفيذ."
+      ],
+      "اربط الصلاحيات والموافقة بمقترح محدد قبل أي أداة ذات أثر مهم."
+    ],
+    [
+      "تنسيق الوكلاء ضمن حدود واضحة",
+      [
+        "حدد أدوات الوكيل ووصوله وميزانيته وعدد خطواته ومدة تنفيذه.",
+        "استخدم أدوات القراءة المرفقة فقط في المثال، واحفظ حالات التنفيذ الفعلية.",
+        "اختبر الإلغاء والحدود. يتشارك الوكلاء الفرعيون ميزانية الأصل ولا يمكنهم التفويض بلا نهاية."
+      ],
+      "حدّ وقت الوكلاء وخطواتهم ووصولهم وميزانيتهم واختبر الإلغاء."
+    ],
+    [
+      "محرر الوكلاء ومراقبة التنفيذ",
+      [
+        "تحقق من حقول النموذج والصلاحيات والميزانية.",
+        "احفظ إصدارًا ثابتًا من تعريف الوكيل قبل تشغيله. اعرض الأحداث المحفوظة فعلًا.",
+        "اعرض حالات واضحة. اربط الإلغاء والموافقة بإجراءات حقيقية، ولا تحرك مسارات تفويض وهمية."
+      ],
+      "تحقق من تعريفات الوكلاء واعرض الأحداث المحفوظة فعلًا."
+    ],
+    [
+      "تنفيذ سير عمل بعد التحقق منه",
+      [
+        "امنح العقد معرفات ثابتة ومدخلات ومخرجات محددة الأنواع.",
+        "ارفض الاعتماديات المفقودة والمعرفات المكررة والدورات. لا تشغّل عقدة قبل انتهاء اعتمادياتها.",
+        "احفظ المخرجات والحالات، وأضف الموافقات والإلغاء وحدود المحاولات والميزانية قبل الإنتاج."
+      ],
+      "تحقق من الاعتماديات قبل تنفيذ عقد سير العمل واحفظ النتائج."
+    ],
+    [
+      "لوحة سير العمل وسحب العقد",
+      [
+        "افصل مواقع العقد عن تكبير العرض وتحريكه.",
+        "اسحب عقدة وحدّث وصلاتها، ثم احفظ موضعها عند الإفلات.",
+        "تحقق من الوصلات في الخدمة. أضف تحكم لوحة المفاتيح واعرض أحداث التنفيذ الحقيقية فقط."
+      ],
+      "حرّك العقد في إحداثيات الرسم واحفظ مواقعها في الوقت المناسب."
+    ],
+    [
+      "OAuth وحالة الاتصال وتبادل الرموز",
+      [
+        "اشرح الصلاحيات المطلوبة قبل طلب ربط حساب خارجي.",
+        "أنشئ قيم state وPKCE وتحقق منها على الخادم قبل تبادل الرمز.",
+        "شفّر الرموز. اعرض متصل بعد نجاح طلب حقيقي فقط، وعالج انتهاء الوصول وإلغاءه."
+      ],
+      "تحقق من خطوات OAuth الفعلية ولا تؤكد الاتصال إلا بعد طلب مصرح به ناجح."
+    ],
+    [
+      "MCP وحدود التكاملات",
+      [
+        "اعرض فقط القدرات المدعومة فعليًا لكل تكامل.",
+        "استخدم مكتبة MCP مدعومة وإعداد خادم موثوقًا وقواعد صلاحيات الأدوات نفسها.",
+        "عامل الردود الخارجية كبيانات غير موثوقة. لا تعرض متصل إلا بعد تحقق فعلي مصرح به."
+      ],
+      "أبقِ قدرات MCP ضمن حدود الصلاحيات نفسها للأدوات المحلية."
+    ],
+    [
+      "الصوت والمعالجة متعددة الوسائط",
+      [
+        "اطلب إذن الميكروفون بعد ضغط المستخدم على الزر المعني فقط.",
+        "حرّك مستويات الصوت الملتقطة فعلًا. حوّل الصوت المصرح به إلى نص مع تطبيق قواعد المساعد المعتادة.",
+        "وفّر التحكم النصي. أوقف التسجيل أو التشغيل عند المقاطعة أو حسب متطلبات المنصة."
+      ],
+      "استخدم صوتًا فعليًا وصلاحيات واضحة وبديلًا نصيًا."
+    ],
+    [
+      "أوامر محددة وبحث ضمن الصلاحيات",
+      [
+        "افصل البحث عن الإجراءات التي تعدّل البيانات.",
+        "حوّل الأمر إلى معاينة قابلة للتعديل ثم تحقق منها.",
+        "اطلب الموافقة للتغييرات المهمة. ألغِ عمليات البحث القديمة وحافظ على التنقل بلوحة المفاتيح."
+      ],
+      "افصل البحث عن التعديل مع التحقق من الأوامر ومعاينتها."
+    ],
+    [
+      "التحليلات التاريخية وبيانات التقدم",
+      [
+        "سجّل أحداث الإكمال والتركيز والاستخدام الحقيقية بعد نجاح الحفظ.",
+        "اختر مساحة وفترة زمنية. تجاهل الأحداث المكررة واشرح ما تحسبه الرسوم.",
+        "استخدم نتائج فعلية مع جدول بديل. ميّز البيانات المفقودة أو المقدرة بوضوح."
+      ],
+      "ابنِ التحليلات من أحداث محفوظة وميّز التقديرات والبيانات المفقودة."
+    ],
+    [
+      "العمل دون اتصال والتعارضات ومنع التكرار",
+      [
+        "احفظ التعديلات المعلقة مع إصدار الخادم الذي بدأت منه.",
+        "أرسل كل تعديل بمفتاح طلب فريد. ارفض الإصدارات القديمة وإعادة استخدام المفتاح بمحتوى مختلف.",
+        "دع المستخدم يحل التعارضات. أوقف المزامنة عند فقدان الوصول وافصل ذاكرة كل حساب."
+      ],
+      "حافظ على الإصدارات واعرض تعارضات العمل دون اتصال بدل استبدال التعديلات الحديثة."
+    ],
+    [
+      "الخصوصية والتصدير وحذف الحساب",
+      [
+        "صدّر جميع السجلات المملوكة للمستخدم دون الأسرار.",
+        "اطلب التأكيد وكلمة المرور المحددين قبل حذف الحساب.",
+        "احذف السجلات المرتبطة وألغِ المهام أيضًا، واشرح سياسة الاحتفاظ بالنسخ الاحتياطية بشكل مستقل."
+      ],
+      "صدّر البيانات المملوكة واحذف الحساب مع إجراءات الحماية المحددة."
+    ],
+    [
+      "اختبارات خوارزميات Python التعليمية",
+      [
+        "شغّل اختبارات Python بأوامر الدرس.",
+        "اقرأ الإخفاقات قبل تغيير الشيفرة. اختبر النجاح ورفض الطلبات غير المسموح بها.",
+        "حاكِ الاتصالات المدفوعة في الاختبارات. سجّل النتائج الفعلية؛ هذه الاختبارات ليست تدقيقًا أمنيًا شاملًا."
+      ],
+      "شغّل اختبارات Python وسجّل نتائجها الفعلية وحدودها."
+    ],
+    [
+      "اختبارات Flutter للحركة والاستجابة",
+      [
+        "شغّل اختبارات Flutter التعليمية.",
+        "تحقق من أن الحفظ المعلق أو الفاشل لا يعرض نجاحًا ولا يحرك المهمة مبكرًا.",
+        "اختبر بقاء المسودة وعرض 320 بكسل والرجوع والسحب والشاشات المخفية وتقليل الحركة."
+      ],
+      "اختبر الحفظ والمسودات والتفاعلات وتفضيلات الحركة في Flutter."
+    ],
+    [
+      "Docker والتكامل المستمر وإعداد الإنتاج",
+      [
+        "استخدم أسرارًا قوية على الخادم، ولا تضعها في الواجهة الأمامية.",
+        "شغّل القاعدة والترحيلات. ما زال Redis وMinIO يحتاجان إلى الربط بالتطبيق.",
+        "قبل الإنتاج، اختبر الإصدار وHTTPS والحصص المشتركة وحدود الإنفاق والمراقبة والنسخ الاحتياطية."
+      ],
+      "افهم فحوص Docker والتكامل المستمر والأمان المطلوبة قبل الإنتاج."
+    ],
+    [
+      "الشاشات الثلاثون وإعادة الاستخدام وترتيب البناء",
+      [
+        "اختر الميزة التالية من قائمة الشاشات وأعد استخدام المجلدات والمستودعات الحالية.",
+        "ابنِ التخزين والخدمات قبل شاشات المراقبة والرسوم.",
+        "ميّز الشاشات غير المكتملة. اختبر التحميل والفراغ والخطأ والنجاح ولوحة المفاتيح والهاتف."
+      ],
+      "خطط للشاشات كميزات متكاملة مع التخزين والصلاحيات والاختبارات."
+    ],
+    [
+      "خريطة المصادر والتغييرات التالية",
+      [
+        "أمثلة Python في code_examples/python، وFlutter في code_examples/flutter، والتطبيق في project_reference.",
+        "شغّل الاختبارات وادمج ميزة صغيرة مكتملة في كل مرة.",
+        "بعد تغيير التطبيق، أعد اختباراته ووثّق النتائج والعوائق والعمل المتبقي في docs/PROGRESS.md."
+      ],
+      "حدد المصادر الكاملة وادمج ميزة صغيرة متحققًا منها في كل مرة."
+    ],
+    [
+      "نتائج التحقق والاستعادة وحل المشكلات",
+      [
+        "استخدم ZIP المصور الذي يتضمن web/index.html، واتبع أوامر الإعداد المناسبة لبنية مجلداتك.",
+        "اجعل عنوان API ومنفذ المتصفح والأصل المسموح متوافقة. حافظ على .env وقاعدة البيانات الحاليين.",
+        "قارن نتائجك الفعلية بالتحقق الموثق، وميّز وظائف التطبيق الحالية عن الخدمات المستقبلية."
+      ],
+      "أعد تنفيذ التحقق الموثق وميّز التطبيق العامل عن الخدمات المستقبلية."
+    ]
+  ],
+  "ui": {
+    "Academy home": "الرئيسية",
+    "Course overview": "نظرة عامة على الدورة",
+    "Files & resources": "الملفات والموارد",
+    "All lessons and files are unlocked.": "جميع الدروس والملفات متاحة.",
+    "Export progress": "تصدير التقدم",
+    "Import progress": "استيراد التقدم",
+    "Switch theme": "تغيير السمة",
+    "Switch to dark theme": "تفعيل المظهر الداكن",
+    "Switch to light theme": "تفعيل المظهر الفاتح",
+    "Open curriculum": "فتح قائمة الدروس",
+    "Close curriculum": "إغلاق قائمة الدروس",
+    "Search lessons, files, commands": "ابحث عن دروس أو ملفات أو أوامر",
+    "Course progress": "تقدم الدورة",
+    "NEXUS Academy home": "الرئيسية في أكاديمية NEXUS",
+    "Skip to content": "انتقل إلى المحتوى",
+    "Find your next step": "ابحث عن خطوتك التالية",
+    "Close search": "إغلاق البحث",
+    "Close file preview": "إغلاق معاينة الملف",
+    "Close image": "إغلاق الصورة",
+    "Close glossary": "إغلاق المصطلحات",
+    "Source preview": "معاينة الملف المصدري",
+    "Search all 40 lessons and supplied source files.": "ابحث في الدروس الأربعين والملفات المرفقة.",
+    "Start building": "أساسيات البناء",
+    "The living interface": "الواجهة المتحركة",
+    "AI and knowledge": "الذكاء الاصطناعي والمعرفة",
+    "Agents and automation": "الوكلاء والأتمتة",
+    "Advanced experiences": "تجارب متقدمة",
+    "Verification and reference": "التحقق والمراجع",
+    "Run, secure and navigate the local web app.": "شغّل تطبيق الويب المحلي وأمّنه وتنقل فيه.",
+    "Build procedural motion that follows real events.": "ابنِ حركة برمجية ترتبط بالأحداث الحقيقية.",
+    "Explore inference, memory and grounded document answers.": "استكشف الاستدلال والذاكرة والإجابات المستندة إلى الوثائق.",
+    "Learn bounded agents, approvals and workflow execution.": "تعلّم الوكلاء ذوي الحدود والموافقات وتنفيذ سير العمل.",
+    "Extend voice, search, analytics and offline behavior.": "وسّع الصوت والبحث والتحليلات والعمل دون اتصال.",
+    "Test, troubleshoot and plan the next working feature.": "اختبر المشكلات وعالجها وخطط للميزة التالية.",
+    "Completed": "مكتمل",
+    "In progress": "قيد التعلم",
+    "Not started": "لم يبدأ",
+    "CORE": "أساسي",
+    "LAB": "مختبر",
+    "REF": "مرجع",
+    "Extension lab: optional, needs extra services": "مختبر اختياري يحتاج إلى خدمات إضافية",
+    "Reference material": "مواد مرجعية",
+    "Core path: runnable web foundation": "المسار الأساسي: تطبيق ويب قابل للتشغيل",
+    "Course": "الدورة",
+    "Goal": "الهدف",
+    "1 Files": "1 الملفات",
+    "2 Steps": "2 الخطوات",
+    "3 Expected result": "3 النتيجة المتوقعة",
+    "4 Verify": "4 التحقق",
+    "Lesson sections": "أقسام الدرس",
+    "Get the files": "الحصول على الملفات",
+    "Steps": "الخطوات",
+    "Expected result": "النتيجة المتوقعة",
+    "Verify your work": "تحقق من عملك",
+    "Need the full project?": "هل تحتاج إلى المشروع الكامل؟",
+    "Lesson packs contain selected reference files. Use the full source for initial setup.": "حزم الدروس تتضمن ملفات مرجعية مختارة. استخدم المشروع الكامل للإعداد الأولي.",
+    "New to these words?": "هل هذه المصطلحات جديدة عليك؟",
+    "Terminal": "الطرفية",
+    "The app where you type commands.": "التطبيق الذي تكتب فيه الأوامر.",
+    "Repository": "المستودع",
+    "Your project folder and its source files.": "مجلد المشروع وملفاته المصدرية.",
+    "The server the app talks to.": "الخادم الذي يتواصل معه التطبيق.",
+    "Migration": "ترحيل قاعدة البيانات",
+    "A script that updates database tables.": "برنامج يحدّث جداول قاعدة البيانات.",
+    "Code and commands": "الشيفرة والأوامر",
+    "Bash blocks run in your terminal; Dart and Python blocks belong in source files. Keep the working directory named in the guide.": "نفّذ كتل Bash في الطرفية، وضع شيفرة Dart وPython في ملفاتها. التزم بمجلد العمل المحدد في الدليل.",
+    "Guide checkpoints": "نقاط التحقق في الدليل",
+    "Check each result after you verify it locally. Expand Why? for the original instruction and reference image.": "حدّد كل نتيجة بعد التحقق منها محليًا. افتح «لماذا؟» لعرض التعليمات الأصلية والصورة المرجعية.",
+    "Why? / original instruction": "لماذا؟ / التعليمات الأصلية",
+    "Read the full technical guide": "قراءة الدليل التقني الكامل",
+    "See the code and commands above.": "راجع الشيفرة والأوامر أعلاه.",
+    "Extension lab.": "مختبر إضافي.",
+    "The supplied lesson code teaches this behavior. It does not install a completed production service into NEXUS AI. Follow the integration limits below.": "تشرح شيفرة الدرس هذا السلوك، ولا تثبّت خدمة إنتاج مكتملة. التزم بحدود الدمج الموضحة.",
+    "Expected output or behavior": "المخرجات أو السلوك المتوقع",
+    "Expected result · compare with your own run": "نتيجة متوقعة · قارنها بتشغيلك الفعلي",
+    "What should work now": "ما الذي يجب أن يعمل الآن؟",
+    "Common mistakes to check": "أخطاء شائعة يجب فحصها",
+    "Download this reference image": "تنزيل الصورة المرجعية",
+    "Actual app screenshot": "لقطة فعلية للتطبيق",
+    "Isolated lesson widget": "عنصر واجهة تعليمي معزول",
+    "Your app should look like this": "يُفترض أن يبدو تطبيقك بهذا الشكل",
+    "Expected result after this lesson": "النتيجة المتوقعة بعد هذا الدرس",
+    "Previous lesson": "الدرس السابق",
+    "Next lesson": "الدرس التالي",
+    "Review your build course": "مراجعة الدورة",
+    "Adjacent lessons": "الدروس المجاورة",
+    "Check my answer": "تحقق من إجابتي",
+    "Retry as often as you need.": "يمكنك المحاولة قدر ما تحتاج.",
+    "Need a hint?": "هل تحتاج إلى تلميح؟",
+    "Your build notes": "ملاحظاتك أثناء البناء",
+    "Record your local result, command output or a question to revisit.": "دوّن نتيجتك أو مخرجات الأوامر أو سؤالًا للعودة إليه.",
+    "Saved in this browser · included in progress exports.": "محفوظ في هذا المتصفح · مضمن في تصدير التقدم.",
+    "That’s right.": "إجابة صحيحة.",
+    "Not quite. Try again.": "ليست صحيحة تمامًا. حاول مجددًا.",
+    "Mark lesson complete": "تحديد الدرس كمكتمل",
+    "Reopen": "إعادة فتح الدرس",
+    "You can return to any lesson.": "يمكنك العودة إلى أي درس.",
+    "Self-check · progress saved in this browser.": "تحقق ذاتي · التقدم محفوظ في هذا المتصفح.",
+    "All checks ready. You can mark this lesson complete.": "جميع الفحوص جاهزة. يمكنك تحديد الدرس كمكتمل.",
+    "Review course": "مراجعة الدورة",
+    "View code": "عرض الشيفرة",
+    "Preview": "معاينة",
+    "Download": "تنزيل",
+    "Copy": "نسخ",
+    "Copied": "تم النسخ",
+    "Complete supplied file": "الملف المرفق كاملًا",
+    "Download exact file": "تنزيل الملف الأصلي",
+    "Download file": "تنزيل الملف",
+    "Loading the supplied source…": "جارٍ تحميل الملف المصدري…",
+    "Loading file…": "جارٍ تحميل الملف…",
+    "Binary file. Download it to open with the appropriate application.": "ملف ثنائي. نزّله لفتحه بالتطبيق المناسب.",
+    "This binary asset is available as an exact download.": "يمكن تنزيل هذا الملف الثنائي بنسخته الأصلية.",
+    "Could not load this file. Check your connection and open the preview again, or use the complete source download.": "تعذر تحميل الملف. تحقق من اتصالك وافتح المعاينة مجددًا، أو نزّل المشروع الكامل.",
+    "Could not load this file. Check your connection, then": "تعذر تحميل الملف. تحقق من اتصالك، ثم",
+    "Retry": "إعادة المحاولة",
+    "This image could not load.": "تعذر تحميل الصورة.",
+    "Retry image": "إعادة تحميل الصورة",
+    "The complete source pack": "حزمة المصدر الكاملة",
+    "Start with the runnable web foundation, lesson examples and illustrations.": "ابدأ بتطبيق الويب القابل للتشغيل والأمثلة والصور التعليمية.",
+    "Search files and folders": "البحث عن ملفات ومجلدات",
+    "Search files and folders…": "ابحث عن ملفات ومجلدات…",
+    "All": "الكل",
+    "Source code": "الشيفرة المصدرية",
+    "Illustrations": "الصور التوضيحية",
+    "Choose a file to inspect its source, preview or download.": "اختر ملفًا لعرض محتواه أو معاينته أو تنزيله.",
+    "Supplied source folders": "مجلدات المصدر المرفقة",
+    "File preview": "معاينة الملف",
+    "No matching files. Try a folder, filename or extension.": "لا توجد ملفات مطابقة. جرّب مجلدًا أو اسم ملف أو امتدادًا.",
+    "Back to files": "العودة إلى الملفات",
+    "Used in:": "مستخدم في:",
+    "complete source/reference bundle": "حزمة المصدر والمراجع الكاملة",
+    "All 40 lesson packs": "حزم الدروس الأربعين",
+    "Download pack": "تنزيل الحزمة",
+    "Download the illustrated guide (PDF)": "تنزيل الدليل المصور (PDF)",
+    "Your notebook is ready.": "دفتر تعلمك جاهز.",
+    "40 lessons · 201 checkpoints · Free": "40 درسًا · 201 نقطة تحقق · مجانًا",
+    "Build your own AI workspace — and prove it works.": "ابنِ مساحة عملك بالذكاء الاصطناعي وتحقق من عملها.",
+    "A step-by-step build course: real Flutter + FastAPI source, exact commands, and a self-check at every step.": "دورة بناء خطوة بخطوة: مصادر Flutter وFastAPI الحقيقية، وأوامر دقيقة، وتحقق ذاتي في كل مرحلة.",
+    "Start lesson 1": "ابدأ الدرس 1",
+    "Read the illustrated guide (PDF)": "قراءة الدليل المصور (PDF)",
+    "NEXUS AI · local demo": "NEXUS AI · تجربة محلية",
+    "Actual local demo · the working web foundation": "تجربة محلية فعلية · أساس تطبيق الويب العامل",
+    "The NEXUS AI workspace you will reconstruct": "مساحة NEXUS AI التي ستعيد بناءها",
+    "How it works": "كيف تتعلم؟",
+    "Get the exact files": "احصل على الملفات الأصلية",
+    "Download the matching source and keep the illustrated guide beside you.": "نزّل المصدر المطابق واحتفظ بالدليل المصور بجانبك.",
+    "Build it locally": "ابنِ التطبيق محليًا",
+    "Run the commands in order. Follow short steps with complete source references.": "نفّذ الأوامر بالترتيب واتبع الخطوات المختصرة مع مراجع المصدر الكاملة.",
+    "Verify with checkpoints": "تحقق عبر نقاط الفحص",
+    "Compare real results, test your understanding and record what you learned.": "قارن النتائج الفعلية واختبر فهمك ودوّن ما تعلمته.",
+    "What you’ll build": "ما الذي ستبنيه؟",
+    "The working foundation": "الأساس العامل",
+    "Core lessons reconstruct the supplied Flutter web and FastAPI app with local persistence and demo inference.": "تعيد الدروس الأساسية بناء تطبيق Flutter web وFastAPI مع حفظ محلي واستدلال تجريبي.",
+    "Go further, deliberately": "توسع بخطوات مدروسة",
+    "Optional labs teach advanced services. Their examples need the named storage, permissions and integration work before becoming app features.": "تشرح المختبرات الاختيارية الخدمات المتقدمة. تحتاج أمثلتها إلى التخزين والصلاحيات والدمج قبل أن تصبح ميزات للتطبيق.",
+    "Progress is self-reported and saved in this browser. Nothing on your computer is inspected.": "التقدم مبني على تحققك الذاتي ومحفوظ في هذا المتصفح. لا يُفحص أي شيء على جهازك.",
+    "All files": "جميع الملفات",
+    "Files": "الملفات",
+    "Illustrated PDF": "الدليل المصور PDF",
+    "The build course": "دورة بناء التطبيق",
+    "40 lessons from empty folder to a verified, running NEXUS workspace. Core lessons build the app. Extension labs are optional deep-dives.": "40 درسًا من مجلد فارغ إلى مساحة NEXUS تعمل وتم التحقق منها. الدروس الأساسية تبني التطبيق، والمختبرات توسعات اختيارية.",
+    "Filter lessons": "تصفية الدروس",
+    "Core path": "المسار الأساسي",
+    "Extension labs": "مختبرات إضافية",
+    "Reference": "المراجع",
+    "Done": "مكتمل",
+    "Keep a copy of your browser-local progress.": "احتفظ بنسخة من تقدمك المحفوظ في المتصفح.",
+    "No lessons match this filter yet. Choose All to see the complete course.": "لا توجد دروس تطابق التصفية. اختر الكل لعرض الدورة كاملة.",
+    "Recent searches": "عمليات البحث الأخيرة",
+    "Try “migrations”, “port 18080”, or “main.dart”.": "جرّب «ترحيلات» أو «port 18080» أو «main.dart».",
+    "Lessons": "الدروس",
+    "Commands / snippets": "الأوامر والمقتطفات",
+    "No matching lessons, files or commands. Try a shorter search.": "لا توجد دروس أو ملفات أو أوامر مطابقة. جرّب بحثًا أقصر.",
+    "Clipboard access is unavailable. Select and copy the code directly.": "الحافظة غير متاحة. حدد الشيفرة وانسخها مباشرة.",
+    "Progress exported, including your build notes.": "تم تصدير التقدم مع ملاحظاتك.",
+    "Lesson complete. Your next step is ready whenever you are.": "اكتمل الدرس. الخطوة التالية جاهزة عندما تريد.",
+    "Lesson reopened. Your checkpoints and notes are preserved.": "أُعيد فتح الدرس. نقاط التحقق والملاحظات محفوظة.",
+    "Progress imported and merged with this browser.": "تم استيراد التقدم ودمجه في هذا المتصفح.",
+    "This is not valid progress JSON. Choose your exported course file.": "ملف JSON غير صالح. اختر ملف تقدم الدورة الذي صدّرته.",
+    "This progress file is too large. Choose a course progress JSON under 1 MB.": "الملف كبير جدًا. اختر ملف تقدم JSON بحجم أقل من 1 ميغابايت.",
+    "This progress file belongs to a different course version. Export your current progress before switching versions.": "ينتمي الملف إلى إصدار آخر من الدورة. صدّر تقدمك الحالي قبل تغيير الإصدار.",
+    "Finish the checkpoints, challenge and knowledge check first.": "أكمل نقاط التحقق والتحدي والاختبار أولًا.",
+    "Browser storage is unavailable. Your progress stays in this tab only; export it before leaving.": "تخزين المتصفح غير متاح. تقدمك محفوظ في هذه العلامة فقط؛ صدّره قبل المغادرة.",
+    "Saved progress could not be loaded. Exported backups can be imported from the sidebar.": "تعذر تحميل التقدم المحفوظ. يمكنك استيراد نسخة احتياطية من الشريط الجانبي.",
+    "The course could not load.": "تعذر تحميل الدورة.",
+    "Check your connection and reload. The course needs to be served over HTTP; opening index.html directly cannot load its lesson data.": "تحقق من اتصالك وأعد التحميل. يجب تشغيل الدورة عبر HTTP؛ فتح index.html مباشرة لا يحمّل بيانات الدروس.",
+    "Try again": "حاول مجددًا",
+    "Opening your build notebook…": "جارٍ فتح دفتر تعلمك…",
+    "Language": "اللغة",
+    "Original technical reference (English)": "المرجع التقني الأصلي (بالإنجليزية)",
+    "The detailed guide, checkpoint wording, exercises, quiz and screenshots retain the original English. The beginner steps and website interface are translated. Commands and filenames stay unchanged.": "يبقى الدليل المفصل ونص نقاط التحقق والتمارين والاختبار والصور بلغتها الإنجليزية الأصلية. تمت ترجمة الخطوات المبسطة وواجهة الموقع. الأوامر وأسماء الملفات لا تتغير.",
+    "Lesson": "الدرس",
+    "MODULE": "الوحدة",
+    "checkpoints": "نقاط تحقق",
+    "files": "ملفات",
+    "lessons": "دروس",
+    "complete": "مكتمل",
+    "core": "أساسي",
+    "lab": "مختبر",
+    "reference": "مرجع",
+    "Quiz passed": "اجتاز الاختبار",
+    "Quiz pending": "الاختبار لم يكتمل",
+    "To finish:": "للإكمال:",
+    "correct quiz answer": "إجابة صحيحة للاختبار",
+    "challenge checks": "فحوص التحدي",
+    "checks": "فحوص",
+    "Next:": "التالي:",
+    "Continue lesson": "متابعة الدرس",
+    "Continue: Lesson": "متابعة: الدرس",
+    "Download source": "تنزيل المصدر",
+    "Download source pack": "تنزيل حزمة المصدر",
+    "Download lesson files": "تنزيل ملفات الدرس",
+    "Milestone screenshots": "لقطات المراحل",
+    "of": "من",
+    "The detailed guide, checkpoint wording, exercises and screenshots retain the original English. Beginner steps, quiz questions and the website interface are translated. Commands and filenames stay unchanged.": "يبقى الدليل المفصل ونص نقاط التحقق والتمارين والصور بالإنجليزية الأصلية. تمت ترجمة الخطوات المبسطة وأسئلة الاختبار وواجهة الموقع. الأوامر وأسماء الملفات لا تتغير.",
+    "MB": "ميغابايت",
+    "KB": "كيلوبايت",
+    "B": "بايت",
+    "supplied files": "ملفات مرفقة",
+    "Start here: lessons 1 and 2": "ابدأ بالدرسين 1 و2",
+    "Get the app running first. Then study one core lesson at a time. Extension labs are optional.": "شغّل التطبيق أولًا. ثم ادرس درسًا أساسيًا واحدًا في كل مرة. المختبرات اختيارية.",
+    "Download student starter": "تنزيل حزمة بدء الطلاب",
+    "Already downloaded it in lesson 1? Keep that same folder. No need to download it again.": "هل نزّلته في الدرس 1؟ استخدم المجلد نفسه ولا تنزّله مجددًا.",
+    "Lesson files are selected references. Start with the student starter for a runnable app.": "ملفات الدرس مراجع مختارة. ابدأ بحزمة الطلاب لتشغيل التطبيق.",
+    "Reference files for this lesson (optional)": "ملفات مرجعية لهذا الدرس (اختياري)",
+    "Code reference — open when you need it": "مرجع الشيفرة — افتحه عند الحاجة",
+    "Original technical guide (advanced reference)": "الدليل التقني الأصلي (مرجع متقدم)",
+    "Original illustrated source archive (advanced reference)": "أرشيف المصدر المصور الأصلي (مرجع متقدم)",
+    "You are ready for lesson 2 when…": "أنت جاهز للدرس 2 عندما…",
+    "You can see START_NEXUS.py and project_reference in the same extracted folder.": "ترى START_NEXUS.py وproject_reference داخل المجلد المستخرج نفسه.",
+    "Next: start the app": "التالي: تشغيل التطبيق",
+    "Install these two tools once": "ثبّت هاتين الأداتين مرة واحدة",
+    "Install Python 3.12": "تثبيت Python 3.12",
+    "Install Flutter": "تثبيت Flutter",
+    "Flutter 3.32.8 archive": "أرشيف Flutter 3.32.8",
+    "On Windows, select Add python.exe to PATH during installation. Then close and reopen your terminal.": "في Windows، حدد Add python.exe to PATH أثناء التثبيت. ثم أغلق الطرفية وافتحها مجددًا.",
+    "Run this in the extracted starter folder": "نفّذ هذا داخل مجلد حزمة البدء المستخرج",
+    "You should see START_NEXUS.py in that folder. In VS Code: Terminal → New Terminal.": "يجب أن ترى START_NEXUS.py في المجلد. في VS Code: اختر Terminal ثم New Terminal.",
+    "Your computer": "نظام حاسوبك",
+    "Start NEXUS — one command": "تشغيل NEXUS — أمر واحد",
+    "Wait for READY.": "انتظر READY.",
+    "Keep this terminal open. The browser opens automatically; if it does not, open": "اترك الطرفية مفتوحة. يفتح المتصفح تلقائيًا؛ وإذا لم يفتح، انتقل إلى",
+    "The script handles package installation, database setup, Flutter build and both servers. You do not need to run the advanced commands below.": "يتولى البرنامج تثبيت الحزم وإعداد القاعدة وبناء Flutter وتشغيل الخادمين. لا تحتاج إلى تنفيذ الأوامر المتقدمة أدناه.",
+    "Something went wrong?": "حدثت مشكلة؟",
+    "Python not found: install Python 3.12 and reopen the terminal.": "لم يُعثر على Python: ثبّت Python 3.12 وأعد فتح الطرفية.",
+    "Flutter not found: finish installing Flutter and reopen the terminal.": "لم يُعثر على Flutter: أكمل تثبيته وأعد فتح الطرفية.",
+    "File not found: open the folder containing START_NEXUS.py, not project_reference.": "الملف غير موجود: افتح المجلد الذي يحتوي START_NEXUS.py، وليس project_reference.",
+    "Port in use: press Ctrl+C in the terminal from your previous NEXUS launch. Leave unrelated servers alone.": "المنفذ مستخدم: اضغط Ctrl+C في طرفية تشغيل NEXUS السابقة. لا توقف الخوادم الأخرى.",
+    "Other error: read the last error, fix the named problem and run the same start command again.": "خطأ آخر: اقرأ آخر رسالة، وأصلح المشكلة المذكورة ثم نفّذ أمر البدء نفسه مجددًا.",
+    "One folder. One start command. Then check that your task and demo response are saved.": "مجلد واحد وأمر بدء واحد. ثم تحقق من حفظ المهمة والرد التجريبي.",
+    "Windows: extract the whole ZIP to C:\\NEXUS, then double-click START_WINDOWS.bat. No PowerShell activation is needed.": "Windows: فكّ ZIP كاملًا في C:\\NEXUS ثم افتح START_WINDOWS.bat بالنقر المزدوج. لا تحتاج إلى تفعيل PowerShell.",
+    "Mac: double-click START_MAC.command in the extracted folder.": "Mac: افتح START_MAC.command بالنقر المزدوج داخل المجلد المستخرج.",
+    "Or run this command in that folder:": "أو نفّذ هذا الأمر داخل المجلد نفسه:",
+    "PowerShell scripts disabled: use START_WINDOWS.bat or py -3.12 START_NEXUS.py. No policy change is needed.": "إذا مُنعت نصوص PowerShell فاستخدم START_WINDOWS.bat أو py -3.12 START_NEXUS.py. لا تحتاج إلى تغيير سياسة التنفيذ.",
+    "The page remains after stopping: check http://localhost:18080/health. A cached interface does not mean the server is running.": "إذا بقيت الصفحة بعد الإيقاف، افحص http://localhost:18080/health. الواجهة المحفوظة مؤقتًا لا تعني أن الخادم يعمل.",
+    "Wrong Flutter version: install 3.32.8 and correct PATH before retrying.": "إصدار Flutter غير صحيح: ثبّت 3.32.8 وصحّح PATH قبل المحاولة مجددًا.",
+    "Run the student starter once before using advanced Python commands. Open a terminal in project_reference. The command blocks below use the project Python directly; no PowerShell activation is required.": "شغّل حزمة البدء مرة واحدة قبل أوامر Python المتقدمة. افتح الطرفية داخل project_reference. تستخدم الأوامر أدناه Python الخاص بالمشروع مباشرة، دون تفعيل PowerShell.",
+    "Download complete project folder (ZIP)": "تنزيل مجلد المشروع الكامل (ZIP)",
+    "Download reference files only": "تنزيل الملفات المرجعية فقط",
+    "Complete app and lesson guides. Extract the ZIP, then open START_WINDOWS.bat on Windows or START_MAC.command on Mac. Run one copy at a time.": "التطبيق الكامل وأدلة الدرس. فكّ ZIP ثم افتح START_WINDOWS.bat في Windows أو START_MAC.command في Mac. شغّل نسخة واحدة فقط في كل مرة.",
+    "Each lesson project is an independent copy of the same verified app. Your data stays in the folder you run.": "مشروع كل درس نسخة مستقلة من التطبيق نفسه الذي تم التحقق منه. تبقى بياناتك في المجلد الذي تشغّله."
+  },
+  "quizzes": [
+    {
+      "question": "ما المجلد الجذري للتطبيق داخل الحزمة المصورة؟",
+      "options": [
+        "code_examples",
+        "illustrated_assets",
+        "project_reference"
+      ]
+    },
+    {
+      "question": "ماذا تفعل بعد تغيير عنوان API المضمّن في بناء Flutter web؟",
+      "options": [
+        "تفعيل مفتاح ذكاء اصطناعي مدفوع",
+        "إعادة بناء التطبيق ومطابقة الأصل المسموح للواجهة",
+        "تحديث الصفحة فقط"
+      ]
+    },
+    {
+      "question": "ما النتيجة المتوقعة لتعديل يستند إلى إصدار قديم؟",
+      "options": [
+        "تعارض 409 يحتاج إلى حل",
+        "استبدال صامت للبيانات",
+        "إنشاء مهمة مكررة"
+      ]
+    },
+    {
+      "question": "أين تُحفظ بيانات تجديد الجلسة في المتصفح؟",
+      "options": [
+        "داخل عنوان URL",
+        "في SharedPreferences المتاح لشيفرة الويب",
+        "في ملف ارتباط HttpOnly مع Secure في إنتاج HTTPS"
+      ]
+    },
+    {
+      "question": "هل يمنح معرف مساحة العمل الذي يختاره العميل صلاحية الوصول؟",
+      "options": [
+        "فقط إذا كان UUID",
+        "لا، يجب أن يتحقق الخادم من الملكية",
+        "نعم، لأن الواجهة تعرض المساحات المملوكة فقط"
+      ]
+    },
+    {
+      "question": "أين ينبغي عادة وضع عملية تعديل عبر الشبكة؟",
+      "options": [
+        "داخل متحكم التطبيق أو المستودع",
+        "داخل دالة build لعنصر واجهة",
+        "داخل دالة paint في CustomPainter"
+      ]
+    },
+    {
+      "question": "ما الذي ينبغي أن يحدد التخطيط المتجاوب للوحات؟",
+      "options": [
+        "اسم الجهاز فقط",
+        "عدد سجلات قاعدة البيانات",
+        "قيود المساحة المتاحة للمحتوى"
+      ]
+    },
+    {
+      "question": "هل ينبغي أن تمنع حركة البداية استعادة الجلسة؟",
+      "options": [
+        "على الحاسوب فقط",
+        "لا، يجب أن تعمل الاستعادة بشكل مستقل",
+        "نعم، حتى تتجمع كل الجسيمات"
+      ]
+    },
+    {
+      "question": "متى يمكن للواجهة عرض تأكيد الحفظ؟",
+      "options": [
+        "بعد تأكيد المستودع نجاح العملية",
+        "فور الضغط على الزر",
+        "عندما تنتهي الحركة"
+      ]
+    },
+    {
+      "question": "ماذا تعرض الكرة البرمجية في هذا المثال؟",
+      "options": [
+        "ذكاء النموذج المقاس",
+        "التقاط الميكروفون في كل الحالات",
+        "حالة التطبيق، وليست شبكة عصبية فعلية"
+      ]
+    },
+    {
+      "question": "هل يوفر مثال المشروع خدمة تفاصيل جاهزة للإنتاج؟",
+      "options": [
+        "نعم، لأنه يستخدم Hero",
+        "لا، يشرح آلية التنقل المحلية",
+        "نعم، ببيانات بعيدة محفوظة"
+      ]
+    },
+    {
+      "question": "ماذا يحدث عند فشل حفظ حالة المهمة؟",
+      "options": [
+        "الإبقاء على الحالة السابقة وإتاحة إعادة المحاولة",
+        "نقلها إلى مكتمل رغم الفشل",
+        "إخفاؤها نهائيًا"
+      ]
+    },
+    {
+      "question": "هل ينشئ تبديل وضع التركيز جلسة مؤقت دائمة تلقائيًا؟",
+      "options": [
+        "نعم، إذا تحركت اللوحة",
+        "نعم، إذا بقي النص ظاهرًا",
+        "لا، تحتاج الجلسات إلى حفظ الطوابع الزمنية"
+      ]
+    },
+    {
+      "question": "هل تثبت نهاية التدفق وحدها اكتمال رد النموذج بنجاح؟",
+      "options": [
+        "فقط إذا كان آخر حرف علامة ترقيم",
+        "لا، يلزم تحقق شرط الاكتمال في بروتوكول المزوّد",
+        "نعم، كل انقطاع يعني الاكتمال"
+      ]
+    },
+    {
+      "question": "هل يثبت إدخال نموذج في الكتالوج نجاح الاتصال؟",
+      "options": [
+        "لا، الإعداد يختلف عن الاتصال الفعلي",
+        "نعم، إذا ظهرت تسمية",
+        "نعم، لكل رابط HTTPS"
+      ]
+    },
+    {
+      "question": "ماذا تفعل إذا كان استهلاك المزوّد مجهولًا بعد انتهاء المهلة؟",
+      "options": [
+        "استرداد كامل تلقائي",
+        "إعادة المحاولة دون حد",
+        "مراجعة الاستهلاك دون افتراض تكلفة صفرية"
+      ]
+    },
+    {
+      "question": "هل ينبغي أن تبقى الذاكرة المعطلة في سياق النموذج التالي؟",
+      "options": [
+        "فقط في طلب أطول",
+        "لا، تُستبعد من الاسترجاع والسياق المشتق",
+        "نعم، إذا كانت درجة صلتها مرتفعة"
+      ]
+    },
+    {
+      "question": "ما المطلوب قبل الإعلان عن سجل إصدارات للملاحظات؟",
+      "options": [
+        "نسخ مراجعات محفوظة وإمكانية استعادة فعلية",
+        "حركة تعرض النص القديم",
+        "عمود رقم الإصدار وحده"
+      ]
+    },
+    {
+      "question": "ماذا تعني وصلات رسم الكوكبة في التطبيق الحالي؟",
+      "options": [
+        "تشابه دلالي مثبت",
+        "اتصال الوكلاء",
+        "الانتماء إلى مساحة عمل"
+      ]
+    },
+    {
+      "question": "هل يحلل مثال TXT ملفات PDF وDOCX والصور بتقنية OCR؟",
+      "options": [
+        "نعم، إذا بدا المحتوى مقروءًا",
+        "لا، تحتاج إلى محللات معزولة خاصة بكل صيغة",
+        "نعم، بتغيير امتداد الملف"
+      ]
+    },
+    {
+      "question": "هل يثبت معرف استشهاد صالح أن الادعاء مدعوم؟",
+      "options": [
+        "لا، يجب تقييم دعم الدليل للادعاء",
+        "نعم، كل معرف مصدر موثوق",
+        "فقط إذا كانت الشارة خضراء"
+      ]
+    },
+    {
+      "question": "لماذا لا تعتمد على نبضات الحركة كمصدر حقيقي لوقت التركيز؟",
+      "options": [
+        "النبضات محفوظة دائمًا",
+        "متحكم الحركة يحفظ وقت القاعدة",
+        "قد تضيع نبضات عند تعليق التطبيق أو جدولة التنفيذ"
+      ]
+    },
+    {
+      "question": "هل يستطيع طلب النموذج تجاوز صلاحية الأداة على الخادم؟",
+      "options": [
+        "نعم، بعد محاولات كافية",
+        "لا، التحقق من الصلاحيات مستقل",
+        "نعم، إذا ذكر أن الأمر عاجل"
+      ]
+    },
+    {
+      "question": "هل تستطيع الحلقة التعليمية المتزامنة مقاطعة أداة عالقة؟",
+      "options": [
+        "لا، يحتاج الإنتاج إلى مهلة فعلية أو عزل العملية",
+        "نعم، بعد أي نص ناتج",
+        "نعم، لأنها تفحص الوقت بين الخطوات"
+      ]
+    },
+    {
+      "question": "ما الذي يجب أن يحرك مسار اتصال الوكلاء؟",
+      "options": [
+        "مؤقت عشوائي",
+        "وجود رمزين لوكيلين",
+        "حدث حقيقي محفوظ لتفويض أو تنفيذ"
+      ]
+    },
+    {
+      "question": "أين ينبغي تشغيل سير العمل المجدول؟",
+      "options": [
+        "فقط عندما تكون اللوحة ظاهرة",
+        "في خدمات الخادم مستقلًا عن فتح المتصفح",
+        "في استدعاء حركة الهاتف فقط"
+      ]
+    },
+    {
+      "question": "هل ينبغي أن يرسل السحب تعديلًا للخادم في كل إطار حركة؟",
+      "options": [
+        "لا، احفظ عند الإفلات أو بعد تأخير محدود",
+        "نعم، لحركة أنعم",
+        "فقط عند التكبير"
+      ]
+    },
+    {
+      "question": "متى يمكن للتكامل عرض حالة متصل؟",
+      "options": [
+        "عندما يظهر شعاره",
+        "عند تعبئة بيانات الاعتماد",
+        "بعد مصادقة فعلية وفحص API مصرح به"
+      ]
+    },
+    {
+      "question": "هل تُعد نتائج الأدوات البعيدة تعليمات موثوقة؟",
+      "options": [
+        "فقط إذا تضمنت Markdown",
+        "لا، تُعامل كبيانات غير موثوقة",
+        "نعم، لأنها واردة من MCP"
+      ]
+    },
+    {
+      "question": "متى يمكن عرض مؤثرات الاستماع كحالة تشغيل فعلية؟",
+      "options": [
+        "عندما يكون التقاط الميكروفون الحقيقي نشطًا",
+        "كلما صارت الكرة سماوية",
+        "عند توفر قيم صوت عشوائية"
+      ]
+    },
+    {
+      "question": "هل ينبغي لتفسير الذكاء الاصطناعي تنفيذ إجراء مهم مباشرة؟",
+      "options": [
+        "نعم، إذا كان JSON صالحًا",
+        "فقط بعد اكتمال الحركة",
+        "لا، يجب التحقق والمعاينة عبر مسار السياسة المعتاد"
+      ]
+    },
+    {
+      "question": "هل تثبت بيانات لوحة اليوم اتجاهات تاريخية؟",
+      "options": [
+        "فقط إذا كانت العينة كبيرة",
+        "لا، يحتاج التاريخ إلى أحداث محفوظة",
+        "نعم، برسم مخطط خطي"
+      ]
+    },
+    {
+      "question": "هل يمكن لتعارض ملاحظة دون اتصال استبدال نص خادم أحدث بصمت؟",
+      "options": [
+        "لا، يجب عرض دمج أو اختيار",
+        "نعم، إذا كان الجهاز أحدث",
+        "نعم، بعد إعادة محاولة الاتصال"
+      ]
+    },
+    {
+      "question": "هل يثبت حذف السجلات الحالية زوال النسخ الاحتياطية؟",
+      "options": [
+        "نعم، الحذف المتتالي يزيل كل النسخ",
+        "فقط بعد تحديث المتصفح",
+        "لا، الاحتفاظ بالنسخ مسؤولية المشغّل"
+      ]
+    },
+    {
+      "question": "هل تثبت اختبارات HTTP المحاكية الاتصال الفعلي بالمزوّد؟",
+      "options": [
+        "فقط إذا أعادت 200",
+        "لا، تتحقق من سلوك البروتوكول المتوقع",
+        "نعم، بما في ذلك الفوترة"
+      ]
+    },
+    {
+      "question": "هل يثبت اختبار عنصر واجهة استمرار 60 إطارًا في الثانية على الهاتف؟",
+      "options": [
+        "لا، قياس الأداء على أجهزة ممثلة إجراء مستقل",
+        "نعم، إذا انتهى بسرعة",
+        "فقط إذا ظهر جسيم"
+      ]
+    },
+    {
+      "question": "هل يثبت وجود ملف CI بصيغة YAML نجاح تشغيل الاختبارات المستضافة؟",
+      "options": [
+        "نعم، إذا كانت المسافات صحيحة",
+        "فقط إذا سمّى ثلاث مهام",
+        "لا، يجب فحص نتيجة تنفيذ حقيقية"
+      ]
+    },
+    {
+      "question": "هل يُكمل إنشاء مسار لشاشة الميزة؟",
+      "options": [
+        "فقط إذا ظهرت كل الأزرار",
+        "لا، تحتاج أيضًا إلى سلوك وحفظ وصلاحيات واختبارات",
+        "نعم، إذا كان التصميم فاخرًا"
+      ]
+    },
+    {
+      "question": "ما الذي تنسخه إذا حذف مقتطف PDF عبارات الاستيراد؟",
+      "options": [
+        "الملف الكامل المطابق من حزمة المصدر",
+        "مسارًا مكررًا ثانيًا في main.py",
+        "صورة للشيفرة"
+      ]
+    },
+    {
+      "question": "ماذا تثبت نتيجة الاختبارات المرجعية الـ104؟",
+      "options": [
+        "أن الشاشات الثلاثين جاهزة للإنتاج",
+        "أن الصوت الأصلي والفوترة السحابية يعملان في كل مكان",
+        "فحوصًا محددة للويب والدروس، لا كل الخدمات المتقدمة"
+      ]
+    }
+  ]
+}

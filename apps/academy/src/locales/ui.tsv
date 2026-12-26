@@ -1,0 +1,214 @@
+Academy home	Accueil de l’Académie	الرئيسية
+Course overview	Vue d’ensemble	نظرة عامة على الدورة
+Files & resources	Fichiers et ressources	الملفات والموارد
+All lessons and files are unlocked.	Toutes les leçons et tous les fichiers sont accessibles.	جميع الدروس والملفات متاحة.
+Export progress	Exporter la progression	تصدير التقدم
+Import progress	Importer la progression	استيراد التقدم
+Switch theme	Changer de thème	تغيير السمة
+Switch to dark theme	Activer le thème sombre	تفعيل المظهر الداكن
+Switch to light theme	Activer le thème clair	تفعيل المظهر الفاتح
+Open curriculum	Ouvrir le programme	فتح قائمة الدروس
+Close curriculum	Fermer le programme	إغلاق قائمة الدروس
+Search lessons, files, commands	Rechercher leçons, fichiers, commandes	ابحث عن دروس أو ملفات أو أوامر
+Course progress	Progression du cours	تقدم الدورة
+NEXUS Academy home	Accueil NEXUS Academy	الرئيسية في أكاديمية NEXUS
+Skip to content	Aller au contenu	انتقل إلى المحتوى
+Find your next step	Trouvez votre prochaine étape	ابحث عن خطوتك التالية
+Close search	Fermer la recherche	إغلاق البحث
+Close file preview	Fermer l’aperçu	إغلاق معاينة الملف
+Close image	Fermer l’image	إغلاق الصورة
+Close glossary	Fermer le glossaire	إغلاق المصطلحات
+Source preview	Aperçu du fichier source	معاينة الملف المصدري
+Search all 40 lessons and supplied source files.	Recherchez parmi les 40 leçons et les fichiers fournis.	ابحث في الدروس الأربعين والملفات المرفقة.
+Start building	Les fondations	أساسيات البناء
+The living interface	L’interface vivante	الواجهة المتحركة
+AI and knowledge	IA et connaissances	الذكاء الاصطناعي والمعرفة
+Agents and automation	Agents et automatisation	الوكلاء والأتمتة
+Advanced experiences	Expériences avancées	تجارب متقدمة
+Verification and reference	Vérification et références	التحقق والمراجع
+Run, secure and navigate the local web app.	Lancez, sécurisez et parcourez l’application locale.	شغّل تطبيق الويب المحلي وأمّنه وتنقل فيه.
+Build procedural motion that follows real events.	Créez des animations liées aux événements réels.	ابنِ حركة برمجية ترتبط بالأحداث الحقيقية.
+Explore inference, memory and grounded document answers.	Explorez l’inférence, la mémoire et les réponses documentées.	استكشف الاستدلال والذاكرة والإجابات المستندة إلى الوثائق.
+Learn bounded agents, approvals and workflow execution.	Apprenez les agents limités, les approbations et les workflows.	تعلّم الوكلاء ذوي الحدود والموافقات وتنفيذ سير العمل.
+Extend voice, search, analytics and offline behavior.	Étendez voix, recherche, analyses et mode hors ligne.	وسّع الصوت والبحث والتحليلات والعمل دون اتصال.
+Test, troubleshoot and plan the next working feature.	Testez, dépannez et préparez la prochaine fonctionnalité.	اختبر المشكلات وعالجها وخطط للميزة التالية.
+Completed	Terminé	مكتمل
+In progress	En cours	قيد التعلم
+Not started	Non commencé	لم يبدأ
+CORE	BASE	أساسي
+LAB	ATELIER	مختبر
+REF	RÉF.	مرجع
+Extension lab: optional, needs extra services	Atelier facultatif nécessitant des services supplémentaires	مختبر اختياري يحتاج إلى خدمات إضافية
+Reference material	Documentation de référence	مواد مرجعية
+Core path: runnable web foundation	Parcours principal : application web exécutable	المسار الأساسي: تطبيق ويب قابل للتشغيل
+Course	Cours	الدورة
+Goal	Objectif	الهدف
+1 Files	1 Fichiers	1 الملفات
+2 Steps	2 Étapes	2 الخطوات
+3 Expected result	3 Résultat attendu	3 النتيجة المتوقعة
+4 Verify	4 Vérification	4 التحقق
+Lesson sections	Sections de la leçon	أقسام الدرس
+Get the files	Obtenir les fichiers	الحصول على الملفات
+Steps	Étapes	الخطوات
+Expected result	Résultat attendu	النتيجة المتوقعة
+Verify your work	Vérifier votre travail	تحقق من عملك
+Need the full project?	Besoin du projet complet ?	هل تحتاج إلى المشروع الكامل؟
+Lesson packs contain selected reference files. Use the full source for initial setup.	Les packs contiennent une sélection de fichiers. Utilisez le projet complet pour l’installation initiale.	حزم الدروس تتضمن ملفات مرجعية مختارة. استخدم المشروع الكامل للإعداد الأولي.
+New to these words?	Ces mots sont nouveaux ?	هل هذه المصطلحات جديدة عليك؟
+Terminal	Terminal	الطرفية
+The app where you type commands.	L’application dans laquelle vous saisissez les commandes.	التطبيق الذي تكتب فيه الأوامر.
+Repository	Dépôt	المستودع
+Your project folder and its source files.	Le dossier du projet et ses fichiers source.	مجلد المشروع وملفاته المصدرية.
+The server the app talks to.	Le serveur avec lequel l’application communique.	الخادم الذي يتواصل معه التطبيق.
+Migration	Migration	ترحيل قاعدة البيانات
+A script that updates database tables.	Un script qui met à jour les tables de la base de données.	برنامج يحدّث جداول قاعدة البيانات.
+Code and commands	Code et commandes	الشيفرة والأوامر
+Bash blocks run in your terminal; Dart and Python blocks belong in source files. Keep the working directory named in the guide.	Les blocs Bash s’exécutent dans le terminal ; Dart et Python vont dans les fichiers source. Respectez le dossier de travail indiqué.	نفّذ كتل Bash في الطرفية، وضع شيفرة Dart وPython في ملفاتها. التزم بمجلد العمل المحدد في الدليل.
+Guide checkpoints	Points de contrôle du guide	نقاط التحقق في الدليل
+Check each result after you verify it locally. Expand Why? for the original instruction and reference image.	Cochez chaque résultat après vérification locale. Ouvrez « Pourquoi ? » pour l’instruction originale et l’image de référence.	حدّد كل نتيجة بعد التحقق منها محليًا. افتح «لماذا؟» لعرض التعليمات الأصلية والصورة المرجعية.
+Why? / original instruction	Pourquoi ? / instruction originale	لماذا؟ / التعليمات الأصلية
+Read the full technical guide	Lire le guide technique complet	قراءة الدليل التقني الكامل
+See the code and commands above.	Consultez le code et les commandes ci-dessus.	راجع الشيفرة والأوامر أعلاه.
+Extension lab.	Atelier d’extension.	مختبر إضافي.
+The supplied lesson code teaches this behavior. It does not install a completed production service into NEXUS AI. Follow the integration limits below.	Cet exemple enseigne ce comportement sans installer un service de production complet. Respectez les limites d’intégration.	تشرح شيفرة الدرس هذا السلوك، ولا تثبّت خدمة إنتاج مكتملة. التزم بحدود الدمج الموضحة.
+Expected output or behavior	Sortie ou comportement attendu	المخرجات أو السلوك المتوقع
+Expected result · compare with your own run	Résultat attendu · comparez avec votre exécution	نتيجة متوقعة · قارنها بتشغيلك الفعلي
+What should work now	Ce qui doit fonctionner maintenant	ما الذي يجب أن يعمل الآن؟
+Common mistakes to check	Erreurs fréquentes à vérifier	أخطاء شائعة يجب فحصها
+Download this reference image	Télécharger l’image de référence	تنزيل الصورة المرجعية
+Actual app screenshot	Capture réelle de l’application	لقطة فعلية للتطبيق
+Isolated lesson widget	Widget isolé de la leçon	عنصر واجهة تعليمي معزول
+Your app should look like this	Votre application devrait ressembler à ceci	يُفترض أن يبدو تطبيقك بهذا الشكل
+Expected result after this lesson	Résultat attendu après cette leçon	النتيجة المتوقعة بعد هذا الدرس
+Previous lesson	Leçon précédente	الدرس السابق
+Next lesson	Leçon suivante	الدرس التالي
+Review your build course	Revoir le parcours	مراجعة الدورة
+Adjacent lessons	Leçons voisines	الدروس المجاورة
+Check my answer	Vérifier ma réponse	تحقق من إجابتي
+Retry as often as you need.	Réessayez autant que nécessaire.	يمكنك المحاولة قدر ما تحتاج.
+Need a hint?	Besoin d’un indice ?	هل تحتاج إلى تلميح؟
+Your build notes	Vos notes de travail	ملاحظاتك أثناء البناء
+Record your local result, command output or a question to revisit.	Notez votre résultat, la sortie d’une commande ou une question à revoir.	دوّن نتيجتك أو مخرجات الأوامر أو سؤالًا للعودة إليه.
+Saved in this browser · included in progress exports.	Enregistré dans ce navigateur · inclus dans les exports.	محفوظ في هذا المتصفح · مضمن في تصدير التقدم.
+That’s right.	Bonne réponse.	إجابة صحيحة.
+Not quite. Try again.	Pas tout à fait. Réessayez.	ليست صحيحة تمامًا. حاول مجددًا.
+Mark lesson complete	Marquer la leçon comme terminée	تحديد الدرس كمكتمل
+Reopen	Rouvrir	إعادة فتح الدرس
+You can return to any lesson.	Vous pouvez revenir à toutes les leçons.	يمكنك العودة إلى أي درس.
+Self-check · progress saved in this browser.	Auto-vérification · progression enregistrée dans ce navigateur.	تحقق ذاتي · التقدم محفوظ في هذا المتصفح.
+All checks ready. You can mark this lesson complete.	Tous les contrôles sont prêts. Vous pouvez terminer cette leçon.	جميع الفحوص جاهزة. يمكنك تحديد الدرس كمكتمل.
+Review course	Revoir le cours	مراجعة الدورة
+View code	Voir le code	عرض الشيفرة
+Preview	Aperçu	معاينة
+Download	Télécharger	تنزيل
+Copy	Copier	نسخ
+Copied	Copié	تم النسخ
+Complete supplied file	Fichier fourni complet	الملف المرفق كاملًا
+Download exact file	Télécharger le fichier original	تنزيل الملف الأصلي
+Download file	Télécharger le fichier	تنزيل الملف
+Loading the supplied source…	Chargement du fichier source…	جارٍ تحميل الملف المصدري…
+Loading file…	Chargement du fichier…	جارٍ تحميل الملف…
+Binary file. Download it to open with the appropriate application.	Fichier binaire. Téléchargez-le pour l’ouvrir dans l’application appropriée.	ملف ثنائي. نزّله لفتحه بالتطبيق المناسب.
+This binary asset is available as an exact download.	Ce fichier binaire est disponible au téléchargement.	يمكن تنزيل هذا الملف الثنائي بنسخته الأصلية.
+Could not load this file. Check your connection and open the preview again, or use the complete source download.	Impossible de charger ce fichier. Vérifiez votre connexion et réessayez, ou téléchargez le projet complet.	تعذر تحميل الملف. تحقق من اتصالك وافتح المعاينة مجددًا، أو نزّل المشروع الكامل.
+Could not load this file. Check your connection, then	Impossible de charger le fichier. Vérifiez votre connexion, puis	تعذر تحميل الملف. تحقق من اتصالك، ثم
+Retry	Réessayer	إعادة المحاولة
+This image could not load.	Cette image n’a pas pu être chargée.	تعذر تحميل الصورة.
+Retry image	Recharger l’image	إعادة تحميل الصورة
+The complete source pack	Le pack source complet	حزمة المصدر الكاملة
+Start with the runnable web foundation, lesson examples and illustrations.	Commencez avec l’application web exécutable, les exemples et les illustrations.	ابدأ بتطبيق الويب القابل للتشغيل والأمثلة والصور التعليمية.
+Search files and folders	Rechercher fichiers et dossiers	البحث عن ملفات ومجلدات
+Search files and folders…	Rechercher fichiers et dossiers…	ابحث عن ملفات ومجلدات…
+All	Tout	الكل
+Source code	Code source	الشيفرة المصدرية
+Illustrations	Illustrations	الصور التوضيحية
+Choose a file to inspect its source, preview or download.	Choisissez un fichier pour consulter son contenu ou le télécharger.	اختر ملفًا لعرض محتواه أو معاينته أو تنزيله.
+Supplied source folders	Dossiers source fournis	مجلدات المصدر المرفقة
+File preview	Aperçu du fichier	معاينة الملف
+No matching files. Try a folder, filename or extension.	Aucun fichier correspondant. Essayez un dossier, un nom ou une extension.	لا توجد ملفات مطابقة. جرّب مجلدًا أو اسم ملف أو امتدادًا.
+Back to files	Retour aux fichiers	العودة إلى الملفات
+Used in:	Utilisé dans :	مستخدم في:
+complete source/reference bundle	pack source/de référence complet	حزمة المصدر والمراجع الكاملة
+All 40 lesson packs	Les 40 packs de leçons	حزم الدروس الأربعين
+Download pack	Télécharger le pack	تنزيل الحزمة
+Download the illustrated guide (PDF)	Télécharger le guide illustré (PDF)	تنزيل الدليل المصور (PDF)
+Your notebook is ready.	Votre carnet est prêt.	دفتر تعلمك جاهز.
+40 lessons · 201 checkpoints · Free	40 leçons · 201 points de contrôle · Gratuit	40 درسًا · 201 نقطة تحقق · مجانًا
+Build your own AI workspace — and prove it works.	Créez votre espace de travail IA et vérifiez son fonctionnement.	ابنِ مساحة عملك بالذكاء الاصطناعي وتحقق من عملها.
+A step-by-step build course: real Flutter + FastAPI source, exact commands, and a self-check at every step.	Un parcours pas à pas : les vraies sources Flutter et FastAPI, les commandes exactes et une auto-vérification à chaque étape.	دورة بناء خطوة بخطوة: مصادر Flutter وFastAPI الحقيقية، وأوامر دقيقة، وتحقق ذاتي في كل مرحلة.
+Start lesson 1	Commencer la leçon 1	ابدأ الدرس 1
+Read the illustrated guide (PDF)	Lire le guide illustré (PDF)	قراءة الدليل المصور (PDF)
+NEXUS AI · local demo	NEXUS AI · démo locale	NEXUS AI · تجربة محلية
+Actual local demo · the working web foundation	Démo locale réelle · la base web fonctionnelle	تجربة محلية فعلية · أساس تطبيق الويب العامل
+The NEXUS AI workspace you will reconstruct	L’espace NEXUS AI que vous allez reconstruire	مساحة NEXUS AI التي ستعيد بناءها
+How it works	Comment ça marche	كيف تتعلم؟
+Get the exact files	Obtenez les fichiers exacts	احصل على الملفات الأصلية
+Download the matching source and keep the illustrated guide beside you.	Téléchargez les sources correspondantes et gardez le guide illustré à portée de main.	نزّل المصدر المطابق واحتفظ بالدليل المصور بجانبك.
+Build it locally	Construisez en local	ابنِ التطبيق محليًا
+Run the commands in order. Follow short steps with complete source references.	Exécutez les commandes dans l’ordre et suivez les étapes avec leurs sources complètes.	نفّذ الأوامر بالترتيب واتبع الخطوات المختصرة مع مراجع المصدر الكاملة.
+Verify with checkpoints	Vérifiez avec les points de contrôle	تحقق عبر نقاط الفحص
+Compare real results, test your understanding and record what you learned.	Comparez vos résultats, testez votre compréhension et notez ce que vous avez appris.	قارن النتائج الفعلية واختبر فهمك ودوّن ما تعلمته.
+What you’ll build	Ce que vous allez construire	ما الذي ستبنيه؟
+The working foundation	La base fonctionnelle	الأساس العامل
+Core lessons reconstruct the supplied Flutter web and FastAPI app with local persistence and demo inference.	Les leçons principales reconstruisent l’application Flutter web et FastAPI avec stockage local et IA de démonstration.	تعيد الدروس الأساسية بناء تطبيق Flutter web وFastAPI مع حفظ محلي واستدلال تجريبي.
+Go further, deliberately	Allez plus loin, pas à pas	توسع بخطوات مدروسة
+Optional labs teach advanced services. Their examples need the named storage, permissions and integration work before becoming app features.	Les ateliers facultatifs enseignent les services avancés. Leurs exemples nécessitent stockage, permissions et intégration avant de devenir des fonctionnalités.	تشرح المختبرات الاختيارية الخدمات المتقدمة. تحتاج أمثلتها إلى التخزين والصلاحيات والدمج قبل أن تصبح ميزات للتطبيق.
+Progress is self-reported and saved in this browser. Nothing on your computer is inspected.	La progression est déclarée par vous et enregistrée dans ce navigateur. Rien sur votre ordinateur n’est inspecté.	التقدم مبني على تحققك الذاتي ومحفوظ في هذا المتصفح. لا يُفحص أي شيء على جهازك.
+All files	Tous les fichiers	جميع الملفات
+Files	Fichiers	الملفات
+Illustrated PDF	PDF illustré	الدليل المصور PDF
+The build course	Le parcours de construction	دورة بناء التطبيق
+40 lessons from empty folder to a verified, running NEXUS workspace. Core lessons build the app. Extension labs are optional deep-dives.	40 leçons pour passer d’un dossier vide à un espace NEXUS vérifié et opérationnel. Le parcours principal construit l’application ; les ateliers sont facultatifs.	40 درسًا من مجلد فارغ إلى مساحة NEXUS تعمل وتم التحقق منها. الدروس الأساسية تبني التطبيق، والمختبرات توسعات اختيارية.
+Filter lessons	Filtrer les leçons	تصفية الدروس
+Core path	Parcours principal	المسار الأساسي
+Extension labs	Ateliers d’extension	مختبرات إضافية
+Reference	Références	المراجع
+Done	Terminé	مكتمل
+Keep a copy of your browser-local progress.	Conservez une copie de votre progression locale.	احتفظ بنسخة من تقدمك المحفوظ في المتصفح.
+No lessons match this filter yet. Choose All to see the complete course.	Aucune leçon pour ce filtre. Choisissez Tout pour afficher le parcours complet.	لا توجد دروس تطابق التصفية. اختر الكل لعرض الدورة كاملة.
+Recent searches	Recherches récentes	عمليات البحث الأخيرة
+Try “migrations”, “port 18080”, or “main.dart”.	Essayez « migrations », « port 18080 » ou « main.dart ».	جرّب «ترحيلات» أو «port 18080» أو «main.dart».
+Lessons	Leçons	الدروس
+Commands / snippets	Commandes / extraits	الأوامر والمقتطفات
+No matching lessons, files or commands. Try a shorter search.	Aucune leçon, fichier ou commande. Essayez une recherche plus courte.	لا توجد دروس أو ملفات أو أوامر مطابقة. جرّب بحثًا أقصر.
+Clipboard access is unavailable. Select and copy the code directly.	Le presse-papiers est indisponible. Sélectionnez et copiez le code directement.	الحافظة غير متاحة. حدد الشيفرة وانسخها مباشرة.
+Progress exported, including your build notes.	Progression exportée, avec vos notes.	تم تصدير التقدم مع ملاحظاتك.
+Lesson complete. Your next step is ready whenever you are.	Leçon terminée. La suite vous attend.	اكتمل الدرس. الخطوة التالية جاهزة عندما تريد.
+Lesson reopened. Your checkpoints and notes are preserved.	Leçon rouverte. Vos contrôles et notes sont conservés.	أُعيد فتح الدرس. نقاط التحقق والملاحظات محفوظة.
+Progress imported and merged with this browser.	Progression importée et fusionnée dans ce navigateur.	تم استيراد التقدم ودمجه في هذا المتصفح.
+This is not valid progress JSON. Choose your exported course file.	Ce fichier JSON n’est pas valide. Choisissez le fichier de progression exporté.	ملف JSON غير صالح. اختر ملف تقدم الدورة الذي صدّرته.
+This progress file is too large. Choose a course progress JSON under 1 MB.	Le fichier est trop volumineux. Choisissez un JSON de progression de moins de 1 Mo.	الملف كبير جدًا. اختر ملف تقدم JSON بحجم أقل من 1 ميغابايت.
+This progress file belongs to a different course version. Export your current progress before switching versions.	Ce fichier correspond à une autre version du cours. Exportez votre progression actuelle avant de changer de version.	ينتمي الملف إلى إصدار آخر من الدورة. صدّر تقدمك الحالي قبل تغيير الإصدار.
+Finish the checkpoints, challenge and knowledge check first.	Terminez d’abord les points de contrôle, les exercices et le quiz.	أكمل نقاط التحقق والتحدي والاختبار أولًا.
+Browser storage is unavailable. Your progress stays in this tab only; export it before leaving.	Le stockage du navigateur est indisponible. Votre progression reste dans cet onglet ; exportez-la avant de partir.	تخزين المتصفح غير متاح. تقدمك محفوظ في هذه العلامة فقط؛ صدّره قبل المغادرة.
+Saved progress could not be loaded. Exported backups can be imported from the sidebar.	Impossible de charger la progression. Importez une sauvegarde depuis la barre latérale.	تعذر تحميل التقدم المحفوظ. يمكنك استيراد نسخة احتياطية من الشريط الجانبي.
+The course could not load.	Le cours n’a pas pu être chargé.	تعذر تحميل الدورة.
+Check your connection and reload. The course needs to be served over HTTP; opening index.html directly cannot load its lesson data.	Vérifiez votre connexion et rechargez. Le cours doit être servi en HTTP ; index.html ouvert directement ne charge pas les leçons.	تحقق من اتصالك وأعد التحميل. يجب تشغيل الدورة عبر HTTP؛ فتح index.html مباشرة لا يحمّل بيانات الدروس.
+Try again	Réessayer	حاول مجددًا
+Opening your build notebook…	Ouverture de votre carnet…	جارٍ فتح دفتر تعلمك…
+Language	Langue	اللغة
+Original technical reference (English)	Référence technique originale (anglais)	المرجع التقني الأصلي (بالإنجليزية)
+The detailed guide, checkpoint wording, exercises, quiz and screenshots retain the original English. The beginner steps and website interface are translated. Commands and filenames stay unchanged.	Le guide détaillé, les contrôles, les exercices, le quiz et les captures restent en anglais. Les étapes simplifiées et l’interface sont traduites. Commandes et noms de fichiers restent inchangés.	يبقى الدليل المفصل ونص نقاط التحقق والتمارين والاختبار والصور بلغتها الإنجليزية الأصلية. تمت ترجمة الخطوات المبسطة وواجهة الموقع. الأوامر وأسماء الملفات لا تتغير.
+Lesson	Leçon	الدرس
+MODULE	MODULE	الوحدة
+checkpoints	points de contrôle	نقاط تحقق
+files	fichiers	ملفات
+lessons	leçons	دروس
+complete	terminé	مكتمل
+core	base	أساسي
+lab	atelier	مختبر
+reference	référence	مرجع
+Quiz passed	Quiz réussi	اجتاز الاختبار
+Quiz pending	Quiz à faire	الاختبار لم يكتمل
+To finish:	Pour terminer :	للإكمال:
+correct quiz answer	bonne réponse au quiz	إجابة صحيحة للاختبار
+challenge checks	vérifications de l’exercice	فحوص التحدي
+checks	vérifications	فحوص
+Next:	Suite :	التالي:
+Continue lesson	Continuer la leçon	متابعة الدرس
+Continue: Lesson	Continuer : leçon	متابعة: الدرس
+Download source	Télécharger les sources	تنزيل المصدر
+Download source pack	Télécharger le pack source	تنزيل حزمة المصدر
+Download lesson files	Télécharger les fichiers de la leçon	تنزيل ملفات الدرس
+Milestone screenshots	Captures des étapes	لقطات المراحل
+of	de	من

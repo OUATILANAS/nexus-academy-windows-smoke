@@ -1,0 +1,954 @@
+{
+  "lessons": [
+    [
+      "Choisir la bonne structure du projet",
+      [
+        "Téléchargez le ZIP de démarrage et extrayez-le dans un nouveau dossier. Ne travaillez pas dans l’aperçu du ZIP.",
+        "Ouvrez le dossier extrait dans VS Code. START_NEXUS.py et project_reference doivent être côte à côte. Choisissez Terminal → New Terminal.",
+        "Passez à la leçon 2 et gardez ce dossier ouvert. Vous y exécuterez une seule commande. Les autres leçons expliquent ensuite le code."
+      ],
+      "Préparez un dossier reproductible avec les sources complètes et identifiez la racine de l’application et celle des exemples."
+    ],
+    [
+      "Compiler et lancer l’application web",
+      [
+        "Installez Python 3.12 et Flutter 3.32.8 avec les liens ci-dessous, puis fermez et rouvrez le terminal.",
+        "Ouvrez le dossier de la leçon 1. Vérifiez la présence de START_NEXUS.py. Dans VS Code, choisissez Terminal → New Terminal.",
+        "Choisissez votre système ci-dessous. Windows : double-cliquez sur START_WINDOWS.bat. Mac : double-cliquez sur START_MAC.command. Vous pouvez aussi lancer la commande affichée. Aucune activation manuelle n’est nécessaire.",
+        "Attendez le message READY. Le premier lancement télécharge les packages et compile l’application ; cela peut prendre quelques minutes. Gardez le terminal ouvert.",
+        "Le navigateur ouvre http://localhost:15188. Cliquez sur Explore a demo workspace. Aucun compte ni clé IA payante n’est nécessaire.",
+        "Créez une tâche et actualisez : elle doit rester. Terminez-la et retrouvez-la dans Tasks → Completed.",
+        "Ouvrez AI assistant, gardez Demo - simulated, envoyez un message et attendez Response saved.",
+        "Pour arrêter : Ctrl+C dans le terminal. La prochaine fois, relancez la même commande. Vos données restent dans le dossier du projet."
+      ],
+      "Lancez l’application avec une commande, puis vérifiez une tâche et une réponse de démonstration."
+    ],
+    [
+      "Modèles de données et migrations",
+      [
+        "Ouvrez models.py. Repérez les champs reliant tâches, projets et espaces de travail.",
+        "Repérez le champ version qui protège les modifications récentes. Après une modification du schéma, créez et vérifiez une migration.",
+        "Testez les migrations sur une base vide. Chaque requête doit rester limitée à l’espace autorisé."
+      ],
+      "Comprenez les relations de données, les versions et les migrations sans élargir les droits d’accès."
+    ],
+    [
+      "Authentification, renouvellement et révocation",
+      [
+        "Ouvrez security.py. Vérifiez que les mots de passe sont stockés sous forme de hachages.",
+        "Suivez la connexion, le renouvellement et la déconnexion. Le renouvellement remplace l’ancien secret ; la déconnexion bloque les requêtes suivantes.",
+        "Lisez les règles des cookies et sessions dans le guide. Ne journalisez jamais mots de passe ou jetons."
+      ],
+      "Vérifiez le cycle de connexion, renouvellement et révocation, en protégeant les secrets."
+    ],
+    [
+      "Accès autorisés et versions des tâches",
+      [
+        "Ouvrez repository.py et trouvez la vérification du propriétaire de l’espace.",
+        "Suivez une mise à jour de tâche. Son projet doit appartenir au même espace ; une version périmée doit produire une erreur 409.",
+        "Terminez une tâche dans l’application. Affichez son nouvel état après confirmation du serveur. Comparez les captures avant et après."
+      ],
+      "Vérifiez la propriété des espaces et le rejet des mises à jour périmées avant de confirmer une tâche."
+    ],
+    [
+      "Démarrage Flutter et injection des dépendances",
+      [
+        "Ouvrez lib/main.dart. ProviderScope partage l’état avec les widgets.",
+        "Dans core/providers.dart, suivez le chargement de l’espace et l’enregistrement des changements.",
+        "Après un enregistrement, actualisez les données partagées. N’envoyez pas de mise à jour à un écran déjà fermé."
+      ],
+      "Suivez le démarrage Flutter et la mise à jour des données partagées via Riverpod."
+    ],
+    [
+      "Thèmes, écrans adaptatifs et états de l’interface",
+      [
+        "Repérez les couleurs, espacements et tailles de texte dans le thème partagé.",
+        "Redimensionnez le navigateur du bureau au téléphone et vérifiez l’adaptation.",
+        "Vérifiez chargement, liste vide, erreur et succès. Prévoyez Réessayer et la navigation au clavier."
+      ],
+      "Vérifiez les thèmes et une interface adaptative avec des états utiles de chargement, d’erreur et de succès."
+    ],
+    [
+      "Navigation, démarrage et conservation de l’état",
+      [
+        "Ouvrez app.dart et suivez la restauration de session et le choix de la première page.",
+        "Saisissez un brouillon, changez de page et revenez : le texte doit rester.",
+        "Testez Retour, liens directs et redimensionnement. Les écrans cachés ne doivent ni s’animer ni prendre le focus."
+      ],
+      "Conservez les brouillons et l’historique de navigation tout en restaurant la session sans blocage."
+    ],
+    [
+      "Règles d’animation et confirmation des actions",
+      [
+        "Dans motion_widgets.dart, repérez les durées partagées et la réduction des animations.",
+        "Lancez un enregistrement immédiatement et bloquez les clics répétés.",
+        "Affichez Enregistré uniquement après succès. Simulez un échec et vérifiez la possibilité de réessayer."
+      ],
+      "Reliez les animations à des enregistrements réellement confirmés et respectez la réduction du mouvement."
+    ],
+    [
+      "Le noyau d’IA animé",
+      [
+        "Dans particle_core.dart, repérez comment les points forment une sphère en rotation.",
+        "Lancez le widget isolé. Réduisez les animations et masquez l’écran : le mouvement doit s’arrêter.",
+        "Reliez le noyau aux événements réels. Ne présentez pas voix ou collaboration comme des services terminés."
+      ],
+      "Étudiez une sphère calculée par code, ses états réels et l’arrêt de l’animation lorsqu’elle n’est pas visible."
+    ],
+    [
+      "Transition d’une carte projet vers son espace",
+      [
+        "Ouvrez project_transition.dart et lancez l’exemple Flutter isolé.",
+        "Repérez les balises Hero correspondantes sur la carte et sa destination.",
+        "Ouvrez un projet puis revenez. Conservez le défilement et le focus ; testez la réduction des animations."
+      ],
+      "Testez une transition Hero locale vers un projet, sans confondre l’exemple avec un service distant complet."
+    ],
+    [
+      "Déplacement Kanban après enregistrement",
+      [
+        "Ouvrez saved_task.dart et lancez l’exemple isolé.",
+        "Pendant l’enregistrement, gardez la tâche dans sa colonne initiale et bloquez les doubles clics.",
+        "Déplacez-la seulement après succès. En cas d’échec, gardez son ancien état et proposez de réessayer."
+      ],
+      "Gardez la tâche dans son ancien état jusqu’à la confirmation de l’enregistrement."
+    ],
+    [
+      "Mode concentration sans perdre le brouillon",
+      [
+        "Ouvrez focus_layout.dart et lancez l’exemple.",
+        "Saisissez un brouillon, activez puis quittez le mode concentration : le texte doit rester.",
+        "Testez sur téléphone et avec les animations réduites. Gardez une sortie visible et gérez Échap ou Retour."
+      ],
+      "Activez le mode concentration sans recréer l’éditeur ni perdre le brouillon."
+    ],
+    [
+      "Réponses en streaming et annulation",
+      [
+        "Dans la fonction chat de main.py, repérez les contrôles d’accès à la conversation et au modèle.",
+        "Suivez le flux de texte jusqu’au client Flutter.",
+        "Interrompez une réponse. Le texte incomplet doit être marqué non enregistré ; seule une réponse terminée est sauvegardée."
+      ],
+      "Comprenez le streaming et sauvegardez uniquement les réponses dont l’achèvement est confirmé."
+    ],
+    [
+      "Modèles et fournisseurs d’IA interchangeables",
+      [
+        "Comparez l’interface commune de providers.py et le fournisseur de démonstration.",
+        "Testez avec le fournisseur de démonstration sans clé payante.",
+        "Conservez les clés sur le serveur. Laissez choisir local ou cloud, sans bascule cachée vers le cloud."
+      ],
+      "Comparez les fournisseurs derrière une interface commune, sans exposer les clés ni basculer silencieusement vers le cloud."
+    ],
+    [
+      "Réservations durables du budget",
+      [
+        "Ouvrez budgets.py et repérez les coûts stockés en micro-unités entières.",
+        "Suivez un traitement : réservez son coût maximal, puis facturez une seule fois l’usage connu.",
+        "Testez doublons et délais dépassés. Un usage inconnu exige une vérification, pas une gratuité supposée."
+      ],
+      "Réservez le budget avant l’exécution et réconciliez les usages inconnus sans double facturation."
+    ],
+    [
+      "Mémoire : consentement, versions et filtrage",
+      [
+        "Repérez les règles de consentement, d’expiration, d’activation et de version dans l’exemple mémoire.",
+        "Excluez les mémoires désactivées, expirées ou non autorisées avant de construire le contexte de l’IA.",
+        "Montrez les mémoires utilisées. Une suppression doit aussi les retirer des index et des futurs contextes."
+      ],
+      "Appliquez consentement, version et expiration avant d’inclure une mémoire dans le contexte."
+    ],
+    [
+      "Notes Markdown, révisions et liens entrants",
+      [
+        "Ouvrez le code des notes. Conservez le texte original en Markdown.",
+        "Créez et modifiez une note avec les contrôles d’enregistrement et de version existants.",
+        "Stockez les révisions avant de proposer Restaurer, et les liens avant d’annoncer des liens entrants fonctionnels."
+      ],
+      "Sauvegardez des notes Markdown et distinguez les fonctions actuelles des révisions et backlinks à intégrer."
+    ],
+    [
+      "Graphe de connaissances et relations réelles",
+      [
+        "Utilisez uniquement les données autorisées et les relations réellement stockées.",
+        "Testez déplacement, zoom et sélection ; séparez les positions du graphe de celles de l’écran.",
+        "Proposez une liste lisible et la réduction des animations. Arrêtez le mouvement une fois la disposition stabilisée."
+      ],
+      "Affichez des relations autorisées et réelles, avec navigation et alternatives accessibles."
+    ],
+    [
+      "Téléversement sécurisé et découpage du texte",
+      [
+        "Vérifiez permissions, taille et type réel du fichier avant son analyse.",
+        "Analysez dans un worker limité. Conservez pages et positions lors du découpage.",
+        "Affichez le traitement et Réessayer. La suppression doit retirer le fichier original et ses données dérivées."
+      ],
+      "Validez les fichiers avant l’analyse et conservez la provenance lors du découpage des documents."
+    ],
+    [
+      "Recherche sémantique, citations et pgvector",
+      [
+        "Utilisez les embeddings de test fournis pour travailler sans clé payante.",
+        "Cherchez uniquement dans les documents autorisés. Chaque citation doit correspondre à une source récupérée.",
+        "Testez une question sans réponse dans les documents. Un identifiant de source ne prouve pas l’exactitude d’une affirmation."
+      ],
+      "Récupérez des preuves autorisées et vérifiez la pertinence des citations, y compris pour les questions sans réponse."
+    ],
+    [
+      "Productivité, concentration et calendrier",
+      [
+        "Séparez dates d’échéance, horaires du calendrier et fuseaux horaires.",
+        "Calculez la concentration depuis les heures enregistrées de début, pause et fin, pas depuis les images d’animation.",
+        "Prévisualisez les changements importants avant validation. Exécutez les répétitions sur le serveur sans doublons."
+      ],
+      "Distinguez échéances, événements et durée de concentration, avec approbation des changements importants."
+    ],
+    [
+      "Outils sécurisés et approbations précises",
+      [
+        "Validez les paramètres et les permissions de chaque outil.",
+        "Avant un changement important, montrez exactement l’action proposée.",
+        "L’approbation ne vaut que pour cette proposition, une seule fois. Revérifiez accès, budget et annulation avant exécution."
+      ],
+      "Liez les permissions et l’approbation à une proposition précise avant tout outil conséquent."
+    ],
+    [
+      "Orchestration d’agents avec limites",
+      [
+        "Définissez outils, accès, nombre d’étapes, durée et budget de l’agent.",
+        "Utilisez seulement les outils de lecture fournis ; enregistrez les états réels de l’exécution.",
+        "Testez annulation et limites. Les sous-agents partagent le budget du parent et ne peuvent déléguer sans fin."
+      ],
+      "Limitez temps, étapes, accès et budget des agents, et testez l’annulation."
+    ],
+    [
+      "Éditeur d’agents et suivi d’exécution",
+      [
+        "Validez les champs du modèle, des permissions et du budget.",
+        "Enregistrez une version fixe de l’agent avant le lancement. Affichez les événements réellement persistés.",
+        "Montrez des états clairs. Reliez Annuler et Approuver à de vraies actions, et n’animez que les délégations réelles."
+      ],
+      "Validez les définitions d’agents et affichez les événements réellement persistés."
+    ],
+    [
+      "Exécution de workflows validés",
+      [
+        "Donnez aux nœuds des identifiants stables et des entrées/sorties typées.",
+        "Refusez dépendances manquantes, doublons et cycles. Attendez la fin des dépendances avant d’exécuter un nœud.",
+        "Sauvegardez sorties et états. Ajoutez approbations, annulation, limites de tentatives et budgets avant la production."
+      ],
+      "Validez les dépendances avant d’exécuter les nœuds d’un workflow et enregistrez leurs résultats."
+    ],
+    [
+      "Canevas de workflows et déplacement des nœuds",
+      [
+        "Séparez les positions des nœuds du zoom et du déplacement de la vue.",
+        "Déplacez un nœud, actualisez les connexions et sauvegardez sa position après relâchement.",
+        "Validez les connexions côté service. Ajoutez le clavier et utilisez uniquement de vrais événements d’exécution."
+      ],
+      "Déplacez les nœuds dans les coordonnées du graphe et sauvegardez leur position au bon moment."
+    ],
+    [
+      "OAuth : connexion et échange réel de jetons",
+      [
+        "Expliquez les permissions avant de demander la connexion d’un compte.",
+        "Créez et validez les valeurs uniques state et PKCE sur le serveur avant l’échange du code.",
+        "Chiffrez les jetons. Affichez Connecté seulement après un vrai appel réussi ; gérez expiration et révocation."
+      ],
+      "Vérifiez les étapes OAuth réelles et ne confirmez une connexion qu’après un appel autorisé réussi."
+    ],
+    [
+      "MCP et limites des intégrations",
+      [
+        "Listez uniquement les capacités réellement prises en charge.",
+        "Utilisez une bibliothèque MCP maintenue, un serveur vérifié et les mêmes règles de permission que les outils locaux.",
+        "Traitez les réponses externes comme non fiables. Affichez Connecté après une vérification réelle autorisée."
+      ],
+      "Gardez les capacités MCP dans les mêmes limites de permission que les outils locaux."
+    ],
+    [
+      "Voix et traitement multimodal",
+      [
+        "Demandez l’accès au microphone uniquement après une action de l’utilisateur.",
+        "Animez les niveaux audio capturés réellement. Transcrivez le son autorisé en appliquant les permissions habituelles.",
+        "Proposez le texte comme alternative. Arrêtez capture et lecture lors d’une interruption ou selon les règles de la plateforme."
+      ],
+      "Utilisez des données audio réelles, des permissions explicites et une alternative textuelle."
+    ],
+    [
+      "Commandes déterministes et recherche ciblée",
+      [
+        "Séparez la recherche des actions qui modifient les données.",
+        "Transformez la commande en prévisualisation modifiable, puis validez-la.",
+        "Demandez l’approbation des changements importants. Annulez les recherches périmées et gardez le clavier fonctionnel."
+      ],
+      "Séparez recherche et modification, avec validation et aperçu des commandes."
+    ],
+    [
+      "Analyses historiques et progression",
+      [
+        "Enregistrez les vrais événements de tâche, concentration et usage après succès.",
+        "Choisissez un espace et une période. Ignorez les doublons et expliquez les mesures.",
+        "Utilisez des résultats réels avec un tableau accessible. Signalez les valeurs absentes ou estimées."
+      ],
+      "Construisez les analyses depuis des événements enregistrés et indiquez les estimations et les données absentes."
+    ],
+    [
+      "Mode hors ligne, conflits et idempotence",
+      [
+        "Stockez les modifications en attente avec leur version serveur initiale.",
+        "Envoyez chaque modification avec une clé unique. Refusez les versions périmées et les clés réutilisées pour un autre contenu.",
+        "Laissez résoudre les conflits. Arrêtez la synchronisation après perte d’accès et séparez les caches par compte."
+      ],
+      "Préservez les versions et présentez les conflits hors ligne au lieu d’écraser les modifications récentes."
+    ],
+    [
+      "Confidentialité, export et suppression du compte",
+      [
+        "Exportez tous les enregistrements possédés, sans secrets.",
+        "Exigez confirmation et mot de passe avant la suppression du compte.",
+        "Supprimez aussi les données liées et les tâches en arrière-plan. Expliquez séparément la conservation des sauvegardes."
+      ],
+      "Exportez les données possédées et supprimez le compte avec les protections prévues."
+    ],
+    [
+      "Tests Python des algorithmes enseignés",
+      [
+        "Exécutez les tests Python avec les commandes de la leçon.",
+        "Lisez les échecs avant de modifier le code. Testez réussites et refus attendus.",
+        "Simulez les appels payants. Notez les vrais résultats ; ces tests ne remplacent pas un audit de sécurité complet."
+      ],
+      "Exécutez les tests Python et relevez leurs vrais résultats et limites."
+    ],
+    [
+      "Tests Flutter : animation et adaptation",
+      [
+        "Exécutez les tests Flutter de la leçon.",
+        "Vérifiez qu’une sauvegarde en attente ou échouée n’affiche pas de succès et ne déplace pas la tâche.",
+        "Testez brouillons, largeur 320 px, Retour, glissement, écrans cachés et réduction des animations."
+      ],
+      "Testez les sauvegardes, brouillons, interactions et préférences de mouvement dans Flutter."
+    ],
+    [
+      "Docker, CI et configuration de production",
+      [
+        "Utilisez des secrets forts côté serveur, jamais dans le frontend.",
+        "Démarrez la base et les migrations. Redis et MinIO nécessitent encore leur intégration au projet.",
+        "Avant production : contrôles de livraison, HTTPS, quotas partagés, budgets, surveillance et sauvegardes testées."
+      ],
+      "Comprenez les contrôles Docker, CI et sécurité à compléter avant une mise en production."
+    ],
+    [
+      "Les 30 écrans : réutilisation et ordre de construction",
+      [
+        "Choisissez une prochaine fonctionnalité dans la liste des écrans et réutilisez dossiers et dépôts existants.",
+        "Implémentez stockage et services avant moniteurs ou graphiques.",
+        "Signalez les écrans inachevés. Testez chargement, vide, erreur, succès, clavier et mobile."
+      ],
+      "Planifiez les écrans comme des fonctionnalités complètes avec stockage, permissions et tests."
+    ],
+    [
+      "Carte des sources et prochaines modifications",
+      [
+        "Les exemples Python sont dans code_examples/python, Flutter dans code_examples/flutter et l’application dans project_reference.",
+        "Exécutez les tests et intégrez une petite fonctionnalité complète à la fois.",
+        "Après modification de l’application, relancez ses tests et documentez résultats, blocages et reste à faire dans docs/PROGRESS.md."
+      ],
+      "Repérez les sources complètes et intégrez une petite fonctionnalité vérifiée à la fois."
+    ],
+    [
+      "Résultats vérifiés et dépannage",
+      [
+        "Utilisez le ZIP illustré contenant web/index.html et les commandes adaptées à votre structure.",
+        "Gardez cohérents l’adresse API, le port web et l’origine autorisée. Préservez .env et la base existants.",
+        "Comparez vos résultats aux vérifications documentées. Distinguez les fonctions actuelles des services futurs."
+      ],
+      "Reproduisez les vérifications documentées et distinguez l’application fonctionnelle des services futurs."
+    ]
+  ],
+  "ui": {
+    "Academy home": "Accueil de l’Académie",
+    "Course overview": "Vue d’ensemble",
+    "Files & resources": "Fichiers et ressources",
+    "All lessons and files are unlocked.": "Toutes les leçons et tous les fichiers sont accessibles.",
+    "Export progress": "Exporter la progression",
+    "Import progress": "Importer la progression",
+    "Switch theme": "Changer de thème",
+    "Switch to dark theme": "Activer le thème sombre",
+    "Switch to light theme": "Activer le thème clair",
+    "Open curriculum": "Ouvrir le programme",
+    "Close curriculum": "Fermer le programme",
+    "Search lessons, files, commands": "Rechercher leçons, fichiers, commandes",
+    "Course progress": "Progression du cours",
+    "NEXUS Academy home": "Accueil NEXUS Academy",
+    "Skip to content": "Aller au contenu",
+    "Find your next step": "Trouvez votre prochaine étape",
+    "Close search": "Fermer la recherche",
+    "Close file preview": "Fermer l’aperçu",
+    "Close image": "Fermer l’image",
+    "Close glossary": "Fermer le glossaire",
+    "Source preview": "Aperçu du fichier source",
+    "Search all 40 lessons and supplied source files.": "Recherchez parmi les 40 leçons et les fichiers fournis.",
+    "Start building": "Les fondations",
+    "The living interface": "L’interface vivante",
+    "AI and knowledge": "IA et connaissances",
+    "Agents and automation": "Agents et automatisation",
+    "Advanced experiences": "Expériences avancées",
+    "Verification and reference": "Vérification et références",
+    "Run, secure and navigate the local web app.": "Lancez, sécurisez et parcourez l’application locale.",
+    "Build procedural motion that follows real events.": "Créez des animations liées aux événements réels.",
+    "Explore inference, memory and grounded document answers.": "Explorez l’inférence, la mémoire et les réponses documentées.",
+    "Learn bounded agents, approvals and workflow execution.": "Apprenez les agents limités, les approbations et les workflows.",
+    "Extend voice, search, analytics and offline behavior.": "Étendez voix, recherche, analyses et mode hors ligne.",
+    "Test, troubleshoot and plan the next working feature.": "Testez, dépannez et préparez la prochaine fonctionnalité.",
+    "Completed": "Terminé",
+    "In progress": "En cours",
+    "Not started": "Non commencé",
+    "CORE": "BASE",
+    "LAB": "ATELIER",
+    "REF": "RÉF.",
+    "Extension lab: optional, needs extra services": "Atelier facultatif nécessitant des services supplémentaires",
+    "Reference material": "Documentation de référence",
+    "Core path: runnable web foundation": "Parcours principal : application web exécutable",
+    "Course": "Cours",
+    "Goal": "Objectif",
+    "1 Files": "1 Fichiers",
+    "2 Steps": "2 Étapes",
+    "3 Expected result": "3 Résultat attendu",
+    "4 Verify": "4 Vérification",
+    "Lesson sections": "Sections de la leçon",
+    "Get the files": "Obtenir les fichiers",
+    "Steps": "Étapes",
+    "Expected result": "Résultat attendu",
+    "Verify your work": "Vérifier votre travail",
+    "Need the full project?": "Besoin du projet complet ?",
+    "Lesson packs contain selected reference files. Use the full source for initial setup.": "Les packs contiennent une sélection de fichiers. Utilisez le projet complet pour l’installation initiale.",
+    "New to these words?": "Ces mots sont nouveaux ?",
+    "Terminal": "Terminal",
+    "The app where you type commands.": "L’application dans laquelle vous saisissez les commandes.",
+    "Repository": "Dépôt",
+    "Your project folder and its source files.": "Le dossier du projet et ses fichiers source.",
+    "The server the app talks to.": "Le serveur avec lequel l’application communique.",
+    "Migration": "Migration",
+    "A script that updates database tables.": "Un script qui met à jour les tables de la base de données.",
+    "Code and commands": "Code et commandes",
+    "Bash blocks run in your terminal; Dart and Python blocks belong in source files. Keep the working directory named in the guide.": "Les blocs Bash s’exécutent dans le terminal ; Dart et Python vont dans les fichiers source. Respectez le dossier de travail indiqué.",
+    "Guide checkpoints": "Points de contrôle du guide",
+    "Check each result after you verify it locally. Expand Why? for the original instruction and reference image.": "Cochez chaque résultat après vérification locale. Ouvrez « Pourquoi ? » pour l’instruction originale et l’image de référence.",
+    "Why? / original instruction": "Pourquoi ? / instruction originale",
+    "Read the full technical guide": "Lire le guide technique complet",
+    "See the code and commands above.": "Consultez le code et les commandes ci-dessus.",
+    "Extension lab.": "Atelier d’extension.",
+    "The supplied lesson code teaches this behavior. It does not install a completed production service into NEXUS AI. Follow the integration limits below.": "Cet exemple enseigne ce comportement sans installer un service de production complet. Respectez les limites d’intégration.",
+    "Expected output or behavior": "Sortie ou comportement attendu",
+    "Expected result · compare with your own run": "Résultat attendu · comparez avec votre exécution",
+    "What should work now": "Ce qui doit fonctionner maintenant",
+    "Common mistakes to check": "Erreurs fréquentes à vérifier",
+    "Download this reference image": "Télécharger l’image de référence",
+    "Actual app screenshot": "Capture réelle de l’application",
+    "Isolated lesson widget": "Widget isolé de la leçon",
+    "Your app should look like this": "Votre application devrait ressembler à ceci",
+    "Expected result after this lesson": "Résultat attendu après cette leçon",
+    "Previous lesson": "Leçon précédente",
+    "Next lesson": "Leçon suivante",
+    "Review your build course": "Revoir le parcours",
+    "Adjacent lessons": "Leçons voisines",
+    "Check my answer": "Vérifier ma réponse",
+    "Retry as often as you need.": "Réessayez autant que nécessaire.",
+    "Need a hint?": "Besoin d’un indice ?",
+    "Your build notes": "Vos notes de travail",
+    "Record your local result, command output or a question to revisit.": "Notez votre résultat, la sortie d’une commande ou une question à revoir.",
+    "Saved in this browser · included in progress exports.": "Enregistré dans ce navigateur · inclus dans les exports.",
+    "That’s right.": "Bonne réponse.",
+    "Not quite. Try again.": "Pas tout à fait. Réessayez.",
+    "Mark lesson complete": "Marquer la leçon comme terminée",
+    "Reopen": "Rouvrir",
+    "You can return to any lesson.": "Vous pouvez revenir à toutes les leçons.",
+    "Self-check · progress saved in this browser.": "Auto-vérification · progression enregistrée dans ce navigateur.",
+    "All checks ready. You can mark this lesson complete.": "Tous les contrôles sont prêts. Vous pouvez terminer cette leçon.",
+    "Review course": "Revoir le cours",
+    "View code": "Voir le code",
+    "Preview": "Aperçu",
+    "Download": "Télécharger",
+    "Copy": "Copier",
+    "Copied": "Copié",
+    "Complete supplied file": "Fichier fourni complet",
+    "Download exact file": "Télécharger le fichier original",
+    "Download file": "Télécharger le fichier",
+    "Loading the supplied source…": "Chargement du fichier source…",
+    "Loading file…": "Chargement du fichier…",
+    "Binary file. Download it to open with the appropriate application.": "Fichier binaire. Téléchargez-le pour l’ouvrir dans l’application appropriée.",
+    "This binary asset is available as an exact download.": "Ce fichier binaire est disponible au téléchargement.",
+    "Could not load this file. Check your connection and open the preview again, or use the complete source download.": "Impossible de charger ce fichier. Vérifiez votre connexion et réessayez, ou téléchargez le projet complet.",
+    "Could not load this file. Check your connection, then": "Impossible de charger le fichier. Vérifiez votre connexion, puis",
+    "Retry": "Réessayer",
+    "This image could not load.": "Cette image n’a pas pu être chargée.",
+    "Retry image": "Recharger l’image",
+    "The complete source pack": "Le pack source complet",
+    "Start with the runnable web foundation, lesson examples and illustrations.": "Commencez avec l’application web exécutable, les exemples et les illustrations.",
+    "Search files and folders": "Rechercher fichiers et dossiers",
+    "Search files and folders…": "Rechercher fichiers et dossiers…",
+    "All": "Tout",
+    "Source code": "Code source",
+    "Illustrations": "Illustrations",
+    "Choose a file to inspect its source, preview or download.": "Choisissez un fichier pour consulter son contenu ou le télécharger.",
+    "Supplied source folders": "Dossiers source fournis",
+    "File preview": "Aperçu du fichier",
+    "No matching files. Try a folder, filename or extension.": "Aucun fichier correspondant. Essayez un dossier, un nom ou une extension.",
+    "Back to files": "Retour aux fichiers",
+    "Used in:": "Utilisé dans :",
+    "complete source/reference bundle": "pack source/de référence complet",
+    "All 40 lesson packs": "Les 40 packs de leçons",
+    "Download pack": "Télécharger le pack",
+    "Download the illustrated guide (PDF)": "Télécharger le guide illustré (PDF)",
+    "Your notebook is ready.": "Votre carnet est prêt.",
+    "40 lessons · 201 checkpoints · Free": "40 leçons · 201 points de contrôle · Gratuit",
+    "Build your own AI workspace — and prove it works.": "Créez votre espace de travail IA et vérifiez son fonctionnement.",
+    "A step-by-step build course: real Flutter + FastAPI source, exact commands, and a self-check at every step.": "Un parcours pas à pas : les vraies sources Flutter et FastAPI, les commandes exactes et une auto-vérification à chaque étape.",
+    "Start lesson 1": "Commencer la leçon 1",
+    "Read the illustrated guide (PDF)": "Lire le guide illustré (PDF)",
+    "NEXUS AI · local demo": "NEXUS AI · démo locale",
+    "Actual local demo · the working web foundation": "Démo locale réelle · la base web fonctionnelle",
+    "The NEXUS AI workspace you will reconstruct": "L’espace NEXUS AI que vous allez reconstruire",
+    "How it works": "Comment ça marche",
+    "Get the exact files": "Obtenez les fichiers exacts",
+    "Download the matching source and keep the illustrated guide beside you.": "Téléchargez les sources correspondantes et gardez le guide illustré à portée de main.",
+    "Build it locally": "Construisez en local",
+    "Run the commands in order. Follow short steps with complete source references.": "Exécutez les commandes dans l’ordre et suivez les étapes avec leurs sources complètes.",
+    "Verify with checkpoints": "Vérifiez avec les points de contrôle",
+    "Compare real results, test your understanding and record what you learned.": "Comparez vos résultats, testez votre compréhension et notez ce que vous avez appris.",
+    "What you’ll build": "Ce que vous allez construire",
+    "The working foundation": "La base fonctionnelle",
+    "Core lessons reconstruct the supplied Flutter web and FastAPI app with local persistence and demo inference.": "Les leçons principales reconstruisent l’application Flutter web et FastAPI avec stockage local et IA de démonstration.",
+    "Go further, deliberately": "Allez plus loin, pas à pas",
+    "Optional labs teach advanced services. Their examples need the named storage, permissions and integration work before becoming app features.": "Les ateliers facultatifs enseignent les services avancés. Leurs exemples nécessitent stockage, permissions et intégration avant de devenir des fonctionnalités.",
+    "Progress is self-reported and saved in this browser. Nothing on your computer is inspected.": "La progression est déclarée par vous et enregistrée dans ce navigateur. Rien sur votre ordinateur n’est inspecté.",
+    "All files": "Tous les fichiers",
+    "Files": "Fichiers",
+    "Illustrated PDF": "PDF illustré",
+    "The build course": "Le parcours de construction",
+    "40 lessons from empty folder to a verified, running NEXUS workspace. Core lessons build the app. Extension labs are optional deep-dives.": "40 leçons pour passer d’un dossier vide à un espace NEXUS vérifié et opérationnel. Le parcours principal construit l’application ; les ateliers sont facultatifs.",
+    "Filter lessons": "Filtrer les leçons",
+    "Core path": "Parcours principal",
+    "Extension labs": "Ateliers d’extension",
+    "Reference": "Références",
+    "Done": "Terminé",
+    "Keep a copy of your browser-local progress.": "Conservez une copie de votre progression locale.",
+    "No lessons match this filter yet. Choose All to see the complete course.": "Aucune leçon pour ce filtre. Choisissez Tout pour afficher le parcours complet.",
+    "Recent searches": "Recherches récentes",
+    "Try “migrations”, “port 18080”, or “main.dart”.": "Essayez « migrations », « port 18080 » ou « main.dart ».",
+    "Lessons": "Leçons",
+    "Commands / snippets": "Commandes / extraits",
+    "No matching lessons, files or commands. Try a shorter search.": "Aucune leçon, fichier ou commande. Essayez une recherche plus courte.",
+    "Clipboard access is unavailable. Select and copy the code directly.": "Le presse-papiers est indisponible. Sélectionnez et copiez le code directement.",
+    "Progress exported, including your build notes.": "Progression exportée, avec vos notes.",
+    "Lesson complete. Your next step is ready whenever you are.": "Leçon terminée. La suite vous attend.",
+    "Lesson reopened. Your checkpoints and notes are preserved.": "Leçon rouverte. Vos contrôles et notes sont conservés.",
+    "Progress imported and merged with this browser.": "Progression importée et fusionnée dans ce navigateur.",
+    "This is not valid progress JSON. Choose your exported course file.": "Ce fichier JSON n’est pas valide. Choisissez le fichier de progression exporté.",
+    "This progress file is too large. Choose a course progress JSON under 1 MB.": "Le fichier est trop volumineux. Choisissez un JSON de progression de moins de 1 Mo.",
+    "This progress file belongs to a different course version. Export your current progress before switching versions.": "Ce fichier correspond à une autre version du cours. Exportez votre progression actuelle avant de changer de version.",
+    "Finish the checkpoints, challenge and knowledge check first.": "Terminez d’abord les points de contrôle, les exercices et le quiz.",
+    "Browser storage is unavailable. Your progress stays in this tab only; export it before leaving.": "Le stockage du navigateur est indisponible. Votre progression reste dans cet onglet ; exportez-la avant de partir.",
+    "Saved progress could not be loaded. Exported backups can be imported from the sidebar.": "Impossible de charger la progression. Importez une sauvegarde depuis la barre latérale.",
+    "The course could not load.": "Le cours n’a pas pu être chargé.",
+    "Check your connection and reload. The course needs to be served over HTTP; opening index.html directly cannot load its lesson data.": "Vérifiez votre connexion et rechargez. Le cours doit être servi en HTTP ; index.html ouvert directement ne charge pas les leçons.",
+    "Try again": "Réessayer",
+    "Opening your build notebook…": "Ouverture de votre carnet…",
+    "Language": "Langue",
+    "Original technical reference (English)": "Référence technique originale (anglais)",
+    "The detailed guide, checkpoint wording, exercises, quiz and screenshots retain the original English. The beginner steps and website interface are translated. Commands and filenames stay unchanged.": "Le guide détaillé, les contrôles, les exercices, le quiz et les captures restent en anglais. Les étapes simplifiées et l’interface sont traduites. Commandes et noms de fichiers restent inchangés.",
+    "Lesson": "Leçon",
+    "MODULE": "MODULE",
+    "checkpoints": "points de contrôle",
+    "files": "fichiers",
+    "lessons": "leçons",
+    "complete": "terminé",
+    "core": "base",
+    "lab": "atelier",
+    "reference": "référence",
+    "Quiz passed": "Quiz réussi",
+    "Quiz pending": "Quiz à faire",
+    "To finish:": "Pour terminer :",
+    "correct quiz answer": "bonne réponse au quiz",
+    "challenge checks": "vérifications de l’exercice",
+    "checks": "vérifications",
+    "Next:": "Suite :",
+    "Continue lesson": "Continuer la leçon",
+    "Continue: Lesson": "Continuer : leçon",
+    "Download source": "Télécharger les sources",
+    "Download source pack": "Télécharger le pack source",
+    "Download lesson files": "Télécharger les fichiers de la leçon",
+    "Milestone screenshots": "Captures des étapes",
+    "of": "de",
+    "The detailed guide, checkpoint wording, exercises and screenshots retain the original English. Beginner steps, quiz questions and the website interface are translated. Commands and filenames stay unchanged.": "Le guide détaillé, les contrôles, les exercices et les captures restent en anglais. Les étapes simplifiées, les questions du quiz et l’interface sont traduites. Commandes et noms de fichiers restent inchangés.",
+    "MB": "Mo",
+    "KB": "Ko",
+    "B": "o",
+    "supplied files": "fichiers fournis",
+    "Start here: lessons 1 and 2": "Commencez par les leçons 1 et 2",
+    "Get the app running first. Then study one core lesson at a time. Extension labs are optional.": "Lancez d’abord l’application. Étudiez ensuite une leçon principale à la fois. Les ateliers sont facultatifs.",
+    "Download student starter": "Télécharger le kit de démarrage",
+    "Already downloaded it in lesson 1? Keep that same folder. No need to download it again.": "Déjà téléchargé à la leçon 1 ? Gardez ce même dossier, sans le télécharger à nouveau.",
+    "Lesson files are selected references. Start with the student starter for a runnable app.": "Les fichiers de la leçon sont des références. Commencez par le kit de démarrage pour lancer l’application.",
+    "Reference files for this lesson (optional)": "Fichiers de référence de cette leçon (facultatif)",
+    "Code reference — open when you need it": "Code de référence — à ouvrir au besoin",
+    "Original technical guide (advanced reference)": "Guide technique original (référence avancée)",
+    "Original illustrated source archive (advanced reference)": "Archive source illustrée originale (référence avancée)",
+    "You are ready for lesson 2 when…": "Vous êtes prêt pour la leçon 2 quand…",
+    "You can see START_NEXUS.py and project_reference in the same extracted folder.": "START_NEXUS.py et project_reference sont visibles dans le même dossier extrait.",
+    "Next: start the app": "Ensuite : lancer l’application",
+    "Install these two tools once": "Installez ces deux outils une seule fois",
+    "Install Python 3.12": "Installer Python 3.12",
+    "Install Flutter": "Installer Flutter",
+    "Flutter 3.32.8 archive": "Archive Flutter 3.32.8",
+    "On Windows, select Add python.exe to PATH during installation. Then close and reopen your terminal.": "Sur Windows, cochez Add python.exe to PATH pendant l’installation. Fermez et rouvrez ensuite le terminal.",
+    "Run this in the extracted starter folder": "Exécutez ceci dans le dossier de démarrage extrait",
+    "You should see START_NEXUS.py in that folder. In VS Code: Terminal → New Terminal.": "START_NEXUS.py doit être visible dans ce dossier. Dans VS Code : Terminal → New Terminal.",
+    "Your computer": "Votre ordinateur",
+    "Start NEXUS — one command": "Lancer NEXUS — une commande",
+    "Wait for READY.": "Attendez READY.",
+    "Keep this terminal open. The browser opens automatically; if it does not, open": "Gardez ce terminal ouvert. Le navigateur s’ouvre automatiquement ; sinon, ouvrez",
+    "The script handles package installation, database setup, Flutter build and both servers. You do not need to run the advanced commands below.": "Le script installe les packages, prépare la base, compile Flutter et lance les deux serveurs. Vous n’avez pas besoin des commandes avancées ci-dessous.",
+    "Something went wrong?": "Un problème ?",
+    "Python not found: install Python 3.12 and reopen the terminal.": "Python introuvable : installez Python 3.12 et rouvrez le terminal.",
+    "Flutter not found: finish installing Flutter and reopen the terminal.": "Flutter introuvable : terminez son installation et rouvrez le terminal.",
+    "File not found: open the folder containing START_NEXUS.py, not project_reference.": "Fichier introuvable : ouvrez le dossier contenant START_NEXUS.py, pas project_reference.",
+    "Port in use: press Ctrl+C in the terminal from your previous NEXUS launch. Leave unrelated servers alone.": "Port occupé : faites Ctrl+C dans le terminal du lancement NEXUS précédent. Ne touchez pas aux autres serveurs.",
+    "Other error: read the last error, fix the named problem and run the same start command again.": "Autre erreur : lisez la dernière erreur, corrigez le problème indiqué et relancez la même commande.",
+    "One folder. One start command. Then check that your task and demo response are saved.": "Un dossier, une commande. Vérifiez ensuite l’enregistrement de la tâche et de la réponse de démonstration.",
+    "Windows: extract the whole ZIP to C:\\NEXUS, then double-click START_WINDOWS.bat. No PowerShell activation is needed.": "Windows : extrayez tout le ZIP dans C:\\NEXUS, puis double-cliquez sur START_WINDOWS.bat. Aucune activation PowerShell n’est nécessaire.",
+    "Mac: double-click START_MAC.command in the extracted folder.": "Mac : double-cliquez sur START_MAC.command dans le dossier extrait.",
+    "Or run this command in that folder:": "Ou lancez cette commande dans ce dossier :",
+    "PowerShell scripts disabled: use START_WINDOWS.bat or py -3.12 START_NEXUS.py. No policy change is needed.": "Scripts PowerShell bloqués : utilisez START_WINDOWS.bat ou py -3.12 START_NEXUS.py. Aucun changement de politique n’est nécessaire.",
+    "The page remains after stopping: check http://localhost:18080/health. A cached interface does not mean the server is running.": "La page reste après arrêt : vérifiez http://localhost:18080/health. Une interface en cache ne signifie pas que le serveur fonctionne.",
+    "Wrong Flutter version: install 3.32.8 and correct PATH before retrying.": "Mauvaise version Flutter : installez 3.32.8 et corrigez PATH avant de réessayer.",
+    "Run the student starter once before using advanced Python commands. Open a terminal in project_reference. The command blocks below use the project Python directly; no PowerShell activation is required.": "Lancez une fois le kit de démarrage avant les commandes Python avancées. Ouvrez un terminal dans project_reference. Les blocs ci-dessous utilisent directement Python du projet ; aucune activation PowerShell n’est nécessaire.",
+    "Download complete project folder (ZIP)": "Télécharger le projet complet (ZIP)",
+    "Download reference files only": "Télécharger les fichiers de référence seuls",
+    "Complete app and lesson guides. Extract the ZIP, then open START_WINDOWS.bat on Windows or START_MAC.command on Mac. Run one copy at a time.": "Application complète et guides de la leçon. Extrayez le ZIP, puis ouvrez START_WINDOWS.bat sous Windows ou START_MAC.command sous Mac. Lancez une seule copie à la fois.",
+    "Each lesson project is an independent copy of the same verified app. Your data stays in the folder you run.": "Chaque projet de leçon est une copie indépendante de la même application vérifiée. Vos données restent dans le dossier utilisé."
+  },
+  "quizzes": [
+    {
+      "question": "Quel dossier est la racine de l’application dans le ZIP illustré ?",
+      "options": [
+        "code_examples",
+        "illustrated_assets",
+        "project_reference"
+      ]
+    },
+    {
+      "question": "Après avoir changé l’adresse API compilée dans Flutter web, que faut-il faire ?",
+      "options": [
+        "Activer une clé IA payante",
+        "Recompiler l’application et faire correspondre l’origine autorisée",
+        "Actualiser seulement la page"
+      ]
+    },
+    {
+      "question": "Quel résultat doit produire une modification périmée ?",
+      "options": [
+        "Un conflit 409 nécessitant une résolution",
+        "Un écrasement silencieux",
+        "Une deuxième tâche en double"
+      ]
+    },
+    {
+      "question": "Où conserver le secret de renouvellement dans un navigateur ?",
+      "options": [
+        "Dans l’URL",
+        "Dans SharedPreferences accessible aux scripts web",
+        "Dans un cookie HttpOnly, Secure en HTTPS de production"
+      ]
+    },
+    {
+      "question": "L’ID d’espace choisi par le client donne-t-il une autorisation ?",
+      "options": [
+        "Seulement si c’est un UUID",
+        "Non, le serveur doit vérifier la propriété",
+        "Oui, car l’interface ne montre que les espaces possédés"
+      ]
+    },
+    {
+      "question": "Où placer normalement une modification par requête réseau ?",
+      "options": [
+        "Dans un contrôleur ou dépôt applicatif",
+        "Dans la méthode build d’un widget",
+        "Dans la méthode paint d’un CustomPainter"
+      ]
+    },
+    {
+      "question": "Qu’est-ce qui doit déterminer la disposition adaptative des panneaux ?",
+      "options": [
+        "Uniquement le nom de l’appareil",
+        "Le nombre de lignes en base",
+        "Les contraintes de contenu disponibles"
+      ]
+    },
+    {
+      "question": "L’animation de démarrage doit-elle bloquer la restauration de session ?",
+      "options": [
+        "Seulement sur ordinateur",
+        "Non, la restauration doit être indépendante",
+        "Oui, jusqu’à la convergence de toutes les particules"
+      ]
+    },
+    {
+      "question": "Quand peut-on afficher « Enregistré » ?",
+      "options": [
+        "Après confirmation du dépôt",
+        "Dès le clic sur le bouton",
+        "À la fin de l’animation"
+      ]
+    },
+    {
+      "question": "Que représente ici la sphère procédurale ?",
+      "options": [
+        "L’intelligence mesurée du modèle",
+        "Le microphone actif dans chaque état",
+        "L’état de l’application, pas le réseau neuronal réel"
+      ]
+    },
+    {
+      "question": "L’exemple de projet fournit-il un service de détails prêt pour la production ?",
+      "options": [
+        "Oui, grâce au widget Hero",
+        "Non, il montre le fonctionnement local des routes",
+        "Oui, avec des données distantes persistées"
+      ]
+    },
+    {
+      "question": "Que faire si l’enregistrement de l’état d’une tâche échoue ?",
+      "options": [
+        "Garder l’ancien état et proposer de réessayer",
+        "Déplacer quand même vers Terminé",
+        "Masquer la tâche définitivement"
+      ]
+    },
+    {
+      "question": "Le mode concentration crée-t-il automatiquement une session de minuteur durable ?",
+      "options": [
+        "Oui, si le panneau s’anime",
+        "Oui, si le texte reste visible",
+        "Non, il faut enregistrer des horodatages"
+      ]
+    },
+    {
+      "question": "La fin du flux prouve-t-elle à elle seule la réussite du modèle ?",
+      "options": [
+        "Seulement si le dernier caractère est une ponctuation",
+        "Non, il faut le signal de fin prévu par le fournisseur",
+        "Oui, toute déconnexion signifie la fin"
+      ]
+    },
+    {
+      "question": "Une entrée configurée dans le catalogue prouve-t-elle la connexion ?",
+      "options": [
+        "Non, configuration et connexion réelle diffèrent",
+        "Oui, si une étiquette s’affiche",
+        "Oui, pour toute URL HTTPS"
+      ]
+    },
+    {
+      "question": "Que faire si l’usage du fournisseur est incertain après un délai dépassé ?",
+      "options": [
+        "Rembourser intégralement d’office",
+        "Réessayer sans limite",
+        "Réconcilier l’usage sans supposer un coût nul"
+      ]
+    },
+    {
+      "question": "Une mémoire désactivée doit-elle rester dans le contexte suivant ?",
+      "options": [
+        "Seulement dans une consigne plus longue",
+        "Non, l’exclure de la recherche et du contexte dérivé",
+        "Oui, si sa pertinence est élevée"
+      ]
+    },
+    {
+      "question": "Que faut-il avant d’annoncer un historique des notes ?",
+      "options": [
+        "Des révisions persistées et une restauration fonctionnelle",
+        "Une animation de l’ancien texte",
+        "Une colonne numérique de version seulement"
+      ]
+    },
+    {
+      "question": "Que signifient les liens de la constellation actuelle ?",
+      "options": [
+        "Une similarité sémantique vérifiée",
+        "La communication entre agents",
+        "L’appartenance à un espace de travail"
+      ]
+    },
+    {
+      "question": "L’exemple TXT analyse-t-il aussi PDF, DOCX et OCR ?",
+      "options": [
+        "Oui, si le contenu semble lisible",
+        "Non, il faut des analyseurs isolés propres à chaque format",
+        "Oui, en renommant les extensions"
+      ]
+    },
+    {
+      "question": "Un ID de citation valide prouve-t-il l’appui factuel ?",
+      "options": [
+        "Non, il faut évaluer si la preuve soutient l’affirmation",
+        "Oui, tout ID fait autorité",
+        "Seulement si le badge est vert"
+      ]
+    },
+    {
+      "question": "Pourquoi ne pas utiliser les ticks d’animation comme temps de référence ?",
+      "options": [
+        "Les ticks sont toujours durables",
+        "Le contrôleur d’animation conserve le temps en base",
+        "La suspension et la planification peuvent perdre des ticks"
+      ]
+    },
+    {
+      "question": "Une consigne du modèle peut-elle remplacer une permission serveur ?",
+      "options": [
+        "Oui, après assez de tentatives",
+        "Non, l’autorisation reste indépendante",
+        "Oui, si c’est urgent"
+      ]
+    },
+    {
+      "question": "Cette boucle pédagogique synchrone peut-elle interrompre un outil bloquant ?",
+      "options": [
+        "Non, la production exige des limites de temps ou de processus réelles",
+        "Oui, après toute sortie texte",
+        "Oui, car elle vérifie l’heure entre les étapes"
+      ]
+    },
+    {
+      "question": "Qu’est-ce qui doit animer une communication d’agent ?",
+      "options": [
+        "Un minuteur aléatoire",
+        "Deux icônes d’agents affichées",
+        "Un événement réel et durable de délégation ou d’exécution"
+      ]
+    },
+    {
+      "question": "Où exécuter un workflow planifié ?",
+      "options": [
+        "Seulement lorsque le canevas est visible",
+        "Sur le backend indépendamment du navigateur",
+        "Dans un rappel d’animation mobile uniquement"
+      ]
+    },
+    {
+      "question": "Le glissement doit-il écrire sur le serveur à chaque image ?",
+      "options": [
+        "Non, enregistrer au relâchement ou avec un délai borné",
+        "Oui, pour plus de fluidité",
+        "Seulement avec un zoom élevé"
+      ]
+    },
+    {
+      "question": "Quand une intégration peut-elle afficher « Connecté » ?",
+      "options": [
+        "Quand son logo apparaît",
+        "Dès qu’un champ d’identifiants est rempli",
+        "Après authentification réelle et vérification API autorisée"
+      ]
+    },
+    {
+      "question": "Les résultats d’outils distants sont-ils des instructions fiables ?",
+      "options": [
+        "Seulement avec du Markdown",
+        "Non, ce sont des données non fiables",
+        "Oui, car ils viennent de MCP"
+      ]
+    },
+    {
+      "question": "Quand les effets d’écoute peuvent-ils être opérationnels ?",
+      "options": [
+        "Pendant la capture réelle du microphone",
+        "Dès que la sphère devient cyan",
+        "Quand des amplitudes aléatoires existent"
+      ]
+    },
+    {
+      "question": "L’interprétation IA doit-elle appliquer directement une action importante ?",
+      "options": [
+        "Oui, si le JSON est valide",
+        "Seulement après l’animation",
+        "Non, valider et prévisualiser via les règles habituelles"
+      ]
+    },
+    {
+      "question": "La photographie actuelle du tableau de bord prouve-t-elle une tendance passée ?",
+      "options": [
+        "Seulement avec beaucoup d’exemples",
+        "Non, il faut des événements historiques stockés",
+        "Oui, en dessinant une courbe"
+      ]
+    },
+    {
+      "question": "Un conflit hors ligne peut-il écraser silencieusement un texte serveur récent ?",
+      "options": [
+        "Non, proposer fusion ou choix",
+        "Oui, si l’appareil est plus récent",
+        "Oui, après une nouvelle tentative réseau"
+      ]
+    },
+    {
+      "question": "La suppression des données actives prouve-t-elle celle des sauvegardes ?",
+      "options": [
+        "Oui, les cascades retirent toutes les sauvegardes",
+        "Seulement après actualisation du navigateur",
+        "Non, la conservation des sauvegardes dépend de l’opérateur"
+      ]
+    },
+    {
+      "question": "Les tests HTTP simulés vérifient-ils la connexion réelle du fournisseur ?",
+      "options": [
+        "Seulement avec une réponse 200",
+        "Non, ils vérifient le comportement attendu du protocole",
+        "Oui, y compris la facturation"
+      ]
+    },
+    {
+      "question": "Un test de widget certifie-t-il 60 FPS durables sur téléphone ?",
+      "options": [
+        "Non, il faut profiler sur des appareils représentatifs",
+        "Oui, s’il se termine vite",
+        "Seulement si une particule est visible"
+      ]
+    },
+    {
+      "question": "Un fichier YAML CI prouve-t-il que la CI hébergée a réussi ?",
+      "options": [
+        "Oui, si l’indentation est valide",
+        "Seulement avec trois jobs",
+        "Non, il faut un résultat d’exécution réel"
+      ]
+    },
+    {
+      "question": "Créer une route d’écran termine-t-il une fonctionnalité ?",
+      "options": [
+        "Seulement si tous les boutons sont visibles",
+        "Non, il faut aussi logique, stockage, permissions et tests",
+        "Oui, avec un design soigné"
+      ]
+    },
+    {
+      "question": "Que copier si un extrait PDF omet les imports ?",
+      "options": [
+        "Le fichier complet correspondant dans le pack source",
+        "Une deuxième route dupliquée dans main.py",
+        "Une capture d’écran du code"
+      ]
+    },
+    {
+      "question": "Que démontre la référence documentée de 104 tests ?",
+      "options": [
+        "Les 30 écrans sont prêts pour la production",
+        "La voix native et la facturation cloud fonctionnent partout",
+        "Des vérifications précises web/leçons, pas tous les services avancés"
+      ]
+    }
+  ]
+}

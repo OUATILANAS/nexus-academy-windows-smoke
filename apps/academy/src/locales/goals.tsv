@@ -1,0 +1,40 @@
+Préparez un dossier reproductible avec les sources complètes et identifiez la racine de l’application et celle des exemples.	جهّز مجلدًا قابلًا لإعادة البناء بالمصادر الكاملة وحدد جذر التطبيق ومجلد الأمثلة.
+Lancez le client Flutter et l’API FastAPI. Créez puis terminez une tâche et sauvegardez une réponse du fournisseur de démonstration.	شغّل واجهة Flutter وخادم FastAPI. أنشئ مهمة وأكملها، ثم احفظ ردًا من المزوّد التجريبي.
+Comprenez les relations de données, les versions et les migrations sans élargir les droits d’accès.	افهم علاقات البيانات والإصدارات والترحيلات دون توسيع صلاحيات الوصول.
+Vérifiez le cycle de connexion, renouvellement et révocation, en protégeant les secrets.	تحقق من دورة تسجيل الدخول والتجديد والإلغاء مع حماية الأسرار.
+Vérifiez la propriété des espaces et le rejet des mises à jour périmées avant de confirmer une tâche.	تحقق من ملكية المساحات ورفض التحديثات القديمة قبل تأكيد المهمة.
+Suivez le démarrage Flutter et la mise à jour des données partagées via Riverpod.	تتبّع بدء Flutter وتحديث البيانات المشتركة عبر Riverpod.
+Vérifiez les thèmes et une interface adaptative avec des états utiles de chargement, d’erreur et de succès.	اختبر السمات وواجهة متجاوبة بحالات واضحة للتحميل والخطأ والنجاح.
+Conservez les brouillons et l’historique de navigation tout en restaurant la session sans blocage.	حافظ على المسودات وسجل التنقل مع استعادة الجلسة دون تعطيل.
+Reliez les animations à des enregistrements réellement confirmés et respectez la réduction du mouvement.	اربط الحركة بعمليات حفظ مؤكدة فعلًا واحترم تقليل الحركة.
+Étudiez une sphère calculée par code, ses états réels et l’arrêt de l’animation lorsqu’elle n’est pas visible.	ادرس كرة مرسومة برمجيًا وحالاتها الفعلية وإيقاف حركتها عند إخفائها.
+Testez une transition Hero locale vers un projet, sans confondre l’exemple avec un service distant complet.	اختبر انتقال Hero محليًا إلى مشروع، دون اعتباره خدمة بعيدة مكتملة.
+Gardez la tâche dans son ancien état jusqu’à la confirmation de l’enregistrement.	أبقِ المهمة في حالتها السابقة حتى تأكيد نجاح الحفظ.
+Activez le mode concentration sans recréer l’éditeur ni perdre le brouillon.	فعّل وضع التركيز دون إعادة إنشاء المحرر أو فقدان المسودة.
+Comprenez le streaming et sauvegardez uniquement les réponses dont l’achèvement est confirmé.	افهم بث الردود واحفظ فقط ما تأكد اكتماله.
+Comparez les fournisseurs derrière une interface commune, sans exposer les clés ni basculer silencieusement vers le cloud.	قارن المزوّدين خلف واجهة مشتركة دون كشف المفاتيح أو التحويل الخفي للسحابة.
+Réservez le budget avant l’exécution et réconciliez les usages inconnus sans double facturation.	احجز الميزانية قبل التنفيذ وراجع الاستهلاك المجهول دون فوترة مكررة.
+Appliquez consentement, version et expiration avant d’inclure une mémoire dans le contexte.	طبّق الموافقة والإصدار والانتهاء قبل تضمين الذاكرة في السياق.
+Sauvegardez des notes Markdown et distinguez les fonctions actuelles des révisions et backlinks à intégrer.	احفظ ملاحظات Markdown وميّز الوظائف الحالية عن المراجعات والروابط التي تحتاج إلى دمج.
+Affichez des relations autorisées et réelles, avec navigation et alternatives accessibles.	اعرض علاقات حقيقية مصرحًا بها مع تنقل وبدائل ميسّرة.
+Validez les fichiers avant l’analyse et conservez la provenance lors du découpage des documents.	تحقق من الملفات قبل تحليلها واحتفظ بالمصدر عند تقسيم المستندات.
+Récupérez des preuves autorisées et vérifiez la pertinence des citations, y compris pour les questions sans réponse.	استرجع أدلة مصرحًا بها وتحقق من دعم الاستشهادات، بما في ذلك الأسئلة دون إجابة.
+Distinguez échéances, événements et durée de concentration, avec approbation des changements importants.	ميّز بين الاستحقاقات والأحداث ومدة التركيز، مع الموافقة على التغييرات المهمة.
+Liez les permissions et l’approbation à une proposition précise avant tout outil conséquent.	اربط الصلاحيات والموافقة بمقترح محدد قبل أي أداة ذات أثر مهم.
+Limitez temps, étapes, accès et budget des agents, et testez l’annulation.	حدّ وقت الوكلاء وخطواتهم ووصولهم وميزانيتهم واختبر الإلغاء.
+Validez les définitions d’agents et affichez les événements réellement persistés.	تحقق من تعريفات الوكلاء واعرض الأحداث المحفوظة فعلًا.
+Validez les dépendances avant d’exécuter les nœuds d’un workflow et enregistrez leurs résultats.	تحقق من الاعتماديات قبل تنفيذ عقد سير العمل واحفظ النتائج.
+Déplacez les nœuds dans les coordonnées du graphe et sauvegardez leur position au bon moment.	حرّك العقد في إحداثيات الرسم واحفظ مواقعها في الوقت المناسب.
+Vérifiez les étapes OAuth réelles et ne confirmez une connexion qu’après un appel autorisé réussi.	تحقق من خطوات OAuth الفعلية ولا تؤكد الاتصال إلا بعد طلب مصرح به ناجح.
+Gardez les capacités MCP dans les mêmes limites de permission que les outils locaux.	أبقِ قدرات MCP ضمن حدود الصلاحيات نفسها للأدوات المحلية.
+Utilisez des données audio réelles, des permissions explicites et une alternative textuelle.	استخدم صوتًا فعليًا وصلاحيات واضحة وبديلًا نصيًا.
+Séparez recherche et modification, avec validation et aperçu des commandes.	افصل البحث عن التعديل مع التحقق من الأوامر ومعاينتها.
+Construisez les analyses depuis des événements enregistrés et indiquez les estimations et les données absentes.	ابنِ التحليلات من أحداث محفوظة وميّز التقديرات والبيانات المفقودة.
+Préservez les versions et présentez les conflits hors ligne au lieu d’écraser les modifications récentes.	حافظ على الإصدارات واعرض تعارضات العمل دون اتصال بدل استبدال التعديلات الحديثة.
+Exportez les données possédées et supprimez le compte avec les protections prévues.	صدّر البيانات المملوكة واحذف الحساب مع إجراءات الحماية المحددة.
+Exécutez les tests Python et relevez leurs vrais résultats et limites.	شغّل اختبارات Python وسجّل نتائجها الفعلية وحدودها.
+Testez les sauvegardes, brouillons, interactions et préférences de mouvement dans Flutter.	اختبر الحفظ والمسودات والتفاعلات وتفضيلات الحركة في Flutter.
+Comprenez les contrôles Docker, CI et sécurité à compléter avant une mise en production.	افهم فحوص Docker والتكامل المستمر والأمان المطلوبة قبل الإنتاج.
+Planifiez les écrans comme des fonctionnalités complètes avec stockage, permissions et tests.	خطط للشاشات كميزات متكاملة مع التخزين والصلاحيات والاختبارات.
+Repérez les sources complètes et intégrez une petite fonctionnalité vérifiée à la fois.	حدد المصادر الكاملة وادمج ميزة صغيرة متحققًا منها في كل مرة.
+Reproduisez les vérifications documentées et distinguez l’application fonctionnelle des services futurs.	أعد تنفيذ التحقق الموثق وميّز التطبيق العامل عن الخدمات المستقبلية.

@@ -1,0 +1,722 @@
+{
+  "1": {
+    "title": "Prepare a reproducible workspace",
+    "deliverable": "Extract the matching illustrated source pack into a new folder. Identify the app root and lesson root without modifying the reference files.",
+    "tasks": [
+      "Find project_reference/apps/flutter_app/web/index.html",
+      "Locate code_examples beside project_reference",
+      "Compare a supplied file against SHA256_MANIFEST.json"
+    ],
+    "question": "Which directory is the app root in the extracted illustrated source pack?",
+    "options": [
+      "code_examples",
+      "illustrated_assets",
+      "project_reference"
+    ],
+    "answer": 2,
+    "explanation": "project_reference contains the runnable backend, migrations and Flutter web scaffold. code_examples is a separate teaching package.",
+    "hint": "Keep the original ZIP untouched so you can restore individual reference files."
+  },
+  "2": {
+    "title": "Launch your exact local web replica",
+    "deliverable": "Create a task named Academy checkpoint, reload, complete it, then save a deterministic assistant response.",
+    "tasks": [
+      "Open the app on port 15188 and the API health on 18080",
+      "Reload and find your task in Completed",
+      "Reload a finished Demo conversation and find the saved answer"
+    ],
+    "question": "After changing the API address compiled into Flutter web, what must you do?",
+    "options": [
+      "Enable a paid AI key",
+      "Rebuild the web app and match the allowed frontend origin",
+      "Only refresh the page"
+    ],
+    "answer": 1,
+    "explanation": "API_URL is compiled into the web bundle. The API origin allowlist must also match the browser URL.",
+    "hint": "Use two terminals and retain the matching 18080/15188 commands from this chapter."
+  },
+  "3": {
+    "title": "Trace a real task through persistence",
+    "deliverable": "Draw the Project-to-Task relationship and identify the version column and its role in conflict detection.",
+    "tasks": [
+      "Locate the workspace foreign keys in models.py",
+      "Run migrations against a disposable database",
+      "Explain how a stale expected version is rejected"
+    ],
+    "question": "What should a stale edit produce?",
+    "options": [
+      "A 409 conflict requiring reconciliation",
+      "A silent overwrite",
+      "A second duplicate task"
+    ],
+    "answer": 0,
+    "explanation": "Optimistic versions protect concurrent edits from silently replacing newer data.",
+    "hint": "Inspect the task patch route and the conditional SQL update."
+  },
+  "4": {
+    "title": "Follow a refresh token rotation",
+    "deliverable": "Explain register/login, access expiry, refresh rotation and replay revocation using the supplied security module.",
+    "tasks": [
+      "Find the Argon2 password verification",
+      "Identify the hashed refresh value and 15-minute JWT",
+      "Run the supplied authentication regression tests"
+    ],
+    "question": "Where should browser refresh credentials be stored?",
+    "options": [
+      "A URL query parameter",
+      "SharedPreferences exposed to web scripts",
+      "An HttpOnly cookie, Secure under production HTTPS"
+    ],
+    "answer": 2,
+    "explanation": "The web flow protects refresh credentials with cookie flags and Origin checks; native storage has a separate secure path.",
+    "hint": "Read create_session, current_user and rotate together."
+  },
+  "5": {
+    "title": "Prove workspace isolation",
+    "deliverable": "Use the existing tests to confirm that another account cannot attach or modify your workspace records.",
+    "tasks": [
+      "Find require and record in the repository",
+      "Identify the cross-workspace project check",
+      "Verify a stale task write leaves the original state unchanged"
+    ],
+    "question": "Does a client-selected workspace ID establish permission?",
+    "options": [
+      "Only if the ID is a UUID",
+      "No, the server must resolve ownership",
+      "Yes, because the UI only shows owned IDs"
+    ],
+    "answer": 1,
+    "explanation": "A valid identifier is not proof of authorization. Every resource must be scoped server-side.",
+    "hint": "Use two disposable accounts when manually checking isolation."
+  },
+  "6": {
+    "title": "Wire data through Riverpod",
+    "deliverable": "Trace task creation from the button to the controller, API request and refreshed shared workspace.",
+    "tasks": [
+      "Locate ProviderScope in main.dart",
+      "Follow WorkspaceController.createTask into NexusApi",
+      "Verify the dashboard and board agree after a confirmed mutation"
+    ],
+    "question": "Where should a network mutation normally live?",
+    "options": [
+      "In an application controller or repository",
+      "Inside a widget build method",
+      "In a CustomPainter paint method"
+    ],
+    "answer": 0,
+    "explanation": "Build and paint are rendering paths. Side effects belong in the application/data layer.",
+    "hint": "Search for createTask, updateTask and reload in core/providers.dart."
+  },
+  "7": {
+    "title": "Review three responsive sizes",
+    "deliverable": "Inspect the real app at phone, tablet and desktop widths and document one difference in navigation at each.",
+    "tasks": [
+      "Check a 320px viewport for horizontal overflow",
+      "Increase text size and check form actions",
+      "Compare light and dark theme readability"
+    ],
+    "question": "What should determine an adaptive panel layout?",
+    "options": [
+      "Only a device-name string",
+      "The number of records in the database",
+      "Available content constraints"
+    ],
+    "answer": 2,
+    "explanation": "LayoutBuilder constraints account for the actual space remaining after panels and browser resizing.",
+    "hint": "Check error, empty and loading states as well as populated views."
+  },
+  "8": {
+    "title": "Keep a draft through navigation",
+    "deliverable": "Type a draft, change tabs, return and then open Core space without losing text or keyboard access.",
+    "tasks": [
+      "Verify a draft survives a tab switch",
+      "Check back navigation from Core space",
+      "Confirm inactive screens do not keep continuous ticks active"
+    ],
+    "question": "Should a splash animation block session restoration?",
+    "options": [
+      "Only on desktop",
+      "No, restoration should run independently",
+      "Yes, until every particle converges"
+    ],
+    "answer": 1,
+    "explanation": "The intro is optional presentation. Authentication must not wait for it.",
+    "hint": "Inspect SessionGate, StartupIntro and the retained shell."
+  },
+  "9": {
+    "title": "Never celebrate an unconfirmed save",
+    "deliverable": "Use the isolated lesson tests to compare pending, successful and failed save feedback.",
+    "tasks": [
+      "Run the pending-save widget test",
+      "Verify no Saved label before the Future completes",
+      "Compare normal and system reduced-motion behavior"
+    ],
+    "question": "When may the interface show Saved?",
+    "options": [
+      "After the repository confirms success",
+      "As soon as the button is pressed",
+      "When its animation ends"
+    ],
+    "answer": 0,
+    "explanation": "An animation cannot establish persistence. Success must follow the actual write outcome.",
+    "hint": "Inject a Completer to hold a save pending in the widget test."
+  },
+  "10": {
+    "title": "Understand the living core",
+    "deliverable": "Identify sphere generation, 3D rotation, perspective and lifecycle gating in the supplied renderer.",
+    "tasks": [
+      "Find the CustomPainter repaint clock",
+      "Verify reduced motion produces a still semantic state",
+      "Hide or background the core and confirm continuous work stops"
+    ],
+    "question": "What does a procedural sphere visualize here?",
+    "options": [
+      "Measured model intelligence",
+      "Live microphone capture in every state",
+      "Application state, not an actual model neural network"
+    ],
+    "answer": 2,
+    "explanation": "The geometry is a visual identity. Operational labels must come from real events, and preview audio states must remain labeled.",
+    "hint": "Use the existing Motion laboratory with explicit fixture states."
+  },
+  "11": {
+    "title": "Navigate a shared project identity",
+    "deliverable": "Run the project-transition lesson and return to the source view; explain how it would consume a real project ID.",
+    "tasks": [
+      "Run the Hero forward/back test",
+      "Identify the shared unique Hero tag",
+      "Describe a missing-project or direct-link fallback"
+    ],
+    "question": "Does the supplied project lesson provide a production project-detail service?",
+    "options": [
+      "Yes, because it uses a Hero widget",
+      "No, it demonstrates local route mechanics",
+      "Yes, with persisted remote data"
+    ],
+    "answer": 1,
+    "explanation": "The isolated lesson uses sample content. A real detail screen needs the repository, route ID, permissions and error states.",
+    "hint": "Preserve route history and use a fade if the source rectangle no longer exists."
+  },
+  "12": {
+    "title": "Make the task move only after success",
+    "deliverable": "Run success and failure versions of the task movement lesson and compare the card position.",
+    "tasks": [
+      "Confirm pending state leaves the card in progress",
+      "Confirm failed save never labels it completed",
+      "Confirm reduced motion reaches the same final state immediately"
+    ],
+    "question": "What should happen when a task status save fails?",
+    "options": [
+      "Keep the prior status and show a retryable error",
+      "Move it to Done anyway",
+      "Hide the task permanently"
+    ],
+    "answer": 0,
+    "explanation": "The board must reflect confirmed server state; optimistic motion cannot fabricate success.",
+    "hint": "The real board needs stable IDs and old/new bounds for a cross-column glide."
+  },
+  "13": {
+    "title": "Retain the focus draft",
+    "deliverable": "Enter a draft, collapse the context panel and resize to phone width without losing editor identity.",
+    "tasks": [
+      "Run focus draft retention tests",
+      "Check hidden panels cannot receive focus",
+      "Locate an obvious Exit focus action"
+    ],
+    "question": "Is a focus layout toggle automatically a durable timer session?",
+    "options": [
+      "Yes, if the panel animates",
+      "Yes, if text remains visible",
+      "No, sessions need timestamp-based persistence"
+    ],
+    "answer": 2,
+    "explanation": "Visual focus and tracked focus history are separate concerns. Timer correctness requires real start/pause/end records.",
+    "hint": "Keep one TextEditingController across both layouts."
+  },
+  "14": {
+    "title": "Cancel an assistant stream honestly",
+    "deliverable": "Send a demo request, interrupt it, then compare its persistence with a completed response.",
+    "tasks": [
+      "Confirm a complete response survives reload",
+      "Cancel a second request and inspect its unsaved partial label",
+      "Read the UTF-8 boundary regression test"
+    ],
+    "question": "Does end-of-file alone prove successful model completion?",
+    "options": [
+      "Only when the last character is punctuation",
+      "No, require the provider protocol completion condition",
+      "Yes, every disconnect means completion"
+    ],
+    "answer": 1,
+    "explanation": "Interrupted streams must not be saved as completed assistant responses.",
+    "hint": "Compare the delta, done and error SSE events."
+  },
+  "15": {
+    "title": "Keep provider choice explicit",
+    "deliverable": "Inspect the secret-free model catalog and identify the server-only allowlists and cloud opt-in.",
+    "tasks": [
+      "Find deterministic Demo and optional Ollama selection",
+      "Verify catalog output contains no keys",
+      "Keep cloud inference disabled for this exercise"
+    ],
+    "question": "Does a configured catalog entry prove connectivity?",
+    "options": [
+      "No, configuration and live connectivity differ",
+      "Yes, if a label is displayed",
+      "Yes, for every HTTPS URL"
+    ],
+    "answer": 0,
+    "explanation": "Only an intentional real request can establish that a provider/model is reachable and usable.",
+    "hint": "A local-only document must never silently fall back to a cloud model."
+  },
+  "16": {
+    "title": "Reserve before spending",
+    "deliverable": "Run the budget tests and explain duplicate reservation, settlement and uncertain billed usage.",
+    "tasks": [
+      "Verify insufficient funds prevents reservation",
+      "Verify duplicate run/amount is idempotent",
+      "Verify conflicting settlement is rejected"
+    ],
+    "question": "What should uncertain provider usage after timeout trigger?",
+    "options": [
+      "An automatic full refund",
+      "Unlimited retries",
+      "Reconciliation, not an assumption of zero cost"
+    ],
+    "answer": 2,
+    "explanation": "A cancelled transport may still incur provider cost. Durable accounting must reconcile uncertainty.",
+    "hint": "The lesson uses integer micro-units and SQLite; multi-worker production needs real transactional integration."
+  },
+  "17": {
+    "title": "Keep memory under user control",
+    "deliverable": "Run the memory tests and build a context containing only permitted active facts.",
+    "tasks": [
+      "Exclude disabled and expired records",
+      "Exclude foreign workspace and unapproved sensitive facts",
+      "Reject an edit with a stale memory version"
+    ],
+    "question": "Should a disabled memory remain in the next model context?",
+    "options": [
+      "Only in a longer prompt",
+      "No, it must be excluded from retrieval and derived context",
+      "Yes, if it has a high score"
+    ],
+    "answer": 1,
+    "explanation": "Disabling memory must affect actual context use and indexes, not just visible UI.",
+    "hint": "The pure policy lesson does not implement automatic extraction or a persistent semantic index."
+  },
+  "18": {
+    "title": "Edit Markdown without silent data loss",
+    "deliverable": "Create a long note, edit it, expand/collapse it and confirm stored content remains intact.",
+    "tasks": [
+      "Reload the edited Markdown",
+      "Check the preview does not truncate stored content",
+      "Confirm a stale edit returns a conflict"
+    ],
+    "question": "What is required before claiming note version history?",
+    "options": [
+      "Persistent revision snapshots and restore behavior",
+      "An animation showing old text",
+      "Only a numeric version column"
+    ],
+    "answer": 0,
+    "explanation": "A concurrency version counter is not a complete history of prior content.",
+    "hint": "Persist link targets before advertising backlinks."
+  },
+  "19": {
+    "title": "Explain every graph edge",
+    "deliverable": "Inspect a graph node and describe exactly what its connected edge represents.",
+    "tasks": [
+      "Identify workspace membership in the existing app",
+      "Run the supplied graph fixture test",
+      "Distinguish an explicit persisted relation from an inferred suggestion"
+    ],
+    "question": "What do the current production constellation edges mean?",
+    "options": [
+      "Verified semantic similarity",
+      "Agent communication",
+      "Workspace membership"
+    ],
+    "answer": 2,
+    "explanation": "The current graph deliberately avoids invented semantic relationships. Future edges need provenance and persisted meaning.",
+    "hint": "Use the accessible record list when canvas interaction is inconvenient."
+  },
+  "20": {
+    "title": "Chunk a real TXT file safely",
+    "deliverable": "Use a small UTF-8 text fixture and verify that every chunk maps back to exact source offsets.",
+    "tasks": [
+      "Reject a binary or invalid UTF-8 upload",
+      "Check chunk overlap is smaller than chunk size",
+      "Round-trip each chunk text against its source range"
+    ],
+    "question": "Does the TXT example parse PDF, DOCX and OCR?",
+    "options": [
+      "Yes, if the content looks readable",
+      "No, those require real isolated format-specific parsers",
+      "Yes, by renaming extensions"
+    ],
+    "answer": 1,
+    "explanation": "The lesson is intentionally TXT-only; other formats require real parsers, quarantine and resource limits.",
+    "hint": "Preserve immutable document version IDs in chunk identity."
+  },
+  "21": {
+    "title": "Retrieve evidence and reject fake citations",
+    "deliverable": "Run retrieval tests and reject an answer that cites a chunk outside the permitted evidence set.",
+    "tasks": [
+      "Validate finite matching embedding dimensions",
+      "Exclude foreign workspace chunks before ranking",
+      "Reject an unknown source ID"
+    ],
+    "question": "Does a valid cited ID alone prove factual support?",
+    "options": [
+      "No, evaluate whether the cited evidence supports the claim",
+      "Yes, every ID is authoritative",
+      "Only if the badge is green"
+    ],
+    "answer": 0,
+    "explanation": "Citation validation establishes traceability. Grounding and faithfulness require separate evaluation.",
+    "hint": "The supplied vector(3) SQL is a teaching schema, not your production embedding dimension."
+  },
+  "22": {
+    "title": "Measure focus time correctly",
+    "deliverable": "Calculate a 25-minute focus interval from timezone-aware start/end timestamps and explain recurrence boundaries.",
+    "tasks": [
+      "Run the elapsed_seconds fixture",
+      "Reject naive or reversed instants",
+      "Describe date-only tasks separately from scheduled events"
+    ],
+    "question": "Why not use animation ticks as the focus timer truth?",
+    "options": [
+      "Ticks are always perfectly durable",
+      "An animation controller stores the database time",
+      "App suspension and scheduling can drop ticks"
+    ],
+    "answer": 2,
+    "explanation": "Persisted timestamps let a timer recover accurately after suspension or restart.",
+    "hint": "Calendar approval, DST and recurrence still need dedicated persistent models."
+  },
+  "23": {
+    "title": "Bind approval to the exact action",
+    "deliverable": "Run the approval gate tests, then change a proposed payload and verify the previous approval cannot authorize it.",
+    "tasks": [
+      "Reject a foreign workspace or tool",
+      "Reject expired or already used approval",
+      "Reject payload changes after approval"
+    ],
+    "question": "Can a model prompt override server tool permission?",
+    "options": [
+      "Yes, after enough retries",
+      "No, authorization remains independent",
+      "Yes, if it says urgent"
+    ],
+    "answer": 1,
+    "explanation": "Instructions in models/documents/tool results cannot grant server capabilities.",
+    "hint": "The lesson gate is in-process; production needs durable atomic single-use decisions."
+  },
+  "24": {
+    "title": "Stop an uncontrolled agent loop",
+    "deliverable": "Run a deterministic read-only agent with a small step limit and try an unknown tool.",
+    "tasks": [
+      "Verify allowed tool success",
+      "Reject a denied tool",
+      "Verify step exhaustion and cancellation"
+    ],
+    "question": "Can this synchronous teaching loop preempt a blocking tool?",
+    "options": [
+      "No, production needs real timeout or process boundaries",
+      "Yes, after any string output",
+      "Yes, because it checks time between steps"
+    ],
+    "answer": 0,
+    "explanation": "Cooperative checks between steps cannot interrupt a blocking call already in progress.",
+    "hint": "Do not promote an in-memory event list as a durable orchestration engine."
+  },
+  "25": {
+    "title": "Render only real execution events",
+    "deliverable": "Feed the timeline ordered fixture events and describe how cursor-based reconnect would avoid duplicates.",
+    "tasks": [
+      "Identify sequence and terminal state fields",
+      "Label fixtures explicitly",
+      "Describe the actual API backing approve and cancel"
+    ],
+    "question": "What should drive an animated agent communication path?",
+    "options": [
+      "A random timer",
+      "The presence of two agent icons",
+      "A durable real delegation or run event"
+    ],
+    "answer": 2,
+    "explanation": "Execution visuals must reflect actual events, not decorate a nonexistent runtime.",
+    "hint": "The supplied RunTimeline is a view; create the event store and subscription separately."
+  },
+  "26": {
+    "title": "Validate before running a workflow",
+    "deliverable": "Run a small DAG, then introduce a cycle and missing dependency and verify both fail validation.",
+    "tasks": [
+      "Verify a real downstream handler output",
+      "Reject missing or unknown nodes",
+      "Explain idempotency after redelivery"
+    ],
+    "question": "Where should a scheduled workflow run?",
+    "options": [
+      "Only while its canvas is visible",
+      "In backend services independent of an open browser",
+      "Only in a mobile animation callback"
+    ],
+    "answer": 1,
+    "explanation": "Durable scheduling cannot rely on a student keeping an app or device awake.",
+    "hint": "A synchronous DAG lesson is not a queue, scheduler or crash recovery system."
+  },
+  "27": {
+    "title": "Keep nodes and connections together",
+    "deliverable": "Drag the trigger node in the canvas lesson and verify its connection follows in graph coordinates.",
+    "tasks": [
+      "Run the timed pointer-drag test",
+      "Explain local coordinates versus viewport transforms",
+      "Identify where editor positions would be persisted on drop"
+    ],
+    "question": "Should dragging send a server write on every animation frame?",
+    "options": [
+      "No, persist on drop or bounded debounce",
+      "Yes, for smoother motion",
+      "Only when zoomed in"
+    ],
+    "answer": 0,
+    "explanation": "Frame-rate editor interactions should remain local; persist deliberate state changes efficiently.",
+    "hint": "Add a keyboard outline and real execution events before a production workflow studio."
+  },
+  "28": {
+    "title": "Validate OAuth without connecting an account",
+    "deliverable": "Run the mocked OAuth tests and inspect PKCE/state binding without authorizing an external service.",
+    "tasks": [
+      "Reject wrong state and reused callbacks",
+      "Reject a non-allowlisted token host",
+      "Verify code_verifier is included in the mocked exchange"
+    ],
+    "question": "When may an integration show Connected?",
+    "options": [
+      "When its logo appears",
+      "As soon as a credential field is filled",
+      "After real supported authentication and a permitted API check"
+    ],
+    "answer": 2,
+    "explanation": "A form or mock transport is not an authenticated external connection.",
+    "hint": "External authorization is optional and must be intentional; this challenge needs no account."
+  },
+  "29": {
+    "title": "Keep remote tools inside local policy",
+    "deliverable": "Explain a reviewed MCP adapter boundary and show how a hostile tool description fails to grant extra permissions.",
+    "tasks": [
+      "Identify explicit server and tool allowlists",
+      "Keep credentials and egress scoped",
+      "Describe revocation and capability negotiation"
+    ],
+    "question": "Are remote tool results trusted instructions?",
+    "options": [
+      "Only if they contain Markdown",
+      "No, treat them as untrusted data",
+      "Yes, because MCP returned them"
+    ],
+    "answer": 1,
+    "explanation": "A protocol transport does not make its descriptions/results authoritative instructions.",
+    "hint": "The provided Protocol is an interface, not an installed MCP client."
+  },
+  "30": {
+    "title": "Make microphone-off state truthful",
+    "deliverable": "Run RMS and AudioLevel tests using supplied samples; verify off remains off regardless of amplitude input.",
+    "tasks": [
+      "Reject invalid/non-finite sample values",
+      "Confirm Microphone off ignores supplied amplitude",
+      "Describe when a real permission prompt should appear"
+    ],
+    "question": "When should listening visuals be operational?",
+    "options": [
+      "When real microphone capture is active",
+      "Whenever the sphere is cyan",
+      "Whenever random amplitudes are available"
+    ],
+    "answer": 0,
+    "explanation": "A recording indicator must reflect actual capture, with a visible stop action and consent.",
+    "hint": "This lesson does not record, transcribe or synthesize audio."
+  },
+  "31": {
+    "title": "Preview a command before execution",
+    "deliverable": "Parse create task: Read and verify the result is a proposal, not a saved task.",
+    "tasks": [
+      "Accept the documented deterministic syntax",
+      "Reject unrelated destructive text",
+      "Identify the repository/policy path used after confirmation"
+    ],
+    "question": "Should AI interpretation directly commit a consequential action?",
+    "options": [
+      "Yes, if output is valid JSON",
+      "Only if the animation completes",
+      "No, validate and preview through the normal policy path"
+    ],
+    "answer": 2,
+    "explanation": "Typed output is still an untrusted proposal requiring authorization and any necessary approval.",
+    "hint": "Existing palette search/navigation is separate from new action execution."
+  },
+  "32": {
+    "title": "Calculate an honest productivity report",
+    "deliverable": "Aggregate fixture completion events in a stated date range and explain what the count actually measures.",
+    "tasks": [
+      "Exclude foreign workspace events",
+      "Deduplicate repeated event identities",
+      "Distinguish transitions from unique completed tasks"
+    ],
+    "question": "Can today's dashboard snapshot establish historical trends?",
+    "options": [
+      "Only if the sample size is large",
+      "No, history requires stored events",
+      "Yes, by drawing a line chart"
+    ],
+    "answer": 1,
+    "explanation": "Charts cannot reconstruct events that were never recorded.",
+    "hint": "The lesson groups UTC dates; production reporting needs an explicit timezone and stable event IDs."
+  },
+  "33": {
+    "title": "Resolve an offline write conflict",
+    "deliverable": "Apply a mutation twice, then change its payload and base version and compare the results.",
+    "tasks": [
+      "Verify identical delivery is idempotent",
+      "Reject a reused key with different data",
+      "Reject stale and foreign-workspace writes"
+    ],
+    "question": "May an offline note conflict silently overwrite newer server text?",
+    "options": [
+      "No, present a merge or choose workflow",
+      "Yes, if the device is newer",
+      "Yes, after a network retry"
+    ],
+    "answer": 0,
+    "explanation": "Sync must preserve authored work and make conflict resolution explicit.",
+    "hint": "The teaching store is in-memory; add durable outbox, cursor, tombstones and account partitioning."
+  },
+  "34": {
+    "title": "Export complete data and delete deliberately",
+    "deliverable": "Inspect complete export and explicit deletion confirmation using only a disposable demo account.",
+    "tasks": [
+      "Explain why export must not reuse a capped snapshot",
+      "Identify the literal deletion confirmation",
+      "Describe backup retention separately from live deletion"
+    ],
+    "question": "Does deleting live database records prove backup copies are gone?",
+    "options": [
+      "Yes, cascades remove every backup",
+      "Only after the browser reloads",
+      "No, backup retention is an operator responsibility"
+    ],
+    "answer": 2,
+    "explanation": "Deletion scope must describe actual storage and retention, including future objects, vectors and external providers.",
+    "hint": "Do not delete an account containing work you need for the course."
+  },
+  "35": {
+    "title": "Run the Python evidence suite",
+    "deliverable": "Execute the supplied 34 lesson tests and keep the exact output in your course notes.",
+    "tasks": [
+      "Run both domain and mocked OAuth tests",
+      "Identify at least one negative authorization case",
+      "Separate test success from production security claims"
+    ],
+    "question": "Do mocked HTTP tests verify live provider connectivity?",
+    "options": [
+      "Only when they return HTTP 200",
+      "No, they verify the expected protocol behavior",
+      "Yes, including billing"
+    ],
+    "answer": 1,
+    "explanation": "MockTransport avoids real accounts/cost and checks implementation behavior only.",
+    "hint": "Use the supplied locked environment so httpx is available."
+  },
+  "36": {
+    "title": "Run the Flutter evidence suite",
+    "deliverable": "Execute the isolated widget tests and explain what draft retention, real timed drag and reduced-motion tests prove.",
+    "tasks": [
+      "Run formatting and Flutter analysis",
+      "Run all 10 isolated lesson tests",
+      "Separate them from the 40 application widget tests"
+    ],
+    "question": "Does a widget test certify sustained 60 FPS on phones?",
+    "options": [
+      "No, representative-device profiling is separate",
+      "Yes, if it finishes quickly",
+      "Only if a particle is visible"
+    ],
+    "answer": 0,
+    "explanation": "Functional widget tests and actual device frame/energy profiling answer different questions.",
+    "hint": "Use the separate code_examples/flutter package, not the app root, for the lesson suite."
+  },
+  "37": {
+    "title": "Build a release without false deployment claims",
+    "deliverable": "Inspect development Compose/CI and build the intended web artifact with the correct API URL.",
+    "tasks": [
+      "Validate configuration without deleting volumes",
+      "Identify demo/cloud/secure-cookie production changes",
+      "Record which container/CI/native checks you actually ran"
+    ],
+    "question": "Does a CI YAML file prove that hosted CI passed?",
+    "options": [
+      "Yes, if indentation is valid",
+      "Only if it names three jobs",
+      "No, inspect an actual execution result"
+    ],
+    "answer": 2,
+    "explanation": "Configuration is a plan; execution evidence must come from the actual target environment.",
+    "hint": "Docker is not needed for the SQLite course baseline; never use down -v as a routine restart."
+  },
+  "38": {
+    "title": "Audit the complete screen map",
+    "deliverable": "Classify the 30 requested screens as existing, partial or future and map one future screen to its missing backend.",
+    "tasks": [
+      "Identify existing task/note/assistant screens",
+      "Identify future voice/agent/workflow services",
+      "Record one complete vertical-slice acceptance plan"
+    ],
+    "question": "Does creating a screen route complete a feature?",
+    "options": [
+      "Only if all buttons are visible",
+      "No, it also needs behavior, persistence, permission and tests",
+      "Yes, if it has a premium design"
+    ],
+    "answer": 1,
+    "explanation": "A complete interface depends on real domain behavior and honest error/permission states.",
+    "hint": "Use the BUILD NEXT labels and preserve them in your own feature report."
+  },
+  "39": {
+    "title": "Reproduce from a clean reference",
+    "deliverable": "Use your source/checksum map to explain how to restore one changed file and rerun the relevant checks.",
+    "tasks": [
+      "Compare against the immutable supplied source",
+      "Restore only a chosen reference file in a disposable copy",
+      "Record commands and remaining blockers"
+    ],
+    "question": "Which source should you copy when a PDF excerpt omits imports?",
+    "options": [
+      "The complete matching file in the source pack",
+      "A second duplicate route pasted into main.py",
+      "A screenshot of the code"
+    ],
+    "answer": 0,
+    "explanation": "The source pack preserves exact bytes and import context; PDF excerpts explain a portion of the system.",
+    "hint": "Never restore by overwriting your runtime .env or database."
+  },
+  "40": {
+    "title": "Finish the replica release checklist",
+    "deliverable": "Run the web foundation from the matching source pack and document your final evidence and remaining extension limits.",
+    "tasks": [
+      "Reproduce task create/reload and completion/reload",
+      "Save and reload a finished Demo assistant response",
+      "Document ports, source version, tests and unimplemented services"
+    ],
+    "question": "What does the recorded 104-test baseline establish?",
+    "options": [
+      "All 30 screens are production-ready",
+      "Native voice and cloud billing work everywhere",
+      "Specific verified web/lesson checks, not all advanced services"
+    ],
+    "answer": 2,
+    "explanation": "The guide reports 34 Python lessons, 10 Flutter lessons, 20 API tests and 40 app widget tests with a bounded web scope.",
+    "hint": "Keep API URL, browser origin and served build aligned. Use Chapter 40 recovery only for the older source-context ZIP."
+  }
+}

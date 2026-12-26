@@ -1,0 +1,37 @@
+Start here: lessons 1 and 2	Commencez par les leçons 1 et 2	ابدأ بالدرسين 1 و2
+Get the app running first. Then study one core lesson at a time. Extension labs are optional.	Lancez d’abord l’application. Étudiez ensuite une leçon principale à la fois. Les ateliers sont facultatifs.	شغّل التطبيق أولًا. ثم ادرس درسًا أساسيًا واحدًا في كل مرة. المختبرات اختيارية.
+Download student starter	Télécharger le kit de démarrage	تنزيل حزمة بدء الطلاب
+Already downloaded it in lesson 1? Keep that same folder. No need to download it again.	Déjà téléchargé à la leçon 1 ? Gardez ce même dossier, sans le télécharger à nouveau.	هل نزّلته في الدرس 1؟ استخدم المجلد نفسه ولا تنزّله مجددًا.
+Lesson files are selected references. Start with the student starter for a runnable app.	Les fichiers de la leçon sont des références. Commencez par le kit de démarrage pour lancer l’application.	ملفات الدرس مراجع مختارة. ابدأ بحزمة الطلاب لتشغيل التطبيق.
+Reference files for this lesson (optional)	Fichiers de référence de cette leçon (facultatif)	ملفات مرجعية لهذا الدرس (اختياري)
+Code reference — open when you need it	Code de référence — à ouvrir au besoin	مرجع الشيفرة — افتحه عند الحاجة
+Original technical guide (advanced reference)	Guide technique original (référence avancée)	الدليل التقني الأصلي (مرجع متقدم)
+Original illustrated source archive (advanced reference)	Archive source illustrée originale (référence avancée)	أرشيف المصدر المصور الأصلي (مرجع متقدم)
+You are ready for lesson 2 when…	Vous êtes prêt pour la leçon 2 quand…	أنت جاهز للدرس 2 عندما…
+You can see START_NEXUS.py and project_reference in the same extracted folder.	START_NEXUS.py et project_reference sont visibles dans le même dossier extrait.	ترى START_NEXUS.py وproject_reference داخل المجلد المستخرج نفسه.
+Next: start the app	Ensuite : lancer l’application	التالي: تشغيل التطبيق
+Install these two tools once	Installez ces deux outils une seule fois	ثبّت هاتين الأداتين مرة واحدة
+Install Python 3.12	Installer Python 3.12	تثبيت Python 3.12
+Install Flutter	Installer Flutter	تثبيت Flutter
+Flutter 3.32.8 archive	Archive Flutter 3.32.8	أرشيف Flutter 3.32.8
+On Windows, select Add python.exe to PATH during installation. Then close and reopen your terminal.	Sur Windows, cochez Add python.exe to PATH pendant l’installation. Fermez et rouvrez ensuite le terminal.	في Windows، حدد Add python.exe to PATH أثناء التثبيت. ثم أغلق الطرفية وافتحها مجددًا.
+Run this in the extracted starter folder	Exécutez ceci dans le dossier de démarrage extrait	نفّذ هذا داخل مجلد حزمة البدء المستخرج
+You should see START_NEXUS.py in that folder. In VS Code: Terminal → New Terminal.	START_NEXUS.py doit être visible dans ce dossier. Dans VS Code : Terminal → New Terminal.	يجب أن ترى START_NEXUS.py في المجلد. في VS Code: اختر Terminal ثم New Terminal.
+Your computer	Votre ordinateur	نظام حاسوبك
+Start NEXUS — one command	Lancer NEXUS — une commande	تشغيل NEXUS — أمر واحد
+Wait for READY.	Attendez READY.	انتظر READY.
+Keep this terminal open. The browser opens automatically; if it does not, open	Gardez ce terminal ouvert. Le navigateur s’ouvre automatiquement ; sinon, ouvrez	اترك الطرفية مفتوحة. يفتح المتصفح تلقائيًا؛ وإذا لم يفتح، انتقل إلى
+The script handles package installation, database setup, Flutter build and both servers. You do not need to run the advanced commands below.	Le script installe les packages, prépare la base, compile Flutter et lance les deux serveurs. Vous n’avez pas besoin des commandes avancées ci-dessous.	يتولى البرنامج تثبيت الحزم وإعداد القاعدة وبناء Flutter وتشغيل الخادمين. لا تحتاج إلى تنفيذ الأوامر المتقدمة أدناه.
+Something went wrong?	Un problème ?	حدثت مشكلة؟
+Python not found: install Python 3.12 and reopen the terminal.	Python introuvable : installez Python 3.12 et rouvrez le terminal.	لم يُعثر على Python: ثبّت Python 3.12 وأعد فتح الطرفية.
+Flutter not found: finish installing Flutter and reopen the terminal.	Flutter introuvable : terminez son installation et rouvrez le terminal.	لم يُعثر على Flutter: أكمل تثبيته وأعد فتح الطرفية.
+File not found: open the folder containing START_NEXUS.py, not project_reference.	Fichier introuvable : ouvrez le dossier contenant START_NEXUS.py, pas project_reference.	الملف غير موجود: افتح المجلد الذي يحتوي START_NEXUS.py، وليس project_reference.
+Port in use: press Ctrl+C in the terminal from your previous NEXUS launch. Leave unrelated servers alone.	Port occupé : faites Ctrl+C dans le terminal du lancement NEXUS précédent. Ne touchez pas aux autres serveurs.	المنفذ مستخدم: اضغط Ctrl+C في طرفية تشغيل NEXUS السابقة. لا توقف الخوادم الأخرى.
+Other error: read the last error, fix the named problem and run the same start command again.	Autre erreur : lisez la dernière erreur, corrigez le problème indiqué et relancez la même commande.	خطأ آخر: اقرأ آخر رسالة، وأصلح المشكلة المذكورة ثم نفّذ أمر البدء نفسه مجددًا.
+One folder. One start command. Then check that your task and demo response are saved.	Un dossier, une commande. Vérifiez ensuite l’enregistrement de la tâche et de la réponse de démonstration.	مجلد واحد وأمر بدء واحد. ثم تحقق من حفظ المهمة والرد التجريبي.
+Windows: extract the whole ZIP to C:\NEXUS, then double-click START_WINDOWS.bat. No PowerShell activation is needed.	Windows : extrayez tout le ZIP dans C:\NEXUS, puis double-cliquez sur START_WINDOWS.bat. Aucune activation PowerShell n’est nécessaire.	Windows: فكّ ZIP كاملًا في C:\NEXUS ثم افتح START_WINDOWS.bat بالنقر المزدوج. لا تحتاج إلى تفعيل PowerShell.
+Mac: double-click START_MAC.command in the extracted folder.	Mac : double-cliquez sur START_MAC.command dans le dossier extrait.	Mac: افتح START_MAC.command بالنقر المزدوج داخل المجلد المستخرج.
+Or run this command in that folder:	Ou lancez cette commande dans ce dossier :	أو نفّذ هذا الأمر داخل المجلد نفسه:
+PowerShell scripts disabled: use START_WINDOWS.bat or py -3.12 START_NEXUS.py. No policy change is needed.	Scripts PowerShell bloqués : utilisez START_WINDOWS.bat ou py -3.12 START_NEXUS.py. Aucun changement de politique n’est nécessaire.	إذا مُنعت نصوص PowerShell فاستخدم START_WINDOWS.bat أو py -3.12 START_NEXUS.py. لا تحتاج إلى تغيير سياسة التنفيذ.
+The page remains after stopping: check http://localhost:18080/health. A cached interface does not mean the server is running.	La page reste après arrêt : vérifiez http://localhost:18080/health. Une interface en cache ne signifie pas que le serveur fonctionne.	إذا بقيت الصفحة بعد الإيقاف، افحص http://localhost:18080/health. الواجهة المحفوظة مؤقتًا لا تعني أن الخادم يعمل.
+Wrong Flutter version: install 3.32.8 and correct PATH before retrying.	Mauvaise version Flutter : installez 3.32.8 et corrigez PATH avant de réessayer.	إصدار Flutter غير صحيح: ثبّت 3.32.8 وصحّح PATH قبل المحاولة مجددًا.

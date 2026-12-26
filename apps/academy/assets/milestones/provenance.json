@@ -1,0 +1,78 @@
+{
+  "source_archive": "NEXUS_AI_Illustrated_Guide_Source.zip",
+  "source_archive_sha256": "74a50d021faf3d72a7201636029fb8bdb9af95c2bc9b7ca89b3fe0ff3acd6321",
+  "captures": [
+    {
+      "file": "assistant-saved.png",
+      "sha256": "2baeec325673da5d7208422525cb847ddbad6dd48ef793a5a065b1739dbedfbc",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "auth.png",
+      "sha256": "fb1ecd6abf30a82f8c55f3c498bae89d9edd64aea11e8da7af6dab7988e25848",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "dashboard.png",
+      "sha256": "74b72a9f358b05e969759ef456703b792c1c0c3c83b0afd9490d262c7ee63d76",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "memory.png",
+      "sha256": "b5a0b4b7dfcd9742c8177f17206b5f7e8e0ddd3e0b96842bd705158f0737feb1",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "mobile.png",
+      "sha256": "aa5febfbb8c8ec21063c48e91aae38b13ce1d30d256e0523bc4925b34c75a761",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "notes.png",
+      "sha256": "4565caf2de69c7d267d01a5ac6488af385a3e27e8ffd12dc708c20cf45754b13",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "privacy.png",
+      "sha256": "ac216837823ccead97d179357773015e22076718d425d1703d85dfbaa52404b6",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "projects.png",
+      "sha256": "27f88dd36416c12220ecddf3805e44a8273be01e0aa4103e1b1913d26a1760eb",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "search.png",
+      "sha256": "d0700dab7dcbe105c0b74e85e3fe75859d5a8a41335b8823038c77927545663d",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "settings.png",
+      "sha256": "240bc9d2c79e79d70d1d2d35ae8f4df952fa694637d81da928590b02a2f44597",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "tasks-completed.png",
+      "sha256": "591782f99c34532fb95b6827d34fc7f11c9d9be0ec5348e3e251ffa0655d5ee9",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    },
+    {
+      "file": "tasks-open.png",
+      "sha256": "a6270cdde90919ad39b86ba09951d9c23d9036047d0f478252eed2f8ca9b9ab1",
+      "provenance": "Actual Chrome screenshot of the frozen corrected Flutter web baseline, captured in an isolated demo workspace on 26 November 2026. Sample data; Demo inference is deterministic. Unedited pixels.",
+      "date": "2026-11-26"
+    }
+  ]
+}

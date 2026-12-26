@@ -1,0 +1,1055 @@
+{
+  "1": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Find project_reference/apps/flutter_app/web/index.html",
+      "Locate code_examples beside project_reference",
+      "Compare a supplied file against SHA256_MANIFEST.json"
+    ],
+    "mistakes": [
+      "Do not mix the older source-context ZIP with this corrected web pack.",
+      "Run commands in project_reference, not in the sibling code_examples folder."
+    ],
+    "output": {
+      "language": "text",
+      "text": "project_reference/\n  pyproject.toml\n  apps/flutter_app/web/index.html\ncode_examples/\nillustrated_assets/",
+      "caption": "Expected extracted layout. You do not need to create a new Flutter scaffold when using this matching source pack."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "2": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "auth.png",
+        "label": "Launch result: sign-in",
+        "caption": "The real app after a fresh launch, before entering the demo workspace.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "academy",
+        "path": "dashboard.png",
+        "label": "After entering the demo",
+        "caption": "The actual persisted demo workspace. Compare navigation, task queue and contextual panel; counts and dates may differ.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Open the app on port 15188 and the API health on 18080",
+      "Reload and find your task in Completed",
+      "Reload a finished Demo conversation and find the saved answer"
+    ],
+    "mistakes": [
+      "A changed compiled API_URL requires a new Flutter web build.",
+      "The frontend browser origin must exactly match the API allowlist, including port."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "3": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Locate the workspace foreign keys in models.py",
+      "Run migrations against a disposable database",
+      "Explain how a stale expected version is rejected"
+    ],
+    "mistakes": [
+      "Inspect the task patch route and the conditional SQL update.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "No new upgrade operations detected.",
+      "caption": "Expected Alembic check line after upgrading an isolated database. This line was observed during the new screenshot session."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "4": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "auth.png",
+        "label": "The real sign-in screen",
+        "caption": "Blank fields and deliberate demo entry; never publish credentials as a checkpoint screenshot.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Find the Argon2 password verification",
+      "Identify the hashed refresh value and 15-minute JWT",
+      "Run the supplied authentication regression tests"
+    ],
+    "mistakes": [
+      "An account selected in the UI does not replace server session validation.",
+      "Do not put refresh secrets in URLs, notes or browser screenshots."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Authenticated request: 200\nExpired or revoked session: 401\nReplayed refresh token: rejected; token family revoked",
+      "caption": "Expected authentication outcomes. Token values must not appear in screenshots or logs."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "5": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "tasks-open.png",
+        "label": "Before completing a task",
+        "caption": "Actual app, Open filter: the launch checklist task has not been completed.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "academy",
+        "path": "tasks-completed.png",
+        "label": "After the confirmed save",
+        "caption": "Actual app, Completed filter: the task is checked and struck through after a successful server write.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Find require and record in the repository",
+      "Identify the cross-workspace project check",
+      "Verify a stale task write leaves the original state unchanged"
+    ],
+    "mistakes": [
+      "Do not move a failed or stale write into Done.",
+      "Always pass the expected server version and check workspace ownership."
+    ],
+    "output": {
+      "language": "json",
+      "text": "{\"status\":\"done\",\"version\":2}",
+      "caption": "Selected fields from a successful status update, assuming the task started at version 1. A stale write should return HTTP 409."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "6": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "dashboard.png",
+        "label": "Shared workspace result",
+        "caption": "The dashboard reads the same server-backed tasks/projects used by the other views.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Locate ProviderScope in main.dart",
+      "Follow WorkspaceController.createTask into NexusApi",
+      "Verify the dashboard and board agree after a confirmed mutation"
+    ],
+    "mistakes": [
+      "Search for createTask, updateTask and reload in core/providers.dart.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Create task \u2192 authorized POST \u2192 reload workspace\nDashboard and project board show the same saved task",
+      "caption": "Expected shared-state behavior, not terminal output."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "7": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "dashboard.png",
+        "label": "Desktop layout",
+        "caption": "Three-panel actual app, with navigation, reading/work area and context.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "academy",
+        "path": "mobile.png",
+        "label": "Phone layout",
+        "caption": "The same isolated demo on a 390px viewport; navigation and content reflow instead of simply shrinking the desktop.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Check a 320px viewport for horizontal overflow",
+      "Increase text size and check form actions",
+      "Compare light and dark theme readability"
+    ],
+    "mistakes": [
+      "Do not hide essential actions just to make a phone screenshot fit.",
+      "Check enlarged text as well as one fixed screen width."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "8": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "notes.png",
+        "label": "A retained workspace tab",
+        "caption": "Actual Knowledge view reached through the shared shell. Verify your own draft and scroll retention separately.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Verify a draft survives a tab switch",
+      "Check back navigation from Core space",
+      "Confirm inactive screens do not keep continuous ticks active"
+    ],
+    "mistakes": [
+      "Inspect SessionGate, StartupIntro and the retained shell.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "9": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/save-pending.png",
+        "label": "While the save is pending",
+        "caption": "Actual isolated Flutter lesson capture with an unresolved Future; Saved is absent.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/save-confirmed.png",
+        "label": "After the lesson save resolves",
+        "caption": "Actual lesson widget after a successful injected Future. It does not prove a production database write.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Run the pending-save widget test",
+      "Verify no Saved label before the Future completes",
+      "Compare normal and system reduced-motion behavior"
+    ],
+    "mistakes": [
+      "Do not wait for animation before starting the save.",
+      "Do not display a success check until the real Future succeeds."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Pending Future: Saving (no Saved label)\nSuccessful Future: Saved\nRejected Future: Not saved. Try again.",
+      "caption": "Expected labels in the isolated save-button lesson. Production saves still require the real repository."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "10": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/static-core.png",
+        "label": "Minimal sphere lesson",
+        "caption": "Actual Flutter lesson renderer in a still capture; rotation must be checked in your running app.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/captures/core-space-helix-fixed.png",
+        "label": "The production core reference",
+        "caption": "Actual existing Core space with a Double Helix appearance. A visual style does not enable voice or agent capabilities.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Find the CustomPainter repaint clock",
+      "Verify reduced motion produces a still semantic state",
+      "Hide or background the core and confirm continuous work stops"
+    ],
+    "mistakes": [
+      "A still image cannot verify rotation or frame rate.",
+      "Stop ticks offscreen, in inactive routes, in the background and under reduced motion."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "11": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/project-card.png",
+        "label": "Before opening the lesson project",
+        "caption": "Actual local lesson fixture card, not a repository-backed production project.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/project-detail.png",
+        "label": "After the shared-element transition",
+        "caption": "Actual isolated detail route. Production promotion still needs real IDs, authorization, errors and deep links.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Run the Hero forward/back test",
+      "Identify the shared unique Hero tag",
+      "Describe a missing-project or direct-link fallback"
+    ],
+    "mistakes": [
+      "A Hero animation is not a backend project-detail implementation.",
+      "Use unique tags and preserve the back stack."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "12": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/task-before.png",
+        "label": "Before the lesson save",
+        "caption": "Actual isolated task widget in its initial position.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/task-saved.png",
+        "label": "After successful confirmation",
+        "caption": "Actual isolated fixture after its Future resolves, with Saved - completed.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/task-failed.png",
+        "label": "If saving fails",
+        "caption": "Actual rejected-save fixture. The card remains in progress and the error stays visible.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Confirm pending state leaves the card in progress",
+      "Confirm failed save never labels it completed",
+      "Confirm reduced motion reaches the same final state immediately"
+    ],
+    "mistakes": [
+      "A visually moved card is not proof the server saved it.",
+      "On conflict/failure keep the old state and offer recovery."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "13": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/focus-before.png",
+        "label": "Before focus",
+        "caption": "Actual lesson widget with a draft and visible context.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/focus-after.png",
+        "label": "After entering focus",
+        "caption": "Actual lesson widget with the same draft and a collapsed context panel. This is a layout lesson, not saved focus history.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Run focus draft retention tests",
+      "Check hidden panels cannot receive focus",
+      "Locate an obvious Exit focus action"
+    ],
+    "mistakes": [
+      "Do not recreate the editor when panels collapse.",
+      "A layout toggle is not a durable focus timer."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "14": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "assistant-saved.png",
+        "label": "After the response finishes",
+        "caption": "Actual app with a completed, persisted deterministic Demo response. Demo is explicitly simulated; no external AI account is connected.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Confirm a complete response survives reload",
+      "Cancel a second request and inspect its unsaved partial label",
+      "Read the UTF-8 boundary regression test"
+    ],
+    "mistakes": [
+      "A disconnected stream must not be treated as a completed answer.",
+      "Do not label deterministic Demo output as live model reasoning."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "15": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "assistant-saved.png",
+        "label": "Provider selection in the real app",
+        "caption": "Demo is selected and labeled simulated. This frame is not evidence that an external model is reachable.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Find deterministic Demo and optional Ollama selection",
+      "Verify catalog output contains no keys",
+      "Keep cloud inference disabled for this exercise"
+    ],
+    "mistakes": [
+      "A local-only document must never silently fall back to a cloud model.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Demo: simulated, no API key required\nCloud: disabled by default\nCatalog: configuration metadata, never provider keys",
+      "caption": "Expected catalog and provider-selection behavior. A catalog entry is not a successful connectivity check."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "16": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Verify insufficient funds prevents reservation",
+      "Verify duplicate run/amount is idempotent",
+      "Verify conflicting settlement is rejected"
+    ],
+    "mistakes": [
+      "The lesson uses integer micro-units and SQLite; multi-worker production needs real transactional integration.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Starting allowance: 100\nReserve 60 \u2192 available 40\nSettle actual 20 \u2192 available 80\nRepeat same settlement \u2192 available remains 80",
+      "caption": "Expected integer micro-unit accounting for the provided budget fixture; no paid provider call is made."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "17": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "memory.png",
+        "label": "Existing Memory Center reference",
+        "caption": "Actual explicit-memory editor in the baseline. The new policy code does not automatically implement extraction, expiry UI or semantic retrieval.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Exclude disabled and expired records",
+      "Exclude foreign workspace and unapproved sensitive facts",
+      "Reject an edit with a stale memory version"
+    ],
+    "mistakes": [
+      "The pure policy lesson does not implement automatic extraction or a persistent semantic index.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Active owned memory: included\nDisabled / expired / foreign memory: excluded\nSensitive memory without consent: excluded\nStale version edit: conflict",
+      "caption": "Expected policy-test outcomes. The current app screenshot shows explicit memory CRUD only; automatic extraction/retrieval is still an extension."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "18": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "notes.png",
+        "label": "Your Markdown workspace",
+        "caption": "Actual app notes stored in the isolated demo.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/captures/note-expanded.png",
+        "label": "Expanded-note reference",
+        "caption": "Actual previously recorded app note expansion. This is a separate demo record, not a before/after comparison with the first screenshot.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Reload the edited Markdown",
+      "Check the preview does not truncate stored content",
+      "Confirm a stale edit returns a conflict"
+    ],
+    "mistakes": [
+      "Do not truncate stored Markdown when collapsing a preview.",
+      "A numeric concurrency version is not a full note-history archive."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "19": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/captures/constellation-final.png",
+        "label": "Actual membership graph",
+        "caption": "Existing graph edges represent workspace membership, not verified semantic similarity.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/relationship-fixture.png",
+        "label": "Explicit relationship lesson",
+        "caption": "Actual Flutter widget with supplied fixture nodes and edges; no semantic inference is claimed.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Identify workspace membership in the existing app",
+      "Run the supplied graph fixture test",
+      "Distinguish an explicit persisted relation from an inferred suggestion"
+    ],
+    "mistakes": [
+      "Do not invent graph edges to make a screenshot look interesting.",
+      "Label fixture relationships and membership edges accurately."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "20": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Reject a binary or invalid UTF-8 upload",
+      "Check chunk overlap is smaller than chunk size",
+      "Round-trip each chunk text against its source range"
+    ],
+    "mistakes": [
+      "Preserve immutable document version IDs in chunk identity.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "UTF-8 TXT \u2192 chunks with immutable version and offsets\nsource[chunk.start:chunk.end] == chunk.text\nBinary / invalid UTF-8 / invalid overlap \u2192 rejected",
+      "caption": "Expected chunking invariants. The supplied parser does not implement PDF, DOCX, XLSX or OCR."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "21": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Validate finite matching embedding dimensions",
+      "Exclude foreign workspace chunks before ranking",
+      "Reject an unknown source ID"
+    ],
+    "mistakes": [
+      "The supplied vector(3) SQL is a teaching schema, not your production embedding dimension.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Retrieve: only authorized workspace chunks\nEmbedding shape mismatch: rejected\nUnknown citation ID: rejected\nInsufficient supporting evidence: do not invent an answer",
+      "caption": "Expected retrieval/citation checks. This is not a complete document-chat service or a claim that production vectors are indexed."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "22": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Run the elapsed_seconds fixture",
+      "Reject naive or reversed instants",
+      "Describe date-only tasks separately from scheduled events"
+    ],
+    "mistakes": [
+      "Calendar approval, DST and recurrence still need dedicated persistent models.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "python",
+      "text": "elapsed_seconds(start, start + timedelta(minutes=25)) == 1500",
+      "caption": "Expected result for timezone-aware timestamps. A focus layout alone does not implement calendar, habits or durable focus history."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "23": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Reject a foreign workspace or tool",
+      "Reject expired or already used approval",
+      "Reject payload changes after approval"
+    ],
+    "mistakes": [
+      "The lesson gate is in-process; production needs durable atomic single-use decisions.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Exact approved payload + scope + tool + expiry \u2192 allowed once\nChanged payload / foreign workspace / expired / reused \u2192 denied",
+      "caption": "Expected approval gate outcomes. The teaching dataclass must become an atomic durable record before production tool execution."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "24": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Verify allowed tool success",
+      "Reject a denied tool",
+      "Verify step exhaustion and cancellation"
+    ],
+    "mistakes": [
+      "Do not promote an in-memory event list as a durable orchestration engine.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Allowed read-only tool \u2192 tool_result \u2192 succeeded\nUnknown tool \u2192 PermissionError\nRepeated actions beyond limit \u2192 step budget exhausted\nCancellation before dispatch \u2192 cancelled",
+      "caption": "Expected bounded-loop behavior in the deterministic agent example, not evidence of a durable agent service."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "25": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/timeline-fixture.png",
+        "label": "Timeline rendering",
+        "caption": "Actual lesson widget rendering provided fixture events, not a running agent service.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Identify sequence and terminal state fields",
+      "Label fixtures explicitly",
+      "Describe the actual API backing approve and cancel"
+    ],
+    "mistakes": [
+      "The supplied RunTimeline is a view; create the event store and subscription separately.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "1 \u00b7 queued\n2 \u00b7 running\n3 \u00b7 succeeded",
+      "caption": "Illustrative event shape. The pictured widget renders supplied fixtures; no multi-agent service is running."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "26": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Verify a real downstream handler output",
+      "Reject missing or unknown nodes",
+      "Explain idempotency after redelivery"
+    ],
+    "mistakes": [
+      "A synchronous DAG lesson is not a queue, scheduler or crash recovery system.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "python",
+      "text": "outputs['b'] == 4\nevents[-1]['state'] == 'succeeded'",
+      "caption": "Expected values in the provided two-node DAG test. Cycles, missing dependencies and unknown handlers must fail validation."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "27": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/workflow-before.png",
+        "label": "Before moving a node",
+        "caption": "Actual isolated editor fixture. It does not execute scheduled workflows.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/workflow-after.png",
+        "label": "After dragging the node",
+        "caption": "Actual Flutter lesson after a timed pointer drag; the connection follows the new node position.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Run the timed pointer-drag test",
+      "Explain local coordinates versus viewport transforms",
+      "Identify where editor positions would be persisted on drop"
+    ],
+    "mistakes": [
+      "Add a keyboard outline and real execution events before a production workflow studio.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": null,
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "28": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Reject wrong state and reused callbacks",
+      "Reject a non-allowlisted token host",
+      "Verify code_verifier is included in the mocked exchange"
+    ],
+    "mistakes": [
+      "A mocked exchange or saved form is not a Connected account.",
+      "Reject wrong/expired/reused state and unapproved destinations."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Correct unused state + code + unexpired request \u2192 accepted once\nWrong state / reused / expired request \u2192 rejected\nToken endpoint outside configured host \u2192 denied",
+      "caption": "Expected mocked OAuth test behavior. No real external account is connected by this lesson."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "29": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Identify explicit server and tool allowlists",
+      "Keep credentials and egress scoped",
+      "Describe revocation and capability negotiation"
+    ],
+    "mistakes": [
+      "The provided Protocol is an interface, not an installed MCP client.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Allowed server + tool + scope \u2192 dispatch through policy\nUnapproved capability or hostile tool instructions \u2192 denied",
+      "caption": "Expected adapter-policy boundary. The Protocol is an interface, not a connected MCP integration."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "30": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/microphone-off.png",
+        "label": "When the microphone is off",
+        "caption": "Actual lesson capture with recording=false. It does not record or transcribe audio.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Reject invalid/non-finite sample values",
+      "Confirm Microphone off ignores supplied amplitude",
+      "Describe when a real permission prompt should appear"
+    ],
+    "mistakes": [
+      "Do not animate Listening from random samples in the real app.",
+      "Ask for microphone permission only at a direct user recording action."
+    ],
+    "output": {
+      "language": "python",
+      "text": "rms([1.0, -1.0]) == 1.0\nrms([]) == 0.0",
+      "caption": "Expected pure RMS results. The display must stay Microphone off when recording=false, regardless of supplied amplitude."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "31": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "search.png",
+        "label": "The real command palette",
+        "caption": "Actual authorized workspace search for launch. Natural-language action execution is still an extension.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Accept the documented deterministic syntax",
+      "Reject unrelated destructive text",
+      "Identify the repository/policy path used after confirmation"
+    ],
+    "mistakes": [
+      "Existing palette search/navigation is separate from new action execution.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "json",
+      "text": "{\"action\":\"task.create\",\"title\":\"Read\",\"requires_preview\":true}",
+      "caption": "Expected proposal from parse_command(\"create task: Read\"). It is not yet a saved task; the real command palette currently supports search/navigation."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "32": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Exclude foreign workspace events",
+      "Deduplicate repeated event identities",
+      "Distinguish transitions from unique completed tasks"
+    ],
+    "mistakes": [
+      "The lesson groups UTC dates; production reporting needs an explicit timezone and stable event IDs.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "json",
+      "text": "{\"2026-01-01\":1}",
+      "caption": "Expected UTC aggregate in the supplied completion-event fixture after duplicate/foreign events are excluded. The app does not yet provide historical analytics charts."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "33": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Verify identical delivery is idempotent",
+      "Reject a reused key with different data",
+      "Reject stale and foreign-workspace writes"
+    ],
+    "mistakes": [
+      "The teaching store is in-memory; add durable outbox, cursor, tombstones and account partitioning.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Apply key k, base version 0 \u2192 version 1\nReplay identical key/payload \u2192 version 1\nSame key, changed payload \u2192 rejected\nNew key with stale base version \u2192 conflict",
+      "caption": "Expected in-memory sync-store fixture. Real offline storage, outbox, tombstones and cursor recovery remain to implement."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "34": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "privacy.png",
+        "label": "Privacy controls in the real app",
+        "caption": "Actual settings after scrolling to export/audit controls. Account deletion and retention need their documented confirmations and limits.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Explain why export must not reuse a capped snapshot",
+      "Identify the literal deletion confirmation",
+      "Describe backup retention separately from live deletion"
+    ],
+    "mistakes": [
+      "Do not use a capped dashboard snapshot as the complete export.",
+      "Live database deletion does not establish backup/provider deletion."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Export: complete owned collections, format_version 1\nDeletion: explicit confirmation + password where required\nForeign workspace export: denied",
+      "caption": "Expected privacy behavior. Use only a disposable demo account for destructive tests; backup retention is separate."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "35": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Run both domain and mocked OAuth tests",
+      "Identify at least one negative authorization case",
+      "Separate test success from production security claims"
+    ],
+    "mistakes": [
+      "Use the supplied locked environment so httpx is available.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Ran 34 tests\nOK",
+      "caption": "Expected Python lesson suite summary for the supplied source. Timing and formatting may differ; mocked HTTP does not verify live external connectivity."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "36": {
+    "title": "Your lesson app should look like this",
+    "scope": "These are actual isolated Flutter lesson widgets. They are not completed production services.",
+    "images": [
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/save-pending.png",
+        "label": "Pending-save regression state",
+        "caption": "Actual lesson fixture; use tests to verify that Saved is absent.",
+        "kind": "Isolated lesson widget"
+      },
+      {
+        "source": "bundle",
+        "path": "illustrated_assets/lessons/task-failed.png",
+        "label": "Failed-save regression state",
+        "caption": "Actual lesson fixture showing the unchanged task and error.",
+        "kind": "Isolated lesson widget"
+      }
+    ],
+    "checks": [
+      "Run formatting and Flutter analysis",
+      "Run all 10 isolated lesson tests",
+      "Separate them from the 40 application widget tests"
+    ],
+    "mistakes": [
+      "Use the separate code_examples/flutter package, not the app root, for the lesson suite.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "10 Flutter lesson tests: All tests passed!\n40 application widget tests: All tests passed!",
+      "caption": "Expected suite totals for the supplied baseline. Run the two packages separately. Native-device and performance verification are separate."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "37": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "dashboard.png",
+        "label": "A successful local web build",
+        "caption": "The actual web foundation you should be able to open. This photo does not certify a production deployment.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Validate configuration without deleting volumes",
+      "Identify demo/cloud/secure-cookie production changes",
+      "Record which container/CI/native checks you actually ran"
+    ],
+    "mistakes": [
+      "Do not use a source screenshot as evidence that hosted CI or containers ran.",
+      "Never delete Docker volumes just to restart a development service."
+    ],
+    "output": {
+      "language": "text",
+      "text": "build/web/index.html\nbuild/web/main.dart.js\nGET /health \u2192 {\"status\":\"ok\",\"version\":\"0.1.0\",\"demo_enabled\":true}",
+      "caption": "Expected local web artifacts and selected actual development health response. This does not prove Docker, native signing or production security."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "38": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Identify existing task/note/assistant screens",
+      "Identify future voice/agent/workflow services",
+      "Record one complete vertical-slice acceptance plan"
+    ],
+    "mistakes": [
+      "Use the BUILD NEXT labels and preserve them in your own feature report.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Existing / partial screens: backed by real records and controls\nBUILD NEXT screens: not completed services",
+      "caption": "Expected classification when auditing the 30-screen map. A route or reference layout alone does not complete a feature."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "39": {
+    "title": "Expected result after this lesson",
+    "scope": "This step validates code, configuration or a backend contract. It may not visibly change the app; use the output and checks below.",
+    "images": [],
+    "checks": [
+      "Compare against the immutable supplied source",
+      "Restore only a chosen reference file in a disposable copy",
+      "Record commands and remaining blockers"
+    ],
+    "mistakes": [
+      "Never restore by overwriting your runtime .env or database.",
+      "Use the complete source file with its imports, not an excerpt pasted as a duplicate implementation."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Hash of supplied file == SHA256_MANIFEST.json entry\nRestore only the chosen source file in a disposable copy\nRerun the relevant checks",
+      "caption": "Expected recovery procedure. Do not overwrite your private .env or database to restore application code."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  },
+  "40": {
+    "title": "Your app should look like this",
+    "scope": "These are real app captures with labeled demo records. Compare the layout and behavior; your names, dates, counts and theme can differ.",
+    "images": [
+      {
+        "source": "academy",
+        "path": "dashboard.png",
+        "label": "Your final workspace",
+        "caption": "The real baseline dashboard; exact names, dates and totals depend on your records.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "academy",
+        "path": "tasks-completed.png",
+        "label": "Task persistence result",
+        "caption": "The real Completed filter with a checked server-backed task.",
+        "kind": "Actual app screenshot"
+      },
+      {
+        "source": "academy",
+        "path": "assistant-saved.png",
+        "label": "Conversation persistence result",
+        "caption": "A completed deterministic Demo conversation stored by the real app.",
+        "kind": "Actual app screenshot"
+      }
+    ],
+    "checks": [
+      "Reproduce task create/reload and completion/reload",
+      "Save and reload a finished Demo assistant response",
+      "Document ports, source version, tests and unimplemented services"
+    ],
+    "mistakes": [
+      "Matching the screenshot does not replace persistence and permission checks.",
+      "Future service layouts must stay labeled until their implementation works."
+    ],
+    "output": {
+      "language": "text",
+      "text": "Demo login \u2192 workspace loaded\nCreate task \u2192 reload \u2192 record remains\nComplete task \u2192 reload \u2192 Completed filter stays checked\nDemo response completes \u2192 reload \u2192 saved transcript remains",
+      "caption": "Expected final reconstruction walkthrough. Sample names, dates and task counts can differ; match structure and behavior."
+    },
+    "compareNote": "An image is a reference, not automatic grading. Verify your own local result before checking a course checkpoint."
+  }
+}
